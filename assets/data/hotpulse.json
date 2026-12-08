@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08T04:23:59Z",
-  "data_through": "2026-12-08T04:23:59Z",
+  "generated_at": "2026-12-08T18:25:24Z",
+  "data_through": "2026-12-08T18:25:24Z",
   "source": {
     "name": "HotPulse",
     "version": "0.1.0",
@@ -9,44 +9,49 @@
   },
   "stats": {
     "topics": 200,
-    "total_topics": 1008,
-    "snapshots": 2274,
-    "runs": 144,
+    "total_topics": 1082,
+    "snapshots": 2374,
+    "runs": 150,
     "platforms": 6,
     "active_platforms": 5,
-    "average_score": 90.41,
+    "average_score": 90.95,
     "max_score": 100.0
   },
   "trends": {
-    "new": 149,
-    "rising": 27,
-    "steady": 16,
-    "falling": 8
+    "new": 150,
+    "rising": 28,
+    "steady": 15,
+    "falling": 7
   },
   "categories": [
     {
       "key": "other",
       "label": "其他",
-      "count": 124
+      "count": 121
     },
     {
       "key": "tech",
       "label": "科技",
-      "count": 30
+      "count": 28
     },
     {
       "key": "society",
       "label": "社会",
-      "count": 14
-    },
-    {
-      "key": "sports",
-      "label": "体育",
-      "count": 9
+      "count": 13
     },
     {
       "key": "finance",
       "label": "财经",
+      "count": 8
+    },
+    {
+      "key": "sports",
+      "label": "体育",
+      "count": 8
+    },
+    {
+      "key": "gaming",
+      "label": "游戏",
       "count": 6
     },
     {
@@ -55,23 +60,18 @@
       "count": 6
     },
     {
-      "key": "gaming",
-      "label": "游戏",
-      "count": 4
-    },
-    {
       "key": "politics",
       "label": "时政",
-      "count": 4
-    },
-    {
-      "key": "education",
-      "label": "教育",
-      "count": 1
+      "count": 5
     },
     {
       "key": "entertainment",
       "label": "娱乐",
+      "count": 3
+    },
+    {
+      "key": "education",
+      "label": "教育",
       "count": 1
     },
     {
@@ -89,19 +89,36 @@
       "icon": "tv",
       "enabled": true,
       "weight": 1.0,
-      "count": 10,
-      "last_seen": "2026-12-08T04:23:59Z",
+      "count": 13,
+      "last_seen": "2026-12-08T18:25:24Z",
       "last_run": {
-        "id": 139,
+        "id": 145,
         "platform": "bilibili",
         "status": "success",
         "item_count": 20,
-        "duration_ms": 2209,
-        "started_at": "2026-12-08T04:23:57Z",
-        "finished_at": "2026-12-08T04:23:59Z",
-        "source": "ranking"
+        "duration_ms": 3595,
+        "started_at": "2026-12-08T18:25:21Z",
+        "finished_at": "2026-12-08T18:25:24Z",
+        "source": "popular"
       },
       "top": [
+        {
+          "platform": "bilibili",
+          "platform_label": "Bilibili",
+          "platform_short": "B站",
+          "platform_color": "#00a1d6",
+          "external_id": "BV1QjkDzQEoq",
+          "title": "感激相遇，家人们有缘再见！",
+          "url": "https://www.bilibili.com/video/BV1QjkDzQEoq",
+          "rank": 1,
+          "hot_value": 2084105.0,
+          "score": 88.82,
+          "trend": "new",
+          "trend_label": "新上榜",
+          "category": "other",
+          "category_label": "其他",
+          "observed_at": "2026-12-08T18:25:24Z"
+        },
         {
           "platform": "bilibili",
           "platform_label": "Bilibili",
@@ -118,6 +135,23 @@
           "category": "other",
           "category_label": "其他",
           "observed_at": "2026-12-08T04:23:59Z"
+        },
+        {
+          "platform": "bilibili",
+          "platform_label": "Bilibili",
+          "platform_short": "B站",
+          "platform_color": "#00a1d6",
+          "external_id": "BV1XRCFzmEkj",
+          "title": "天妒英才！日本音乐制作人麻枝准生涯十曲全回顾，享年51岁！（谨以此视频悼念这位把「爱」与「羁绊」带给我们的伟大音乐人）",
+          "url": "https://www.bilibili.com/video/BV1XRCFzmEkj",
+          "rank": 2,
+          "hot_value": 194098.0,
+          "score": 87.9,
+          "trend": "new",
+          "trend_label": "新上榜",
+          "category": "entertainment",
+          "category_label": "娱乐",
+          "observed_at": "2026-12-08T18:25:24Z"
         },
         {
           "platform": "bilibili",
@@ -152,40 +186,6 @@
           "category": "gaming",
           "category_label": "游戏",
           "observed_at": "2026-12-06T02:21:06Z"
-        },
-        {
-          "platform": "bilibili",
-          "platform_label": "Bilibili",
-          "platform_short": "B站",
-          "platform_color": "#00a1d6",
-          "external_id": "BV1eTkxzQEo7",
-          "title": "《原神》7.3版本PV：「她所眷爱的世界」",
-          "url": "https://www.bilibili.com/video/BV1eTkxzQEo7",
-          "rank": 1,
-          "hot_value": 3794652.0,
-          "score": 86.59,
-          "trend": "steady",
-          "trend_label": "持平",
-          "category": "gaming",
-          "category_label": "游戏",
-          "observed_at": "2026-12-07T13:25:07Z"
-        },
-        {
-          "platform": "bilibili",
-          "platform_label": "Bilibili",
-          "platform_short": "B站",
-          "platform_color": "#00a1d6",
-          "external_id": "BV1iR1TzmEis",
-          "title": "deepseek翻唱《One Last Kiss》感谢大肥鱼来到我的世界",
-          "url": "https://www.bilibili.com/video/BV1iR1TzmEis",
-          "rank": 1,
-          "hot_value": 1760978.0,
-          "score": 85.28,
-          "trend": "rising",
-          "trend_label": "升温",
-          "category": "tech",
-          "category_label": "科技",
-          "observed_at": "2026-11-30T22:34:48Z"
         }
       ]
     },
@@ -198,15 +198,15 @@
       "enabled": true,
       "weight": 1.0,
       "count": 52,
-      "last_seen": "2026-12-08T04:23:58Z",
+      "last_seen": "2026-12-08T18:25:22Z",
       "last_run": {
-        "id": 140,
+        "id": 146,
         "platform": "zhihu",
         "status": "success",
         "item_count": 20,
-        "duration_ms": 1277,
-        "started_at": "2026-12-08T04:23:57Z",
-        "finished_at": "2026-12-08T04:23:58Z",
+        "duration_ms": 1012,
+        "started_at": "2026-12-08T18:25:21Z",
+        "finished_at": "2026-12-08T18:25:22Z",
         "source": "hot-list"
       },
       "top": [
@@ -305,16 +305,16 @@
       "icon": "music",
       "enabled": true,
       "weight": 1.1,
-      "count": 128,
-      "last_seen": "2026-12-08T04:23:59Z",
+      "count": 124,
+      "last_seen": "2026-12-08T18:25:22Z",
       "last_run": {
-        "id": 141,
+        "id": 147,
         "platform": "douyin",
         "status": "success",
         "item_count": 20,
-        "duration_ms": 1910,
-        "started_at": "2026-12-08T04:23:57Z",
-        "finished_at": "2026-12-08T04:23:59Z",
+        "duration_ms": 1251,
+        "started_at": "2026-12-08T18:25:21Z",
+        "finished_at": "2026-12-08T18:25:22Z",
         "source": "hot-search"
       },
       "top": [
@@ -414,35 +414,18 @@
       "enabled": true,
       "weight": 0.9,
       "count": 5,
-      "last_seen": "2026-12-08T04:23:59Z",
+      "last_seen": "2026-12-08T18:25:23Z",
       "last_run": {
-        "id": 142,
+        "id": 148,
         "platform": "tieba",
         "status": "success",
         "item_count": 20,
-        "duration_ms": 1885,
-        "started_at": "2026-12-08T04:23:57Z",
-        "finished_at": "2026-12-08T04:23:59Z",
+        "duration_ms": 1847,
+        "started_at": "2026-12-08T18:25:21Z",
+        "finished_at": "2026-12-08T18:25:23Z",
         "source": "topicList"
       },
       "top": [
-        {
-          "platform": "tieba",
-          "platform_label": "贴吧",
-          "platform_short": "贴吧",
-          "platform_color": "#4e6ef2",
-          "external_id": "28373554",
-          "title": "BLG野辅认证运营没黑Bin",
-          "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28373554&topic_name=BLG%E9%87%8E%E8%BE%85%E8%AE%A4%E8%AF%81%E8%BF%90%E8%90%A5%E6%B2%A1%E9%BB%91Bin",
-          "rank": 1,
-          "hot_value": 1516740.0,
-          "score": 88.59,
-          "trend": "new",
-          "trend_label": "新上榜",
-          "category": "society",
-          "category_label": "社会",
-          "observed_at": "2026-12-08T04:23:59Z"
-        },
         {
           "platform": "tieba",
           "platform_label": "贴吧",
@@ -465,17 +448,17 @@
           "platform_label": "贴吧",
           "platform_short": "贴吧",
           "platform_color": "#4e6ef2",
-          "external_id": "28373421",
-          "title": "纽约数千人集会悼念遇袭华人厨师",
-          "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28373421&topic_name=%E7%BA%BD%E7%BA%A6%E6%95%B0%E5%8D%83%E4%BA%BA%E9%9B%86%E4%BC%9A%E6%82%BC%E5%BF%B5%E9%81%87%E8%A2%AD%E5%8D%8E%E4%BA%BA%E5%8E%A8%E5%B8%88",
-          "rank": 2,
-          "hot_value": 1151880.0,
-          "score": 86.16,
+          "external_id": "28373637",
+          "title": "Key社核心创作者麻枝准逝世",
+          "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28373637&topic_name=Key%E7%A4%BE%E6%A0%B8%E5%BF%83%E5%88%9B%E4%BD%9C%E8%80%85%E9%BA%BB%E6%9E%9D%E5%87%86%E9%80%9D%E4%B8%96",
+          "rank": 1,
+          "hot_value": 2762880.0,
+          "score": 86.67,
           "trend": "new",
           "trend_label": "新上榜",
           "category": "other",
           "category_label": "其他",
-          "observed_at": "2026-12-08T04:23:59Z"
+          "observed_at": "2026-12-08T18:25:23Z"
         },
         {
           "platform": "tieba",
@@ -499,17 +482,34 @@
           "platform_label": "贴吧",
           "platform_short": "贴吧",
           "platform_color": "#4e6ef2",
-          "external_id": "28373557",
-          "title": "吧友神预言一人之下黑管身份",
-          "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28373557&topic_name=%E5%90%A7%E5%8F%8B%E7%A5%9E%E9%A2%84%E8%A8%80%E4%B8%80%E4%BA%BA%E4%B9%8B%E4%B8%8B%E9%BB%91%E7%AE%A1%E8%BA%AB%E4%BB%BD",
+          "external_id": "28373568",
+          "title": "谁能拿下周年庆十万吧基金",
+          "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28373568&topic_name=%E8%B0%81%E8%83%BD%E6%8B%BF%E4%B8%8B%E5%91%A8%E5%B9%B4%E5%BA%86%E5%8D%81%E4%B8%87%E5%90%A7%E5%9F%BA%E9%87%91",
+          "rank": 2,
+          "hot_value": 2517171.0,
+          "score": 82.33,
+          "trend": "rising",
+          "trend_label": "升温",
+          "category": "finance",
+          "category_label": "财经",
+          "observed_at": "2026-12-08T18:25:23Z"
+        },
+        {
+          "platform": "tieba",
+          "platform_label": "贴吧",
+          "platform_short": "贴吧",
+          "platform_color": "#4e6ef2",
+          "external_id": "28373649",
+          "title": "大肥鱼连入围感言都自己发",
+          "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28373649&topic_name=%E5%A4%A7%E8%82%A5%E9%B1%BC%E8%BF%9E%E5%85%A5%E5%9B%B4%E6%84%9F%E8%A8%80%E9%83%BD%E8%87%AA%E5%B7%B1%E5%8F%91",
           "rank": 3,
-          "hot_value": 814128.0,
-          "score": 82.6,
+          "hot_value": 2396268.0,
+          "score": 82.11,
           "trend": "new",
           "trend_label": "新上榜",
           "category": "other",
           "category_label": "其他",
-          "observed_at": "2026-12-08T04:23:59Z"
+          "observed_at": "2026-12-08T18:25:23Z"
         }
       ]
     },
@@ -524,13 +524,13 @@
       "count": 0,
       "last_seen": null,
       "last_run": {
-        "id": 143,
+        "id": 149,
         "platform": "reddit",
         "status": "failed",
         "item_count": 0,
-        "duration_ms": 107,
-        "started_at": "2026-12-08T04:23:58Z",
-        "finished_at": "2026-12-08T04:23:58Z",
+        "duration_ms": 48,
+        "started_at": "2026-12-08T18:25:22Z",
+        "finished_at": "2026-12-08T18:25:22Z",
         "source": null
       },
       "top": []
@@ -543,16 +543,16 @@
       "icon": "code-branch",
       "enabled": true,
       "weight": 1.0,
-      "count": 5,
-      "last_seen": "2026-12-08T04:23:59Z",
+      "count": 6,
+      "last_seen": "2026-12-08T18:25:23Z",
       "last_run": {
-        "id": 144,
+        "id": 150,
         "platform": "github",
         "status": "success",
-        "item_count": 16,
-        "duration_ms": 1107,
-        "started_at": "2026-12-08T04:23:58Z",
-        "finished_at": "2026-12-08T04:23:59Z",
+        "item_count": 20,
+        "duration_ms": 1740,
+        "started_at": "2026-12-08T18:25:22Z",
+        "finished_at": "2026-12-08T18:25:23Z",
         "source": "trending-daily"
       },
       "top": [
@@ -572,23 +572,6 @@
           "category": "tech",
           "category_label": "科技",
           "observed_at": "2026-12-04T09:41:33Z"
-        },
-        {
-          "platform": "github",
-          "platform_label": "GitHub",
-          "platform_short": "GitHub",
-          "platform_color": "#8b5cf6",
-          "external_id": "RinDig/icm-architect",
-          "title": "RinDig/icm-architect",
-          "url": "https://github.com/RinDig/icm-architect",
-          "rank": 1,
-          "hot_value": 1293.0,
-          "score": 89.52,
-          "trend": "steady",
-          "trend_label": "持平",
-          "category": "tech",
-          "category_label": "科技",
-          "observed_at": "2026-12-08T04:23:59Z"
         },
         {
           "platform": "github",
@@ -629,17 +612,34 @@
           "platform_label": "GitHub",
           "platform_short": "GitHub",
           "platform_color": "#8b5cf6",
-          "external_id": "HKUDS/CLI-Anything",
-          "title": "HKUDS/CLI-Anything",
-          "url": "https://github.com/HKUDS/CLI-Anything",
+          "external_id": "RinDig/icm-architect",
+          "title": "RinDig/icm-architect",
+          "url": "https://github.com/RinDig/icm-architect",
           "rank": 3,
-          "hot_value": 585.0,
-          "score": 81.5,
-          "trend": "steady",
-          "trend_label": "持平",
+          "hot_value": 1704.0,
+          "score": 86.71,
+          "trend": "falling",
+          "trend_label": "降温",
           "category": "tech",
           "category_label": "科技",
-          "observed_at": "2026-12-04T09:41:33Z"
+          "observed_at": "2026-12-08T18:25:23Z"
+        },
+        {
+          "platform": "github",
+          "platform_label": "GitHub",
+          "platform_short": "GitHub",
+          "platform_color": "#8b5cf6",
+          "external_id": "ChromeDevTools/chrome-devtools-mcp",
+          "title": "ChromeDevTools/chrome-devtools-mcp",
+          "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+          "rank": 1,
+          "hot_value": 400.0,
+          "score": 86.66,
+          "trend": "rising",
+          "trend_label": "升温",
+          "category": "other",
+          "category_label": "其他",
+          "observed_at": "2026-12-08T18:25:23Z"
         }
       ]
     }
@@ -882,6 +882,23 @@
       "category": "other",
       "category_label": "其他",
       "observed_at": "2026-12-08T04:23:59Z"
+    },
+    {
+      "platform": "douyin",
+      "platform_label": "抖音",
+      "platform_short": "抖音",
+      "platform_color": "#fe2c55",
+      "external_id": "2789468",
+      "title": "王者荣耀回应皮肤被泄露事件",
+      "url": "https://www.douyin.com/search/%E7%8E%8B%E8%80%85%E8%8D%A3%E8%80%80%E5%9B%9E%E5%BA%94%E7%9A%AE%E8%82%A4%E8%A2%AB%E6%B3%84%E9%9C%B2%E4%BA%8B%E4%BB%B6",
+      "rank": 2,
+      "hot_value": 12107588.0,
+      "score": 100.0,
+      "trend": "new",
+      "trend_label": "新上榜",
+      "category": "gaming",
+      "category_label": "游戏",
+      "observed_at": "2026-12-08T18:25:22Z"
     },
     {
       "platform": "douyin",
@@ -1313,6 +1330,23 @@
       "platform_label": "抖音",
       "platform_short": "抖音",
       "platform_color": "#fe2c55",
+      "external_id": "2789387",
+      "title": "前11月货物贸易进出口增长20.8%",
+      "url": "https://www.douyin.com/search/%E5%89%8D11%E6%9C%88%E8%B4%A7%E7%89%A9%E8%B4%B8%E6%98%93%E8%BF%9B%E5%87%BA%E5%8F%A3%E5%A2%9E%E9%95%BF20.8%25",
+      "rank": 4,
+      "hot_value": 11420873.0,
+      "score": 98.15,
+      "trend": "new",
+      "trend_label": "新上榜",
+      "category": "finance",
+      "category_label": "财经",
+      "observed_at": "2026-12-08T18:25:22Z"
+    },
+    {
+      "platform": "douyin",
+      "platform_label": "抖音",
+      "platform_short": "抖音",
+      "platform_color": "#fe2c55",
       "external_id": "2785165",
       "title": "中国海上风电占全球一半以上",
       "url": "https://www.douyin.com/search/%E4%B8%AD%E5%9B%BD%E6%B5%B7%E4%B8%8A%E9%A3%8E%E7%94%B5%E5%8D%A0%E5%85%A8%E7%90%83%E4%B8%80%E5%8D%8A%E4%BB%A5%E4%B8%8A",
@@ -1653,6 +1687,23 @@
       "platform_label": "知乎",
       "platform_short": "知乎",
       "platform_color": "#056de8",
+      "external_id": "2113630392792246201",
+      "title": "如何看待小罗伯特·唐尼《复联 5》首映礼故意忽视华裔演员刘思慕？此前曾忽视关继威被批，他为何要这样做？",
+      "url": "https://www.zhihu.com/question/2113630392792246201",
+      "rank": 1,
+      "hot_value": 20380000.0,
+      "score": 95.41,
+      "trend": "new",
+      "trend_label": "新上榜",
+      "category": "entertainment",
+      "category_label": "娱乐",
+      "observed_at": "2026-12-08T18:25:22Z"
+    },
+    {
+      "platform": "zhihu",
+      "platform_label": "知乎",
+      "platform_short": "知乎",
+      "platform_color": "#056de8",
       "external_id": "2112217130133409806",
       "title": "俄罗斯一处核中心发生「严重意外」，造成 5 名工作人员死亡，具体情况如何？",
       "url": "https://www.zhihu.com/question/2112217130133409806",
@@ -1749,6 +1800,23 @@
       "category": "health",
       "category_label": "健康",
       "observed_at": "2026-11-30T22:34:48Z"
+    },
+    {
+      "platform": "douyin",
+      "platform_label": "抖音",
+      "platform_short": "抖音",
+      "platform_color": "#fe2c55",
+      "external_id": "2789178",
+      "title": "欧冠巴萨vs曼城",
+      "url": "https://www.douyin.com/search/%E6%AC%A7%E5%86%A0%E5%B7%B4%E8%90%A8vs%E6%9B%BC%E5%9F%8E",
+      "rank": 5,
+      "hot_value": 11072233.0,
+      "score": 94.51,
+      "trend": "new",
+      "trend_label": "新上榜",
+      "category": "other",
+      "category_label": "其他",
+      "observed_at": "2026-12-08T18:25:22Z"
     },
     {
       "platform": "douyin",
@@ -1953,6 +2021,23 @@
       "category": "other",
       "category_label": "其他",
       "observed_at": "2026-12-05T11:56:49Z"
+    },
+    {
+      "platform": "douyin",
+      "platform_label": "抖音",
+      "platform_short": "抖音",
+      "platform_color": "#fe2c55",
+      "external_id": "2789456",
+      "title": "苹果糖成新晋热门甜品",
+      "url": "https://www.douyin.com/search/%E8%8B%B9%E6%9E%9C%E7%B3%96%E6%88%90%E6%96%B0%E6%99%8B%E7%83%AD%E9%97%A8%E7%94%9C%E5%93%81",
+      "rank": 6,
+      "hot_value": 10440837.0,
+      "score": 92.24,
+      "trend": "new",
+      "trend_label": "新上榜",
+      "category": "other",
+      "category_label": "其他",
+      "observed_at": "2026-12-08T18:25:22Z"
     },
     {
       "platform": "douyin",
@@ -2312,21 +2397,21 @@
       "observed_at": "2026-12-03T17:18:50Z"
     },
     {
-      "platform": "github",
-      "platform_label": "GitHub",
-      "platform_short": "GitHub",
-      "platform_color": "#8b5cf6",
-      "external_id": "RinDig/icm-architect",
-      "title": "RinDig/icm-architect",
-      "url": "https://github.com/RinDig/icm-architect",
-      "rank": 1,
-      "hot_value": 1293.0,
-      "score": 89.52,
-      "trend": "steady",
-      "trend_label": "持平",
-      "category": "tech",
-      "category_label": "科技",
-      "observed_at": "2026-12-08T04:23:59Z"
+      "platform": "zhihu",
+      "platform_label": "知乎",
+      "platform_short": "知乎",
+      "platform_color": "#056de8",
+      "external_id": "2113670377872422482",
+      "title": "Key社发布麻枝准讣告，如何评价他的一生？",
+      "url": "https://www.zhihu.com/question/2113670377872422482",
+      "rank": 3,
+      "hot_value": 11860000.0,
+      "score": 89.48,
+      "trend": "new",
+      "trend_label": "新上榜",
+      "category": "other",
+      "category_label": "其他",
+      "observed_at": "2026-12-08T18:25:22Z"
     },
     {
       "platform": "douyin",
@@ -2448,6 +2533,23 @@
       "observed_at": "2026-12-08T04:23:59Z"
     },
     {
+      "platform": "bilibili",
+      "platform_label": "Bilibili",
+      "platform_short": "B站",
+      "platform_color": "#00a1d6",
+      "external_id": "BV1QjkDzQEoq",
+      "title": "感激相遇，家人们有缘再见！",
+      "url": "https://www.bilibili.com/video/BV1QjkDzQEoq",
+      "rank": 1,
+      "hot_value": 2084105.0,
+      "score": 88.82,
+      "trend": "new",
+      "trend_label": "新上榜",
+      "category": "other",
+      "category_label": "其他",
+      "observed_at": "2026-12-08T18:25:24Z"
+    },
+    {
       "platform": "zhihu",
       "platform_label": "知乎",
       "platform_short": "知乎",
@@ -2479,23 +2581,6 @@
       "trend_label": "升温",
       "category": "other",
       "category_label": "其他",
-      "observed_at": "2026-12-08T04:23:59Z"
-    },
-    {
-      "platform": "tieba",
-      "platform_label": "贴吧",
-      "platform_short": "贴吧",
-      "platform_color": "#4e6ef2",
-      "external_id": "28373554",
-      "title": "BLG野辅认证运营没黑Bin",
-      "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28373554&topic_name=BLG%E9%87%8E%E8%BE%85%E8%AE%A4%E8%AF%81%E8%BF%90%E8%90%A5%E6%B2%A1%E9%BB%91Bin",
-      "rank": 1,
-      "hot_value": 1516740.0,
-      "score": 88.59,
-      "trend": "new",
-      "trend_label": "新上榜",
-      "category": "society",
-      "category_label": "社会",
       "observed_at": "2026-12-08T04:23:59Z"
     },
     {
@@ -2584,6 +2669,40 @@
       "observed_at": "2026-12-05T20:29:17Z"
     },
     {
+      "platform": "bilibili",
+      "platform_label": "Bilibili",
+      "platform_short": "B站",
+      "platform_color": "#00a1d6",
+      "external_id": "BV1XRCFzmEkj",
+      "title": "天妒英才！日本音乐制作人麻枝准生涯十曲全回顾，享年51岁！（谨以此视频悼念这位把「爱」与「羁绊」带给我们的伟大音乐人）",
+      "url": "https://www.bilibili.com/video/BV1XRCFzmEkj",
+      "rank": 2,
+      "hot_value": 194098.0,
+      "score": 87.9,
+      "trend": "new",
+      "trend_label": "新上榜",
+      "category": "entertainment",
+      "category_label": "娱乐",
+      "observed_at": "2026-12-08T18:25:24Z"
+    },
+    {
+      "platform": "zhihu",
+      "platform_label": "知乎",
+      "platform_short": "知乎",
+      "platform_color": "#056de8",
+      "external_id": "2113374636914364521",
+      "title": "超4万人请愿更换「梁杰财」案主审法官，其当庭安慰少年嫌犯，称这只是指控而已，该做法是否符合司法规范？",
+      "url": "https://www.zhihu.com/question/2113374636914364521",
+      "rank": 2,
+      "hot_value": 13710000.0,
+      "score": 87.78,
+      "trend": "new",
+      "trend_label": "新上榜",
+      "category": "politics",
+      "category_label": "时政",
+      "observed_at": "2026-12-08T18:25:22Z"
+    },
+    {
       "platform": "zhihu",
       "platform_label": "知乎",
       "platform_short": "知乎",
@@ -2669,6 +2788,23 @@
       "observed_at": "2026-12-04T09:41:33Z"
     },
     {
+      "platform": "douyin",
+      "platform_label": "抖音",
+      "platform_short": "抖音",
+      "platform_color": "#fe2c55",
+      "external_id": "2767863",
+      "title": "第十六届中国航展",
+      "url": "https://www.douyin.com/search/%E7%AC%AC%E5%8D%81%E5%85%AD%E5%B1%8A%E4%B8%AD%E5%9B%BD%E8%88%AA%E5%B1%95",
+      "rank": 3,
+      "hot_value": 11950408.0,
+      "score": 87.43,
+      "trend": "steady",
+      "trend_label": "持平",
+      "category": "other",
+      "category_label": "其他",
+      "observed_at": "2026-12-08T18:25:22Z"
+    },
+    {
       "platform": "zhihu",
       "platform_label": "知乎",
       "platform_short": "知乎",
@@ -2684,40 +2820,6 @@
       "category": "tech",
       "category_label": "科技",
       "observed_at": "2026-12-07T13:25:06Z"
-    },
-    {
-      "platform": "douyin",
-      "platform_label": "抖音",
-      "platform_short": "抖音",
-      "platform_color": "#fe2c55",
-      "external_id": "2767863",
-      "title": "第十六届中国航展",
-      "url": "https://www.douyin.com/search/%E7%AC%AC%E5%8D%81%E5%85%AD%E5%B1%8A%E4%B8%AD%E5%9B%BD%E8%88%AA%E5%B1%95",
-      "rank": 3,
-      "hot_value": 11525153.0,
-      "score": 87.37,
-      "trend": "steady",
-      "trend_label": "持平",
-      "category": "other",
-      "category_label": "其他",
-      "observed_at": "2026-12-08T04:23:59Z"
-    },
-    {
-      "platform": "douyin",
-      "platform_label": "抖音",
-      "platform_short": "抖音",
-      "platform_color": "#fe2c55",
-      "external_id": "2786609",
-      "title": "2026我的旅途之最",
-      "url": "https://www.douyin.com/search/2026%E6%88%91%E7%9A%84%E6%97%85%E9%80%94%E4%B9%8B%E6%9C%80",
-      "rank": 6,
-      "hot_value": 10493909.0,
-      "score": 87.33,
-      "trend": "falling",
-      "trend_label": "降温",
-      "category": "other",
-      "category_label": "其他",
-      "observed_at": "2026-12-08T04:23:59Z"
     },
     {
       "platform": "douyin",
@@ -2822,6 +2924,23 @@
       "observed_at": "2026-12-03T17:18:50Z"
     },
     {
+      "platform": "douyin",
+      "platform_label": "抖音",
+      "platform_short": "抖音",
+      "platform_color": "#fe2c55",
+      "external_id": "2788288",
+      "title": "TE VIT对阵JDG GEN",
+      "url": "https://www.douyin.com/search/TE%20VIT%E5%AF%B9%E9%98%B5JDG%20GEN",
+      "rank": 7,
+      "hot_value": 10335891.0,
+      "score": 86.84,
+      "trend": "new",
+      "trend_label": "新上榜",
+      "category": "other",
+      "category_label": "其他",
+      "observed_at": "2026-12-08T18:25:22Z"
+    },
+    {
       "platform": "bilibili",
       "platform_label": "Bilibili",
       "platform_short": "B站",
@@ -2854,6 +2973,57 @@
       "category": "society",
       "category_label": "社会",
       "observed_at": "2026-11-29T07:26:44Z"
+    },
+    {
+      "platform": "github",
+      "platform_label": "GitHub",
+      "platform_short": "GitHub",
+      "platform_color": "#8b5cf6",
+      "external_id": "RinDig/icm-architect",
+      "title": "RinDig/icm-architect",
+      "url": "https://github.com/RinDig/icm-architect",
+      "rank": 3,
+      "hot_value": 1704.0,
+      "score": 86.71,
+      "trend": "falling",
+      "trend_label": "降温",
+      "category": "tech",
+      "category_label": "科技",
+      "observed_at": "2026-12-08T18:25:23Z"
+    },
+    {
+      "platform": "tieba",
+      "platform_label": "贴吧",
+      "platform_short": "贴吧",
+      "platform_color": "#4e6ef2",
+      "external_id": "28373637",
+      "title": "Key社核心创作者麻枝准逝世",
+      "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28373637&topic_name=Key%E7%A4%BE%E6%A0%B8%E5%BF%83%E5%88%9B%E4%BD%9C%E8%80%85%E9%BA%BB%E6%9E%9D%E5%87%86%E9%80%9D%E4%B8%96",
+      "rank": 1,
+      "hot_value": 2762880.0,
+      "score": 86.67,
+      "trend": "new",
+      "trend_label": "新上榜",
+      "category": "other",
+      "category_label": "其他",
+      "observed_at": "2026-12-08T18:25:23Z"
+    },
+    {
+      "platform": "github",
+      "platform_label": "GitHub",
+      "platform_short": "GitHub",
+      "platform_color": "#8b5cf6",
+      "external_id": "ChromeDevTools/chrome-devtools-mcp",
+      "title": "ChromeDevTools/chrome-devtools-mcp",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "rank": 1,
+      "hot_value": 400.0,
+      "score": 86.66,
+      "trend": "rising",
+      "trend_label": "升温",
+      "category": "other",
+      "category_label": "其他",
+      "observed_at": "2026-12-08T18:25:23Z"
     },
     {
       "platform": "douyin",
@@ -2922,23 +3092,6 @@
       "category": "lifestyle",
       "category_label": "生活",
       "observed_at": "2026-11-27T06:17:06Z"
-    },
-    {
-      "platform": "tieba",
-      "platform_label": "贴吧",
-      "platform_short": "贴吧",
-      "platform_color": "#4e6ef2",
-      "external_id": "28373421",
-      "title": "纽约数千人集会悼念遇袭华人厨师",
-      "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28373421&topic_name=%E7%BA%BD%E7%BA%A6%E6%95%B0%E5%8D%83%E4%BA%BA%E9%9B%86%E4%BC%9A%E6%82%BC%E5%BF%B5%E9%81%87%E8%A2%AD%E5%8D%8E%E4%BA%BA%E5%8E%A8%E5%B8%88",
-      "rank": 2,
-      "hot_value": 1151880.0,
-      "score": 86.16,
-      "trend": "new",
-      "trend_label": "新上榜",
-      "category": "other",
-      "category_label": "其他",
-      "observed_at": "2026-12-08T04:23:59Z"
     },
     {
       "platform": "douyin",
@@ -3024,6 +3177,23 @@
       "category": "other",
       "category_label": "其他",
       "observed_at": "2026-12-05T02:54:33Z"
+    },
+    {
+      "platform": "bilibili",
+      "platform_label": "Bilibili",
+      "platform_short": "B站",
+      "platform_color": "#00a1d6",
+      "external_id": "BV1BdCbzzE8T",
+      "title": "【大鸣王潮1566】新联邦Let's Go",
+      "url": "https://www.bilibili.com/video/BV1BdCbzzE8T",
+      "rank": 3,
+      "hot_value": 156607.0,
+      "score": 85.65,
+      "trend": "new",
+      "trend_label": "新上榜",
+      "category": "other",
+      "category_label": "其他",
+      "observed_at": "2026-12-08T18:25:24Z"
     },
     {
       "platform": "douyin",
@@ -3536,23 +3706,6 @@
       "observed_at": "2026-11-27T18:59:02Z"
     },
     {
-      "platform": "tieba",
-      "platform_label": "贴吧",
-      "platform_short": "贴吧",
-      "platform_color": "#4e6ef2",
-      "external_id": "28373557",
-      "title": "吧友神预言一人之下黑管身份",
-      "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28373557&topic_name=%E5%90%A7%E5%8F%8B%E7%A5%9E%E9%A2%84%E8%A8%80%E4%B8%80%E4%BA%BA%E4%B9%8B%E4%B8%8B%E9%BB%91%E7%AE%A1%E8%BA%AB%E4%BB%BD",
-      "rank": 3,
-      "hot_value": 814128.0,
-      "score": 82.6,
-      "trend": "new",
-      "trend_label": "新上榜",
-      "category": "other",
-      "category_label": "其他",
-      "observed_at": "2026-12-08T04:23:59Z"
-    },
-    {
       "platform": "douyin",
       "platform_label": "抖音",
       "platform_short": "抖音",
@@ -3608,6 +3761,23 @@
       "platform_label": "Bilibili",
       "platform_short": "B站",
       "platform_color": "#00a1d6",
+      "external_id": "BV1QWkXzdEAe",
+      "title": "《无限大》游戏内容介绍",
+      "url": "https://www.bilibili.com/video/BV1QWkXzdEAe",
+      "rank": 5,
+      "hot_value": 5817906.0,
+      "score": 82.53,
+      "trend": "new",
+      "trend_label": "新上榜",
+      "category": "gaming",
+      "category_label": "游戏",
+      "observed_at": "2026-12-08T18:25:24Z"
+    },
+    {
+      "platform": "bilibili",
+      "platform_label": "Bilibili",
+      "platform_short": "B站",
+      "platform_color": "#00a1d6",
       "external_id": "BV1RukxznE3s",
       "title": "香港蔡天凤碎尸案：从案发到宣判，来龙去脉全解析",
       "url": "https://www.bilibili.com/video/BV1RukxznE3s",
@@ -3636,6 +3806,23 @@
       "category": "tech",
       "category_label": "科技",
       "observed_at": "2026-11-30T22:34:48Z"
+    },
+    {
+      "platform": "tieba",
+      "platform_label": "贴吧",
+      "platform_short": "贴吧",
+      "platform_color": "#4e6ef2",
+      "external_id": "28373568",
+      "title": "谁能拿下周年庆十万吧基金",
+      "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28373568&topic_name=%E8%B0%81%E8%83%BD%E6%8B%BF%E4%B8%8B%E5%91%A8%E5%B9%B4%E5%BA%86%E5%8D%81%E4%B8%87%E5%90%A7%E5%9F%BA%E9%87%91",
+      "rank": 2,
+      "hot_value": 2517171.0,
+      "score": 82.33,
+      "trend": "rising",
+      "trend_label": "升温",
+      "category": "finance",
+      "category_label": "财经",
+      "observed_at": "2026-12-08T18:25:23Z"
     },
     {
       "platform": "zhihu",
@@ -3721,6 +3908,23 @@
       "category": "tech",
       "category_label": "科技",
       "observed_at": "2026-11-29T17:51:00Z"
+    },
+    {
+      "platform": "tieba",
+      "platform_label": "贴吧",
+      "platform_short": "贴吧",
+      "platform_color": "#4e6ef2",
+      "external_id": "28373649",
+      "title": "大肥鱼连入围感言都自己发",
+      "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28373649&topic_name=%E5%A4%A7%E8%82%A5%E9%B1%BC%E8%BF%9E%E5%85%A5%E5%9B%B4%E6%84%9F%E8%A8%80%E9%83%BD%E8%87%AA%E5%B7%B1%E5%8F%91",
+      "rank": 3,
+      "hot_value": 2396268.0,
+      "score": 82.11,
+      "trend": "new",
+      "trend_label": "新上榜",
+      "category": "other",
+      "category_label": "其他",
+      "observed_at": "2026-12-08T18:25:23Z"
     },
     {
       "platform": "zhihu",
@@ -3840,210 +4044,6 @@
       "category": "other",
       "category_label": "其他",
       "observed_at": "2026-12-06T20:30:37Z"
-    },
-    {
-      "platform": "douyin",
-      "platform_label": "抖音",
-      "platform_short": "抖音",
-      "platform_color": "#fe2c55",
-      "external_id": "2778366",
-      "title": "金正恩参观天津港",
-      "url": "https://www.douyin.com/search/%E9%87%91%E6%AD%A3%E6%81%A9%E5%8F%82%E8%A7%82%E5%A4%A9%E6%B4%A5%E6%B8%AF",
-      "rank": 9,
-      "hot_value": 9397509.0,
-      "score": 81.29,
-      "trend": "new",
-      "trend_label": "新上榜",
-      "category": "other",
-      "category_label": "其他",
-      "observed_at": "2026-12-03T17:18:50Z"
-    },
-    {
-      "platform": "bilibili",
-      "platform_label": "Bilibili",
-      "platform_short": "B站",
-      "platform_color": "#00a1d6",
-      "external_id": "BV1oSyJz1EiC",
-      "title": "“别人过得好 你就要扣自己的分吗”",
-      "url": "https://www.bilibili.com/video/BV1oSyJz1EiC",
-      "rank": 2,
-      "hot_value": 4261919.0,
-      "score": 81.2,
-      "trend": "new",
-      "trend_label": "新上榜",
-      "category": "other",
-      "category_label": "其他",
-      "observed_at": "2026-11-27T06:17:07Z"
-    },
-    {
-      "platform": "douyin",
-      "platform_label": "抖音",
-      "platform_short": "抖音",
-      "platform_color": "#fe2c55",
-      "external_id": "2767377",
-      "title": "拿破仑夹克轻松拿捏秋冬混搭风",
-      "url": "https://www.douyin.com/search/%E6%8B%BF%E7%A0%B4%E4%BB%91%E5%A4%B9%E5%85%8B%E8%BD%BB%E6%9D%BE%E6%8B%BF%E6%8D%8F%E7%A7%8B%E5%86%AC%E6%B7%B7%E6%90%AD%E9%A3%8E",
-      "rank": 7,
-      "hot_value": 9471607.0,
-      "score": 81.18,
-      "trend": "rising",
-      "trend_label": "升温",
-      "category": "other",
-      "category_label": "其他",
-      "observed_at": "2026-11-28T15:31:49Z"
-    },
-    {
-      "platform": "zhihu",
-      "platform_label": "知乎",
-      "platform_short": "知乎",
-      "platform_color": "#056de8",
-      "external_id": "2109705664087816135",
-      "title": "如何评价冯骥在《后 AI 时代最重要的问题》一文中的思考和想法？",
-      "url": "https://www.zhihu.com/question/2109705664087816135",
-      "rank": 5,
-      "hot_value": 2340000.0,
-      "score": 81.13,
-      "trend": "new",
-      "trend_label": "新上榜",
-      "category": "tech",
-      "category_label": "科技",
-      "observed_at": "2026-11-28T03:19:24Z"
-    },
-    {
-      "platform": "douyin",
-      "platform_label": "抖音",
-      "platform_short": "抖音",
-      "platform_color": "#fe2c55",
-      "external_id": "2775887",
-      "title": "在新疆的每分每秒都超幸福",
-      "url": "https://www.douyin.com/search/%E5%9C%A8%E6%96%B0%E7%96%86%E7%9A%84%E6%AF%8F%E5%88%86%E6%AF%8F%E7%A7%92%E9%83%BD%E8%B6%85%E5%B9%B8%E7%A6%8F",
-      "rank": 9,
-      "hot_value": 8598383.0,
-      "score": 80.98,
-      "trend": "new",
-      "trend_label": "新上榜",
-      "category": "other",
-      "category_label": "其他",
-      "observed_at": "2026-12-02T15:08:18Z"
-    },
-    {
-      "platform": "douyin",
-      "platform_label": "抖音",
-      "platform_short": "抖音",
-      "platform_color": "#fe2c55",
-      "external_id": "2771484",
-      "title": "英超埃弗顿1:1利物浦",
-      "url": "https://www.douyin.com/search/%E8%8B%B1%E8%B6%85%E5%9F%83%E5%BC%97%E9%A1%BF1%3A1%E5%88%A9%E7%89%A9%E6%B5%A6",
-      "rank": 9,
-      "hot_value": 9136482.0,
-      "score": 80.87,
-      "trend": "falling",
-      "trend_label": "降温",
-      "category": "sports",
-      "category_label": "体育",
-      "observed_at": "2026-11-30T00:15:08Z"
-    },
-    {
-      "platform": "douyin",
-      "platform_label": "抖音",
-      "platform_short": "抖音",
-      "platform_color": "#fe2c55",
-      "external_id": "2768914",
-      "title": "2027国考计划招录3.57万人",
-      "url": "https://www.douyin.com/search/2027%E5%9B%BD%E8%80%83%E8%AE%A1%E5%88%92%E6%8B%9B%E5%BD%953.57%E4%B8%87%E4%BA%BA",
-      "rank": 8,
-      "hot_value": 9433547.0,
-      "score": 80.85,
-      "trend": "new",
-      "trend_label": "新上榜",
-      "category": "other",
-      "category_label": "其他",
-      "observed_at": "2026-11-28T23:40:42Z"
-    },
-    {
-      "platform": "douyin",
-      "platform_label": "抖音",
-      "platform_short": "抖音",
-      "platform_color": "#fe2c55",
-      "external_id": "2785348",
-      "title": "火箭主场121:110战胜太阳",
-      "url": "https://www.douyin.com/search/%E7%81%AB%E7%AE%AD%E4%B8%BB%E5%9C%BA121%3A110%E6%88%98%E8%83%9C%E5%A4%AA%E9%98%B3",
-      "rank": 10,
-      "hot_value": 9301125.0,
-      "score": 80.85,
-      "trend": "new",
-      "trend_label": "新上榜",
-      "category": "other",
-      "category_label": "其他",
-      "observed_at": "2026-12-07T02:33:16Z"
-    },
-    {
-      "platform": "douyin",
-      "platform_label": "抖音",
-      "platform_short": "抖音",
-      "platform_color": "#fe2c55",
-      "external_id": "2770561",
-      "title": "寰际杭州双职业赛",
-      "url": "https://www.douyin.com/search/%E5%AF%B0%E9%99%85%E6%9D%AD%E5%B7%9E%E5%8F%8C%E8%81%8C%E4%B8%9A%E8%B5%9B",
-      "rank": 10,
-      "hot_value": 9234728.0,
-      "score": 80.77,
-      "trend": "new",
-      "trend_label": "新上榜",
-      "category": "other",
-      "category_label": "其他",
-      "observed_at": "2026-11-29T07:26:44Z"
-    },
-    {
-      "platform": "zhihu",
-      "platform_label": "知乎",
-      "platform_short": "知乎",
-      "platform_color": "#056de8",
-      "external_id": "2113016033703368335",
-      "title": "如何看视频博主「无穷小亮的科普日常」所讨论的「基围虾」问题？",
-      "url": "https://www.zhihu.com/question/2113016033703368335",
-      "rank": 4,
-      "hot_value": 2080000.0,
-      "score": 80.65,
-      "trend": "new",
-      "trend_label": "新上榜",
-      "category": "other",
-      "category_label": "其他",
-      "observed_at": "2026-12-07T13:25:06Z"
-    },
-    {
-      "platform": "zhihu",
-      "platform_label": "知乎",
-      "platform_short": "知乎",
-      "platform_color": "#056de8",
-      "external_id": "2110293899809920117",
-      "title": "韩国主播展开iPhoneDuo时手机当场爆屏，问题出在哪里？苹果是否有必要主动召回或更换问题批次手机？",
-      "url": "https://www.zhihu.com/question/2110293899809920117",
-      "rank": 4,
-      "hot_value": 3540000.0,
-      "score": 80.58,
-      "trend": "new",
-      "trend_label": "新上榜",
-      "category": "tech",
-      "category_label": "科技",
-      "observed_at": "2026-11-30T08:33:20Z"
-    },
-    {
-      "platform": "douyin",
-      "platform_label": "抖音",
-      "platform_short": "抖音",
-      "platform_color": "#fe2c55",
-      "external_id": "2774047",
-      "title": "固体草莓奶茶挖着吃好上头",
-      "url": "https://www.douyin.com/search/%E5%9B%BA%E4%BD%93%E8%8D%89%E8%8E%93%E5%A5%B6%E8%8C%B6%E6%8C%96%E7%9D%80%E5%90%83%E5%A5%BD%E4%B8%8A%E5%A4%B4",
-      "rank": 9,
-      "hot_value": 8237210.0,
-      "score": 80.54,
-      "trend": "new",
-      "trend_label": "新上榜",
-      "category": "other",
-      "category_label": "其他",
-      "observed_at": "2026-12-01T16:05:29Z"
     }
   ],
   "keywords": [
@@ -4082,6 +4082,14 @@
       "score": 8.91
     },
     {
+      "term": "看待",
+      "count": 8,
+      "platforms": [
+        "zhihu"
+      ],
+      "score": 8.8
+    },
+    {
       "term": "deepseek",
       "count": 5,
       "platforms": [
@@ -4091,28 +4099,12 @@
       "score": 8.775
     },
     {
-      "term": "如何看",
-      "count": 7,
-      "platforms": [
-        "zhihu"
-      ],
-      "score": 8.05
-    },
-    {
-      "term": "看待",
-      "count": 7,
-      "platforms": [
-        "zhihu"
-      ],
-      "score": 7.7
-    },
-    {
       "term": "如何看待",
-      "count": 6,
+      "count": 7,
       "platforms": [
         "zhihu"
       ],
-      "score": 7.2
+      "score": 8.4
     },
     {
       "term": "巴基斯坦",
@@ -4122,16 +4114,6 @@
         "zhihu"
       ],
       "score": 6.48
-    },
-    {
-      "term": "华人厨师",
-      "count": 3,
-      "platforms": [
-        "douyin",
-        "tieba",
-        "zhihu"
-      ],
-      "score": 6.12
     },
     {
       "term": "信息",
@@ -4188,24 +4170,14 @@
       "score": 5.94
     },
     {
-      "term": "纽约",
+      "term": "麻枝准",
       "count": 3,
       "platforms": [
-        "douyin",
+        "bilibili",
         "tieba",
         "zhihu"
       ],
-      "score": 5.61
-    },
-    {
-      "term": "遇袭",
-      "count": 3,
-      "platforms": [
-        "douyin",
-        "tieba",
-        "zhihu"
-      ],
-      "score": 5.61
+      "score": 5.865
     },
     {
       "term": "信号",
@@ -4222,10 +4194,97 @@
         "douyin"
       ],
       "score": 5.5
+    },
+    {
+      "term": "中国男篮",
+      "count": 3,
+      "platforms": [
+        "douyin",
+        "zhihu"
+      ],
+      "score": 4.86
+    },
+    {
+      "term": "中国航展",
+      "count": 3,
+      "platforms": [
+        "douyin",
+        "zhihu"
+      ],
+      "score": 4.86
+    },
+    {
+      "term": "坦航天员",
+      "count": 3,
+      "platforms": [
+        "douyin",
+        "zhihu"
+      ],
+      "score": 4.86
     }
   ],
   "clusters": [],
   "recent_runs": [
+    {
+      "id": 150,
+      "platform": "github",
+      "status": "success",
+      "item_count": 20,
+      "duration_ms": 1740,
+      "started_at": "2026-12-08T18:25:22Z",
+      "finished_at": "2026-12-08T18:25:23Z",
+      "source": "trending-daily"
+    },
+    {
+      "id": 149,
+      "platform": "reddit",
+      "status": "failed",
+      "item_count": 0,
+      "duration_ms": 48,
+      "started_at": "2026-12-08T18:25:22Z",
+      "finished_at": "2026-12-08T18:25:22Z",
+      "source": null
+    },
+    {
+      "id": 148,
+      "platform": "tieba",
+      "status": "success",
+      "item_count": 20,
+      "duration_ms": 1847,
+      "started_at": "2026-12-08T18:25:21Z",
+      "finished_at": "2026-12-08T18:25:23Z",
+      "source": "topicList"
+    },
+    {
+      "id": 147,
+      "platform": "douyin",
+      "status": "success",
+      "item_count": 20,
+      "duration_ms": 1251,
+      "started_at": "2026-12-08T18:25:21Z",
+      "finished_at": "2026-12-08T18:25:22Z",
+      "source": "hot-search"
+    },
+    {
+      "id": 146,
+      "platform": "zhihu",
+      "status": "success",
+      "item_count": 20,
+      "duration_ms": 1012,
+      "started_at": "2026-12-08T18:25:21Z",
+      "finished_at": "2026-12-08T18:25:22Z",
+      "source": "hot-list"
+    },
+    {
+      "id": 145,
+      "platform": "bilibili",
+      "status": "success",
+      "item_count": 20,
+      "duration_ms": 3595,
+      "started_at": "2026-12-08T18:25:21Z",
+      "finished_at": "2026-12-08T18:25:24Z",
+      "source": "popular"
+    },
     {
       "id": 144,
       "platform": "github",
@@ -4284,66 +4343,6 @@
       "duration_ms": 2209,
       "started_at": "2026-12-08T04:23:57Z",
       "finished_at": "2026-12-08T04:23:59Z",
-      "source": "ranking"
-    },
-    {
-      "id": 138,
-      "platform": "github",
-      "status": "success",
-      "item_count": 16,
-      "duration_ms": 1445,
-      "started_at": "2026-12-07T13:25:06Z",
-      "finished_at": "2026-12-07T13:25:07Z",
-      "source": "trending-daily"
-    },
-    {
-      "id": 137,
-      "platform": "reddit",
-      "status": "failed",
-      "item_count": 0,
-      "duration_ms": 213,
-      "started_at": "2026-12-07T13:25:06Z",
-      "finished_at": "2026-12-07T13:25:06Z",
-      "source": null
-    },
-    {
-      "id": 136,
-      "platform": "tieba",
-      "status": "success",
-      "item_count": 20,
-      "duration_ms": 3860,
-      "started_at": "2026-12-07T13:25:04Z",
-      "finished_at": "2026-12-07T13:25:08Z",
-      "source": "topicList"
-    },
-    {
-      "id": 135,
-      "platform": "douyin",
-      "status": "success",
-      "item_count": 20,
-      "duration_ms": 1162,
-      "started_at": "2026-12-07T13:25:04Z",
-      "finished_at": "2026-12-07T13:25:06Z",
-      "source": "hot-search"
-    },
-    {
-      "id": 134,
-      "platform": "zhihu",
-      "status": "success",
-      "item_count": 20,
-      "duration_ms": 1370,
-      "started_at": "2026-12-07T13:25:04Z",
-      "finished_at": "2026-12-07T13:25:06Z",
-      "source": "hot-list"
-    },
-    {
-      "id": 133,
-      "platform": "bilibili",
-      "status": "success",
-      "item_count": 20,
-      "duration_ms": 2279,
-      "started_at": "2026-12-07T13:25:04Z",
-      "finished_at": "2026-12-07T13:25:07Z",
       "source": "ranking"
     }
   ],
