@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11T05:52:24Z",
-  "data_through": "2026-12-11T05:52:24Z",
+  "generated_at": "2026-12-11T23:30:19Z",
+  "data_through": "2026-12-11T23:30:19Z",
   "source": {
     "name": "HotPulse",
     "version": "0.1.0",
@@ -9,17 +9,17 @@
   },
   "stats": {
     "topics": 200,
-    "total_topics": 1287,
-    "snapshots": 2750,
-    "runs": 174,
+    "total_topics": 1344,
+    "snapshots": 2845,
+    "runs": 180,
     "platforms": 6,
     "active_platforms": 5,
-    "average_score": 92.41,
+    "average_score": 92.61,
     "max_score": 100.0
   },
   "trends": {
-    "new": 161,
-    "rising": 17,
+    "new": 159,
+    "rising": 19,
     "steady": 15,
     "falling": 7
   },
@@ -32,22 +32,12 @@
     {
       "key": "tech",
       "label": "科技",
-      "count": 27
+      "count": 28
     },
     {
       "key": "society",
       "label": "社会",
-      "count": 13
-    },
-    {
-      "key": "gaming",
-      "label": "游戏",
-      "count": 8
-    },
-    {
-      "key": "sports",
-      "label": "体育",
-      "count": 8
+      "count": 15
     },
     {
       "key": "finance",
@@ -55,8 +45,18 @@
       "count": 7
     },
     {
+      "key": "gaming",
+      "label": "游戏",
+      "count": 7
+    },
+    {
       "key": "lifestyle",
       "label": "生活",
+      "count": 7
+    },
+    {
+      "key": "sports",
+      "label": "体育",
       "count": 7
     },
     {
@@ -67,7 +67,7 @@
     {
       "key": "entertainment",
       "label": "娱乐",
-      "count": 3
+      "count": 2
     },
     {
       "key": "education",
@@ -89,16 +89,16 @@
       "icon": "tv",
       "enabled": true,
       "weight": 1.0,
-      "count": 8,
-      "last_seen": "2026-12-11T05:52:23Z",
+      "count": 9,
+      "last_seen": "2026-12-11T23:30:18Z",
       "last_run": {
-        "id": 169,
+        "id": 175,
         "platform": "bilibili",
         "status": "success",
         "item_count": 20,
-        "duration_ms": 2080,
-        "started_at": "2026-12-11T05:52:21Z",
-        "finished_at": "2026-12-11T05:52:23Z",
+        "duration_ms": 1921,
+        "started_at": "2026-12-11T23:30:16Z",
+        "finished_at": "2026-12-11T23:30:18Z",
         "source": "ranking"
       },
       "top": [
@@ -118,23 +118,6 @@
           "category": "other",
           "category_label": "其他",
           "observed_at": "2026-12-08T18:25:24Z"
-        },
-        {
-          "platform": "bilibili",
-          "platform_label": "Bilibili",
-          "platform_short": "B站",
-          "platform_color": "#00a1d6",
-          "external_id": "BV1uPCvzzEGC",
-          "title": "沈腾·斯内普在霍格沃茨的第一堂课",
-          "url": "https://www.bilibili.com/video/BV1uPCvzzEGC",
-          "rank": 1,
-          "hot_value": 6613854.0,
-          "score": 88.07,
-          "trend": "steady",
-          "trend_label": "持平",
-          "category": "tech",
-          "category_label": "科技",
-          "observed_at": "2026-12-11T05:52:23Z"
         },
         {
           "platform": "bilibili",
@@ -175,6 +158,23 @@
           "platform_label": "Bilibili",
           "platform_short": "B站",
           "platform_color": "#00a1d6",
+          "external_id": "BV1uPCvzzEGC",
+          "title": "沈腾·斯内普在霍格沃茨的第一堂课",
+          "url": "https://www.bilibili.com/video/BV1uPCvzzEGC",
+          "rank": 1,
+          "hot_value": 8219136.0,
+          "score": 87.18,
+          "trend": "steady",
+          "trend_label": "持平",
+          "category": "tech",
+          "category_label": "科技",
+          "observed_at": "2026-12-11T23:30:18Z"
+        },
+        {
+          "platform": "bilibili",
+          "platform_label": "Bilibili",
+          "platform_short": "B站",
+          "platform_color": "#00a1d6",
           "external_id": "BV1Y11kzrEMd",
           "title": "《不完全燃烧》首曝PV | 原爆点",
           "url": "https://www.bilibili.com/video/BV1Y11kzrEMd",
@@ -197,16 +197,16 @@
       "icon": "question",
       "enabled": true,
       "weight": 1.0,
-      "count": 45,
-      "last_seen": "2026-12-11T05:52:22Z",
+      "count": 46,
+      "last_seen": "2026-12-11T23:30:18Z",
       "last_run": {
-        "id": 170,
+        "id": 176,
         "platform": "zhihu",
         "status": "success",
         "item_count": 20,
-        "duration_ms": 1467,
-        "started_at": "2026-12-11T05:52:21Z",
-        "finished_at": "2026-12-11T05:52:22Z",
+        "duration_ms": 1913,
+        "started_at": "2026-12-11T23:30:16Z",
+        "finished_at": "2026-12-11T23:30:18Z",
         "source": "hot-list"
       },
       "top": [
@@ -306,15 +306,15 @@
       "enabled": true,
       "weight": 1.1,
       "count": 135,
-      "last_seen": "2026-12-11T05:52:22Z",
+      "last_seen": "2026-12-11T23:30:17Z",
       "last_run": {
-        "id": 171,
+        "id": 177,
         "platform": "douyin",
         "status": "success",
         "item_count": 20,
-        "duration_ms": 1468,
-        "started_at": "2026-12-11T05:52:21Z",
-        "finished_at": "2026-12-11T05:52:22Z",
+        "duration_ms": 933,
+        "started_at": "2026-12-11T23:30:16Z",
+        "finished_at": "2026-12-11T23:30:17Z",
         "source": "hot-search"
       },
       "top": [
@@ -413,16 +413,16 @@
       "icon": "comments",
       "enabled": true,
       "weight": 0.9,
-      "count": 5,
-      "last_seen": "2026-12-11T05:52:24Z",
+      "count": 3,
+      "last_seen": "2026-12-11T23:30:19Z",
       "last_run": {
-        "id": 172,
+        "id": 178,
         "platform": "tieba",
         "status": "success",
         "item_count": 20,
-        "duration_ms": 3106,
-        "started_at": "2026-12-11T05:52:21Z",
-        "finished_at": "2026-12-11T05:52:24Z",
+        "duration_ms": 2831,
+        "started_at": "2026-12-11T23:30:16Z",
+        "finished_at": "2026-12-11T23:30:19Z",
         "source": "topicList"
       },
       "top": [
@@ -448,23 +448,6 @@
           "platform_label": "贴吧",
           "platform_short": "贴吧",
           "platform_color": "#4e6ef2",
-          "external_id": "28374327",
-          "title": "吧友堆的雪人上央视了",
-          "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28374327&topic_name=%E5%90%A7%E5%8F%8B%E5%A0%86%E7%9A%84%E9%9B%AA%E4%BA%BA%E4%B8%8A%E5%A4%AE%E8%A7%86%E4%BA%86",
-          "rank": 1,
-          "hot_value": 2426880.0,
-          "score": 89.53,
-          "trend": "new",
-          "trend_label": "新上榜",
-          "category": "gaming",
-          "category_label": "游戏",
-          "observed_at": "2026-12-11T05:52:24Z"
-        },
-        {
-          "platform": "tieba",
-          "platform_label": "贴吧",
-          "platform_short": "贴吧",
-          "platform_color": "#4e6ef2",
           "external_id": "28373202",
           "title": "沈海高速隧道起火事故致22死",
           "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28373202&topic_name=%E6%B2%88%E6%B5%B7%E9%AB%98%E9%80%9F%E9%9A%A7%E9%81%93%E8%B5%B7%E7%81%AB%E4%BA%8B%E6%95%85%E8%87%B422%E6%AD%BB",
@@ -482,34 +465,17 @@
           "platform_label": "贴吧",
           "platform_short": "贴吧",
           "platform_color": "#4e6ef2",
-          "external_id": "28374296",
-          "title": "TGA2026年度游戏大选",
-          "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28374296&topic_name=TGA2026%E5%B9%B4%E5%BA%A6%E6%B8%B8%E6%88%8F%E5%A4%A7%E9%80%89",
-          "rank": 2,
-          "hot_value": 1878997.0,
-          "score": 85.86,
+          "external_id": "28374329",
+          "title": "GTA6获TGA年度游戏",
+          "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28374329&topic_name=GTA6%E8%8E%B7TGA%E5%B9%B4%E5%BA%A6%E6%B8%B8%E6%88%8F",
+          "rank": 1,
+          "hot_value": 1544100.0,
+          "score": 84.65,
           "trend": "new",
           "trend_label": "新上榜",
           "category": "gaming",
           "category_label": "游戏",
-          "observed_at": "2026-12-11T05:52:24Z"
-        },
-        {
-          "platform": "tieba",
-          "platform_label": "贴吧",
-          "platform_short": "贴吧",
-          "platform_color": "#4e6ef2",
-          "external_id": "28370566",
-          "title": "富兰克林娃娃吧老吧友又发重磅私藏",
-          "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28370566&topic_name=%E5%AF%8C%E5%85%B0%E5%85%8B%E6%9E%97%E5%A8%83%E5%A8%83%E5%90%A7%E8%80%81%E5%90%A7%E5%8F%8B%E5%8F%88%E5%8F%91%E9%87%8D%E7%A3%85%E7%A7%81%E8%97%8F",
-          "rank": 3,
-          "hot_value": 2574152.0,
-          "score": 84.43,
-          "trend": "new",
-          "trend_label": "新上榜",
-          "category": "tech",
-          "category_label": "科技",
-          "observed_at": "2026-11-29T07:26:45Z"
+          "observed_at": "2026-12-11T23:30:19Z"
         }
       ]
     },
@@ -524,13 +490,13 @@
       "count": 0,
       "last_seen": null,
       "last_run": {
-        "id": 173,
+        "id": 179,
         "platform": "reddit",
         "status": "failed",
         "item_count": 0,
-        "duration_ms": 143,
-        "started_at": "2026-12-11T05:52:22Z",
-        "finished_at": "2026-12-11T05:52:22Z",
+        "duration_ms": 297,
+        "started_at": "2026-12-11T23:30:17Z",
+        "finished_at": "2026-12-11T23:30:18Z",
         "source": null
       },
       "top": []
@@ -544,15 +510,15 @@
       "enabled": true,
       "weight": 1.0,
       "count": 7,
-      "last_seen": "2026-12-11T05:52:23Z",
+      "last_seen": "2026-12-11T23:30:19Z",
       "last_run": {
-        "id": 174,
+        "id": 180,
         "platform": "github",
         "status": "success",
-        "item_count": 12,
-        "duration_ms": 1305,
-        "started_at": "2026-12-11T05:52:22Z",
-        "finished_at": "2026-12-11T05:52:23Z",
+        "item_count": 15,
+        "duration_ms": 1157,
+        "started_at": "2026-12-11T23:30:18Z",
+        "finished_at": "2026-12-11T23:30:19Z",
         "source": "trending-daily"
       },
       "top": [
@@ -595,17 +561,17 @@
           "platform_label": "GitHub",
           "platform_short": "GitHub",
           "platform_color": "#8b5cf6",
-          "external_id": "langbot-app/LangBot",
-          "title": "langbot-app/LangBot",
-          "url": "https://github.com/langbot-app/LangBot",
+          "external_id": "mksglu/context-mode",
+          "title": "mksglu/context-mode",
+          "url": "https://github.com/mksglu/context-mode",
           "rank": 1,
-          "hot_value": 832.0,
-          "score": 88.66,
+          "hot_value": 469.0,
+          "score": 87.61,
           "trend": "rising",
           "trend_label": "升温",
           "category": "tech",
           "category_label": "科技",
-          "observed_at": "2026-12-11T05:52:23Z"
+          "observed_at": "2026-12-11T23:30:19Z"
         },
         {
           "platform": "github",
@@ -950,6 +916,23 @@
       "category": "other",
       "category_label": "其他",
       "observed_at": "2026-12-11T05:52:22Z"
+    },
+    {
+      "platform": "douyin",
+      "platform_label": "抖音",
+      "platform_short": "抖音",
+      "platform_color": "#fe2c55",
+      "external_id": "2797492",
+      "title": "习近平将赴美出席G20峰会",
+      "url": "https://www.douyin.com/search/%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%B0%86%E8%B5%B4%E7%BE%8E%E5%87%BA%E5%B8%ADG20%E5%B3%B0%E4%BC%9A",
+      "rank": 2,
+      "hot_value": 11820405.0,
+      "score": 100.0,
+      "trend": "new",
+      "trend_label": "新上榜",
+      "category": "other",
+      "category_label": "其他",
+      "observed_at": "2026-12-11T23:30:17Z"
     },
     {
       "platform": "douyin",
@@ -1670,6 +1653,23 @@
       "platform_label": "抖音",
       "platform_short": "抖音",
       "platform_color": "#fe2c55",
+      "external_id": "2798738",
+      "title": "金砖国家治国理政研讨会举办",
+      "url": "https://www.douyin.com/search/%E9%87%91%E7%A0%96%E5%9B%BD%E5%AE%B6%E6%B2%BB%E5%9B%BD%E7%90%86%E6%94%BF%E7%A0%94%E8%AE%A8%E4%BC%9A%E4%B8%BE%E5%8A%9E",
+      "rank": 4,
+      "hot_value": 11577555.0,
+      "score": 96.41,
+      "trend": "new",
+      "trend_label": "新上榜",
+      "category": "other",
+      "category_label": "其他",
+      "observed_at": "2026-12-11T23:30:17Z"
+    },
+    {
+      "platform": "douyin",
+      "platform_label": "抖音",
+      "platform_short": "抖音",
+      "platform_color": "#fe2c55",
       "external_id": "2777048",
       "title": "湖南省委原书记沈晓明被查",
       "url": "https://www.douyin.com/search/%E6%B9%96%E5%8D%97%E7%9C%81%E5%A7%94%E5%8E%9F%E4%B9%A6%E8%AE%B0%E6%B2%88%E6%99%93%E6%98%8E%E8%A2%AB%E6%9F%A5",
@@ -2248,23 +2248,6 @@
       "platform_label": "抖音",
       "platform_short": "抖音",
       "platform_color": "#fe2c55",
-      "external_id": "2796220",
-      "title": "内塔尼亚胡下台意味着什么",
-      "url": "https://www.douyin.com/search/%E5%86%85%E5%A1%94%E5%B0%BC%E4%BA%9A%E8%83%A1%E4%B8%8B%E5%8F%B0%E6%84%8F%E5%91%B3%E7%9D%80%E4%BB%80%E4%B9%88",
-      "rank": 6,
-      "hot_value": 10589296.0,
-      "score": 92.22,
-      "trend": "new",
-      "trend_label": "新上榜",
-      "category": "other",
-      "category_label": "其他",
-      "observed_at": "2026-12-11T05:52:22Z"
-    },
-    {
-      "platform": "douyin",
-      "platform_label": "抖音",
-      "platform_short": "抖音",
-      "platform_color": "#fe2c55",
       "external_id": "2768725",
       "title": "坐火车的正确打开方式",
       "url": "https://www.douyin.com/search/%E5%9D%90%E7%81%AB%E8%BD%A6%E7%9A%84%E6%AD%A3%E7%A1%AE%E6%89%93%E5%BC%80%E6%96%B9%E5%BC%8F",
@@ -2537,6 +2520,23 @@
       "platform_label": "知乎",
       "platform_short": "知乎",
       "platform_color": "#056de8",
+      "external_id": "2114745933741168027",
+      "title": "女子雨夜驾车在高速上逆行近 50 公里，车速飙至 136 km/h，最终获刑三年，如何从法律角度解读？",
+      "url": "https://www.zhihu.com/question/2114745933741168027",
+      "rank": 2,
+      "hot_value": 2130000.0,
+      "score": 90.74,
+      "trend": "new",
+      "trend_label": "新上榜",
+      "category": "society",
+      "category_label": "社会",
+      "observed_at": "2026-12-11T23:30:18Z"
+    },
+    {
+      "platform": "zhihu",
+      "platform_label": "知乎",
+      "platform_short": "知乎",
+      "platform_color": "#056de8",
       "external_id": "2111029293514020404",
       "title": "车企 11 月交付成绩单出炉，小鹏单月首次突破 6 万台，小米交付超 5 万台，如何评价各家车企表现？",
       "url": "https://www.zhihu.com/question/2111029293514020404",
@@ -2686,6 +2686,40 @@
       "observed_at": "2026-12-03T17:18:50Z"
     },
     {
+      "platform": "douyin",
+      "platform_label": "抖音",
+      "platform_short": "抖音",
+      "platform_color": "#fe2c55",
+      "external_id": "2796220",
+      "title": "内塔尼亚胡下台意味着什么",
+      "url": "https://www.douyin.com/search/%E5%86%85%E5%A1%94%E5%B0%BC%E4%BA%9A%E8%83%A1%E4%B8%8B%E5%8F%B0%E6%84%8F%E5%91%B3%E7%9D%80%E4%BB%80%E4%B9%88",
+      "rank": 5,
+      "hot_value": 11461095.0,
+      "score": 89.8,
+      "trend": "rising",
+      "trend_label": "升温",
+      "category": "other",
+      "category_label": "其他",
+      "observed_at": "2026-12-11T23:30:17Z"
+    },
+    {
+      "platform": "douyin",
+      "platform_label": "抖音",
+      "platform_short": "抖音",
+      "platform_color": "#fe2c55",
+      "external_id": "2798484",
+      "title": "四六级作文预测",
+      "url": "https://www.douyin.com/search/%E5%9B%9B%E5%85%AD%E7%BA%A7%E4%BD%9C%E6%96%87%E9%A2%84%E6%B5%8B",
+      "rank": 6,
+      "hot_value": 10805948.0,
+      "score": 89.74,
+      "trend": "new",
+      "trend_label": "新上榜",
+      "category": "other",
+      "category_label": "其他",
+      "observed_at": "2026-12-11T23:30:17Z"
+    },
+    {
       "platform": "tieba",
       "platform_label": "贴吧",
       "platform_short": "贴吧",
@@ -2703,21 +2737,21 @@
       "observed_at": "2026-12-10T09:37:23Z"
     },
     {
-      "platform": "tieba",
-      "platform_label": "贴吧",
-      "platform_short": "贴吧",
-      "platform_color": "#4e6ef2",
-      "external_id": "28374327",
-      "title": "吧友堆的雪人上央视了",
-      "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28374327&topic_name=%E5%90%A7%E5%8F%8B%E5%A0%86%E7%9A%84%E9%9B%AA%E4%BA%BA%E4%B8%8A%E5%A4%AE%E8%A7%86%E4%BA%86",
+      "platform": "zhihu",
+      "platform_label": "知乎",
+      "platform_short": "知乎",
+      "platform_color": "#056de8",
+      "external_id": "2114356895775584847",
+      "title": "纽约游民入室杀害62岁华裔妇女，为何纽约作为世界级城市，接连被曝出极为恶劣的针对华裔暴力事件？",
+      "url": "https://www.zhihu.com/question/2114356895775584847",
       "rank": 1,
-      "hot_value": 2426880.0,
-      "score": 89.53,
+      "hot_value": 3260000.0,
+      "score": 89.51,
       "trend": "new",
       "trend_label": "新上榜",
-      "category": "gaming",
-      "category_label": "游戏",
-      "observed_at": "2026-12-11T05:52:24Z"
+      "category": "society",
+      "category_label": "社会",
+      "observed_at": "2026-12-11T23:30:18Z"
     },
     {
       "platform": "zhihu",
@@ -2907,23 +2941,6 @@
       "observed_at": "2026-11-30T08:33:20Z"
     },
     {
-      "platform": "github",
-      "platform_label": "GitHub",
-      "platform_short": "GitHub",
-      "platform_color": "#8b5cf6",
-      "external_id": "langbot-app/LangBot",
-      "title": "langbot-app/LangBot",
-      "url": "https://github.com/langbot-app/LangBot",
-      "rank": 1,
-      "hot_value": 832.0,
-      "score": 88.66,
-      "trend": "rising",
-      "trend_label": "升温",
-      "category": "tech",
-      "category_label": "科技",
-      "observed_at": "2026-12-11T05:52:23Z"
-    },
-    {
       "platform": "douyin",
       "platform_label": "抖音",
       "platform_short": "抖音",
@@ -2990,23 +3007,6 @@
       "category": "tech",
       "category_label": "科技",
       "observed_at": "2026-11-30T08:33:20Z"
-    },
-    {
-      "platform": "bilibili",
-      "platform_label": "Bilibili",
-      "platform_short": "B站",
-      "platform_color": "#00a1d6",
-      "external_id": "BV1uPCvzzEGC",
-      "title": "沈腾·斯内普在霍格沃茨的第一堂课",
-      "url": "https://www.bilibili.com/video/BV1uPCvzzEGC",
-      "rank": 1,
-      "hot_value": 6613854.0,
-      "score": 88.07,
-      "trend": "steady",
-      "trend_label": "持平",
-      "category": "tech",
-      "category_label": "科技",
-      "observed_at": "2026-12-11T05:52:23Z"
     },
     {
       "platform": "douyin",
@@ -3128,6 +3128,23 @@
       "observed_at": "2026-12-08T04:23:58Z"
     },
     {
+      "platform": "github",
+      "platform_label": "GitHub",
+      "platform_short": "GitHub",
+      "platform_color": "#8b5cf6",
+      "external_id": "mksglu/context-mode",
+      "title": "mksglu/context-mode",
+      "url": "https://github.com/mksglu/context-mode",
+      "rank": 1,
+      "hot_value": 469.0,
+      "score": 87.61,
+      "trend": "rising",
+      "trend_label": "升温",
+      "category": "tech",
+      "category_label": "科技",
+      "observed_at": "2026-12-11T23:30:19Z"
+    },
+    {
       "platform": "douyin",
       "platform_label": "抖音",
       "platform_short": "抖音",
@@ -3179,6 +3196,23 @@
       "observed_at": "2026-12-04T20:50:27Z"
     },
     {
+      "platform": "douyin",
+      "platform_label": "抖音",
+      "platform_short": "抖音",
+      "platform_color": "#fe2c55",
+      "external_id": "2767863",
+      "title": "第十六届中国航展",
+      "url": "https://www.douyin.com/search/%E7%AC%AC%E5%8D%81%E5%85%AD%E5%B1%8A%E4%B8%AD%E5%9B%BD%E8%88%AA%E5%B1%95",
+      "rank": 3,
+      "hot_value": 11817738.0,
+      "score": 87.45,
+      "trend": "rising",
+      "trend_label": "升温",
+      "category": "other",
+      "category_label": "其他",
+      "observed_at": "2026-12-11T23:30:17Z"
+    },
+    {
       "platform": "zhihu",
       "platform_label": "知乎",
       "platform_short": "知乎",
@@ -3228,6 +3262,40 @@
       "category": "finance",
       "category_label": "财经",
       "observed_at": "2026-12-10T09:37:23Z"
+    },
+    {
+      "platform": "bilibili",
+      "platform_label": "Bilibili",
+      "platform_short": "B站",
+      "platform_color": "#00a1d6",
+      "external_id": "BV1uPCvzzEGC",
+      "title": "沈腾·斯内普在霍格沃茨的第一堂课",
+      "url": "https://www.bilibili.com/video/BV1uPCvzzEGC",
+      "rank": 1,
+      "hot_value": 8219136.0,
+      "score": 87.18,
+      "trend": "steady",
+      "trend_label": "持平",
+      "category": "tech",
+      "category_label": "科技",
+      "observed_at": "2026-12-11T23:30:18Z"
+    },
+    {
+      "platform": "zhihu",
+      "platform_label": "知乎",
+      "platform_short": "知乎",
+      "platform_color": "#056de8",
+      "external_id": "2114726022436463303",
+      "title": "男子离职时，手机突然被公司远程格式化，数据资料全部丢失，公司称员工应自行承担后果，这个说法站得住脚吗？",
+      "url": "https://www.zhihu.com/question/2114726022436463303",
+      "rank": 3,
+      "hot_value": 1690000.0,
+      "score": 87.03,
+      "trend": "new",
+      "trend_label": "新上榜",
+      "category": "tech",
+      "category_label": "科技",
+      "observed_at": "2026-12-11T23:30:18Z"
     },
     {
       "platform": "douyin",
@@ -3434,23 +3502,6 @@
       "observed_at": "2026-12-09T05:45:15Z"
     },
     {
-      "platform": "douyin",
-      "platform_label": "抖音",
-      "platform_short": "抖音",
-      "platform_color": "#fe2c55",
-      "external_id": "2796503",
-      "title": "天津迎来了真正的宣发期",
-      "url": "https://www.douyin.com/search/%E5%A4%A9%E6%B4%A5%E8%BF%8E%E6%9D%A5%E4%BA%86%E7%9C%9F%E6%AD%A3%E7%9A%84%E5%AE%A3%E5%8F%91%E6%9C%9F",
-      "rank": 8,
-      "hot_value": 9429289.0,
-      "score": 86.68,
-      "trend": "new",
-      "trend_label": "新上榜",
-      "category": "other",
-      "category_label": "其他",
-      "observed_at": "2026-12-11T05:52:22Z"
-    },
-    {
       "platform": "github",
       "platform_label": "GitHub",
       "platform_short": "GitHub",
@@ -3591,6 +3642,23 @@
       "platform_label": "抖音",
       "platform_short": "抖音",
       "platform_color": "#fe2c55",
+      "external_id": "2797950",
+      "title": "DYG官宣钟意加入",
+      "url": "https://www.douyin.com/search/DYG%E5%AE%98%E5%AE%A3%E9%92%9F%E6%84%8F%E5%8A%A0%E5%85%A5",
+      "rank": 7,
+      "hot_value": 10791188.0,
+      "score": 85.92,
+      "trend": "new",
+      "trend_label": "新上榜",
+      "category": "other",
+      "category_label": "其他",
+      "observed_at": "2026-12-11T23:30:17Z"
+    },
+    {
+      "platform": "douyin",
+      "platform_label": "抖音",
+      "platform_short": "抖音",
+      "platform_color": "#fe2c55",
       "external_id": "2784369",
       "title": "北京傍晚至夜间降雪将变大",
       "url": "https://www.douyin.com/search/%E5%8C%97%E4%BA%AC%E5%82%8D%E6%99%9A%E8%87%B3%E5%A4%9C%E9%97%B4%E9%99%8D%E9%9B%AA%E5%B0%86%E5%8F%98%E5%A4%A7",
@@ -3602,23 +3670,6 @@
       "category": "other",
       "category_label": "其他",
       "observed_at": "2026-12-06T11:53:41Z"
-    },
-    {
-      "platform": "tieba",
-      "platform_label": "贴吧",
-      "platform_short": "贴吧",
-      "platform_color": "#4e6ef2",
-      "external_id": "28374296",
-      "title": "TGA2026年度游戏大选",
-      "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28374296&topic_name=TGA2026%E5%B9%B4%E5%BA%A6%E6%B8%B8%E6%88%8F%E5%A4%A7%E9%80%89",
-      "rank": 2,
-      "hot_value": 1878997.0,
-      "score": 85.86,
-      "trend": "new",
-      "trend_label": "新上榜",
-      "category": "gaming",
-      "category_label": "游戏",
-      "observed_at": "2026-12-11T05:52:24Z"
     },
     {
       "platform": "douyin",
@@ -3774,6 +3825,23 @@
       "observed_at": "2026-11-27T18:59:02Z"
     },
     {
+      "platform": "zhihu",
+      "platform_label": "知乎",
+      "platform_short": "知乎",
+      "platform_color": "#056de8",
+      "external_id": "2114922307508494984",
+      "title": "如何评价OpenAI 发布的 GPT-6.3 Astra？",
+      "url": "https://www.zhihu.com/question/2114922307508494984",
+      "rank": 5,
+      "hot_value": 1620000.0,
+      "score": 85.32,
+      "trend": "new",
+      "trend_label": "新上榜",
+      "category": "tech",
+      "category_label": "科技",
+      "observed_at": "2026-12-11T23:30:18Z"
+    },
+    {
       "platform": "bilibili",
       "platform_label": "Bilibili",
       "platform_short": "B站",
@@ -3893,6 +3961,23 @@
       "observed_at": "2026-11-27T18:59:02Z"
     },
     {
+      "platform": "bilibili",
+      "platform_label": "Bilibili",
+      "platform_short": "B站",
+      "platform_color": "#00a1d6",
+      "external_id": "BV19ECLztELy",
+      "title": "《崩坏：星穹铁道》无名底片PV：「终点站：第1场」",
+      "url": "https://www.bilibili.com/video/BV19ECLztELy",
+      "rank": 4,
+      "hot_value": 2378114.0,
+      "score": 84.76,
+      "trend": "new",
+      "trend_label": "新上榜",
+      "category": "tech",
+      "category_label": "科技",
+      "observed_at": "2026-12-11T23:30:18Z"
+    },
+    {
       "platform": "douyin",
       "platform_label": "抖音",
       "platform_short": "抖音",
@@ -3910,140 +3995,21 @@
       "observed_at": "2026-12-09T05:45:13Z"
     },
     {
-      "platform": "zhihu",
-      "platform_label": "知乎",
-      "platform_short": "知乎",
-      "platform_color": "#056de8",
-      "external_id": "2112841219906736396",
-      "title": "怎么看谷歌 DeepMind 正在用 AI 大规模审核人类数学论文，发现错误并构造反例？",
-      "url": "https://www.zhihu.com/question/2112841219906736396",
-      "rank": 3,
-      "hot_value": 1970000.0,
-      "score": 84.61,
-      "trend": "new",
-      "trend_label": "新上榜",
-      "category": "tech",
-      "category_label": "科技",
-      "observed_at": "2026-12-06T20:30:36Z"
-    },
-    {
-      "platform": "zhihu",
-      "platform_label": "知乎",
-      "platform_short": "知乎",
-      "platform_color": "#056de8",
-      "external_id": "2111751735890928919",
-      "title": "如何评价“全面实行中小学生每天一节体育课”？",
-      "url": "https://www.zhihu.com/question/2111751735890928919",
-      "rank": 2,
-      "hot_value": 2730000.0,
-      "score": 84.58,
-      "trend": "new",
-      "trend_label": "新上榜",
-      "category": "sports",
-      "category_label": "体育",
-      "observed_at": "2026-12-05T02:54:34Z"
-    },
-    {
-      "platform": "douyin",
-      "platform_label": "抖音",
-      "platform_short": "抖音",
-      "platform_color": "#fe2c55",
-      "external_id": "2796946",
-      "title": "火箭vs快船",
-      "url": "https://www.douyin.com/search/%E7%81%AB%E7%AE%ADvs%E5%BF%AB%E8%88%B9",
-      "rank": 9,
-      "hot_value": 9228258.0,
-      "score": 84.54,
-      "trend": "new",
-      "trend_label": "新上榜",
-      "category": "other",
-      "category_label": "其他",
-      "observed_at": "2026-12-11T05:52:22Z"
-    },
-    {
       "platform": "tieba",
       "platform_label": "贴吧",
       "platform_short": "贴吧",
       "platform_color": "#4e6ef2",
-      "external_id": "28370566",
-      "title": "富兰克林娃娃吧老吧友又发重磅私藏",
-      "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28370566&topic_name=%E5%AF%8C%E5%85%B0%E5%85%8B%E6%9E%97%E5%A8%83%E5%A8%83%E5%90%A7%E8%80%81%E5%90%A7%E5%8F%8B%E5%8F%88%E5%8F%91%E9%87%8D%E7%A3%85%E7%A7%81%E8%97%8F",
-      "rank": 3,
-      "hot_value": 2574152.0,
-      "score": 84.43,
+      "external_id": "28374329",
+      "title": "GTA6获TGA年度游戏",
+      "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28374329&topic_name=GTA6%E8%8E%B7TGA%E5%B9%B4%E5%BA%A6%E6%B8%B8%E6%88%8F",
+      "rank": 1,
+      "hot_value": 1544100.0,
+      "score": 84.65,
       "trend": "new",
       "trend_label": "新上榜",
-      "category": "tech",
-      "category_label": "科技",
-      "observed_at": "2026-11-29T07:26:45Z"
-    },
-    {
-      "platform": "douyin",
-      "platform_label": "抖音",
-      "platform_short": "抖音",
-      "platform_color": "#fe2c55",
-      "external_id": "2781753",
-      "title": "英法发表联合声明否认网传通话",
-      "url": "https://www.douyin.com/search/%E8%8B%B1%E6%B3%95%E5%8F%91%E8%A1%A8%E8%81%94%E5%90%88%E5%A3%B0%E6%98%8E%E5%90%A6%E8%AE%A4%E7%BD%91%E4%BC%A0%E9%80%9A%E8%AF%9D",
-      "rank": 7,
-      "hot_value": 10510880.0,
-      "score": 84.34,
-      "trend": "new",
-      "trend_label": "新上榜",
-      "category": "other",
-      "category_label": "其他",
-      "observed_at": "2026-12-05T20:29:17Z"
-    },
-    {
-      "platform": "zhihu",
-      "platform_label": "知乎",
-      "platform_short": "知乎",
-      "platform_color": "#056de8",
-      "external_id": "2113667863542351746",
-      "title": "在美遇害的中国公民梁杰财已获捐 630 多万美元，杨紫琼吴彦祖相继发声，怎么看待海外华人的集体声援？",
-      "url": "https://www.zhihu.com/question/2113667863542351746",
-      "rank": 3,
-      "hot_value": 4100000.0,
-      "score": 84.19,
-      "trend": "new",
-      "trend_label": "新上榜",
-      "category": "entertainment",
-      "category_label": "娱乐",
-      "observed_at": "2026-12-09T05:45:13Z"
-    },
-    {
-      "platform": "douyin",
-      "platform_label": "抖音",
-      "platform_short": "抖音",
-      "platform_color": "#fe2c55",
-      "external_id": "2786494",
-      "title": "请选择你的冬日本命旅行",
-      "url": "https://www.douyin.com/search/%E8%AF%B7%E9%80%89%E6%8B%A9%E4%BD%A0%E7%9A%84%E5%86%AC%E6%97%A5%E6%9C%AC%E5%91%BD%E6%97%85%E8%A1%8C",
-      "rank": 7,
-      "hot_value": 10444889.0,
-      "score": 84.15,
-      "trend": "new",
-      "trend_label": "新上榜",
-      "category": "other",
-      "category_label": "其他",
-      "observed_at": "2026-12-08T04:23:59Z"
-    },
-    {
-      "platform": "douyin",
-      "platform_label": "抖音",
-      "platform_short": "抖音",
-      "platform_color": "#fe2c55",
-      "external_id": "2794325",
-      "title": "冬天一起去汤泉咕嘟咕嘟",
-      "url": "https://www.douyin.com/search/%E5%86%AC%E5%A4%A9%E4%B8%80%E8%B5%B7%E5%8E%BB%E6%B1%A4%E6%B3%89%E5%92%95%E5%98%9F%E5%92%95%E5%98%9F",
-      "rank": 9,
-      "hot_value": 9234984.0,
-      "score": 84.15,
-      "trend": "new",
-      "trend_label": "新上榜",
-      "category": "other",
-      "category_label": "其他",
-      "observed_at": "2026-12-10T09:37:23Z"
+      "category": "gaming",
+      "category_label": "游戏",
+      "observed_at": "2026-12-11T23:30:19Z"
     }
   ],
   "keywords": [
@@ -4065,14 +4031,6 @@
       "score": 8.8
     },
     {
-      "term": "看待",
-      "count": 8,
-      "platforms": [
-        "zhihu"
-      ],
-      "score": 8.8
-    },
-    {
       "term": "如何评价",
       "count": 7,
       "platforms": [
@@ -4081,7 +4039,24 @@
       "score": 8.4
     },
     {
+      "term": "看待",
+      "count": 7,
+      "platforms": [
+        "zhihu"
+      ],
+      "score": 7.7
+    },
+    {
       "term": "发展",
+      "count": 5,
+      "platforms": [
+        "douyin",
+        "zhihu"
+      ],
+      "score": 7.425
+    },
+    {
+      "term": "国家",
       "count": 5,
       "platforms": [
         "douyin",
@@ -4134,15 +4109,6 @@
       "score": 5.94
     },
     {
-      "term": "国家",
-      "count": 4,
-      "platforms": [
-        "douyin",
-        "zhihu"
-      ],
-      "score": 5.94
-    },
-    {
       "term": "服务",
       "count": 4,
       "platforms": [
@@ -4152,15 +4118,36 @@
       "score": 5.94
     },
     {
-      "term": "怎么看",
-      "count": 5,
+      "term": "航展",
+      "count": 4,
       "platforms": [
+        "douyin",
         "zhihu"
       ],
-      "score": 5.75
+      "score": 5.94
+    },
+    {
+      "term": "tga",
+      "count": 3,
+      "platforms": [
+        "douyin",
+        "tieba",
+        "zhihu"
+      ],
+      "score": 5.865
     },
     {
       "term": "游戏",
+      "count": 3,
+      "platforms": [
+        "douyin",
+        "tieba",
+        "zhihu"
+      ],
+      "score": 5.61
+    },
+    {
+      "term": "高速",
       "count": 3,
       "platforms": [
         "douyin",
@@ -4195,25 +4182,7 @@
       "score": 4.86
     },
     {
-      "term": "坦航天员",
-      "count": 3,
-      "platforms": [
-        "douyin",
-        "zhihu"
-      ],
-      "score": 4.86
-    },
-    {
-      "term": "基斯坦航",
-      "count": 3,
-      "platforms": [
-        "douyin",
-        "zhihu"
-      ],
-      "score": 4.86
-    },
-    {
-      "term": "斯坦航天",
+      "term": "中国航展",
       "count": 3,
       "platforms": [
         "douyin",
@@ -4224,11 +4193,11 @@
   ],
   "clusters": [
     {
-      "cluster_id": "a08655bd3c77b80e",
-      "title": "内塔尼亚胡下台，埃森科特就任以色列新一任总理，他有哪些政治主张？以色列可能发生哪些变化？",
-      "score": 100.0,
-      "item_count": 3,
-      "updated_at": "2026-12-11T05:52:24Z",
+      "cluster_id": "c112f35a22369dc9",
+      "title": "内塔尼亚胡下台意味着什么",
+      "score": 76.61,
+      "item_count": 2,
+      "updated_at": "2026-12-11T23:30:19Z",
       "members": [
         {
           "platform": "douyin",
@@ -4237,7 +4206,7 @@
           "external_id": "2796220",
           "title": "内塔尼亚胡下台意味着什么",
           "url": "https://www.douyin.com/search/%E5%86%85%E5%A1%94%E5%B0%BC%E4%BA%9A%E8%83%A1%E4%B8%8B%E5%8F%B0%E6%84%8F%E5%91%B3%E7%9D%80%E4%BB%80%E4%B9%88",
-          "score": 92.22
+          "score": 89.8
         },
         {
           "platform": "tieba",
@@ -4246,48 +4215,72 @@
           "external_id": "28374281",
           "title": "内塔尼亚胡下台",
           "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28374281&topic_name=%E5%86%85%E5%A1%94%E5%B0%BC%E4%BA%9A%E8%83%A1%E4%B8%8B%E5%8F%B0",
-          "score": 82.45
-        },
-        {
-          "platform": "zhihu",
-          "platform_label": "知乎",
-          "platform_color": "#056de8",
-          "external_id": "2114620563402650464",
-          "title": "内塔尼亚胡下台，埃森科特就任以色列新一任总理，他有哪些政治主张？以色列可能发生哪些变化？",
-          "url": "https://www.zhihu.com/question/2114620563402650464",
-          "score": 93.96
-        }
-      ]
-    },
-    {
-      "cluster_id": "2cbbe3a504641313",
-      "title": "影之刃零获TGA最佳动作游戏",
-      "score": 95.94,
-      "item_count": 2,
-      "updated_at": "2026-12-11T05:52:24Z",
-      "members": [
-        {
-          "platform": "douyin",
-          "platform_label": "抖音",
-          "platform_color": "#fe2c55",
-          "external_id": "2796458",
-          "title": "影之刃零获TGA最佳动作游戏",
-          "url": "https://www.douyin.com/search/%E5%BD%B1%E4%B9%8B%E5%88%83%E9%9B%B6%E8%8E%B7TGA%E6%9C%80%E4%BD%B3%E5%8A%A8%E4%BD%9C%E6%B8%B8%E6%88%8F",
-          "score": 100.0
-        },
-        {
-          "platform": "tieba",
-          "platform_label": "贴吧",
-          "platform_color": "#4e6ef2",
-          "external_id": "28374283",
-          "title": "影之刃零获TGA最佳动作游戏",
-          "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28374283&topic_name=%E5%BD%B1%E4%B9%8B%E5%88%83%E9%9B%B6%E8%8E%B7TGA%E6%9C%80%E4%BD%B3%E5%8A%A8%E4%BD%9C%E6%B8%B8%E6%88%8F",
-          "score": 79.88
+          "score": 51.43
         }
       ]
     }
   ],
   "recent_runs": [
+    {
+      "id": 180,
+      "platform": "github",
+      "status": "success",
+      "item_count": 15,
+      "duration_ms": 1157,
+      "started_at": "2026-12-11T23:30:18Z",
+      "finished_at": "2026-12-11T23:30:19Z",
+      "source": "trending-daily"
+    },
+    {
+      "id": 179,
+      "platform": "reddit",
+      "status": "failed",
+      "item_count": 0,
+      "duration_ms": 297,
+      "started_at": "2026-12-11T23:30:17Z",
+      "finished_at": "2026-12-11T23:30:18Z",
+      "source": null
+    },
+    {
+      "id": 178,
+      "platform": "tieba",
+      "status": "success",
+      "item_count": 20,
+      "duration_ms": 2831,
+      "started_at": "2026-12-11T23:30:16Z",
+      "finished_at": "2026-12-11T23:30:19Z",
+      "source": "topicList"
+    },
+    {
+      "id": 177,
+      "platform": "douyin",
+      "status": "success",
+      "item_count": 20,
+      "duration_ms": 933,
+      "started_at": "2026-12-11T23:30:16Z",
+      "finished_at": "2026-12-11T23:30:17Z",
+      "source": "hot-search"
+    },
+    {
+      "id": 176,
+      "platform": "zhihu",
+      "status": "success",
+      "item_count": 20,
+      "duration_ms": 1913,
+      "started_at": "2026-12-11T23:30:16Z",
+      "finished_at": "2026-12-11T23:30:18Z",
+      "source": "hot-list"
+    },
+    {
+      "id": 175,
+      "platform": "bilibili",
+      "status": "success",
+      "item_count": 20,
+      "duration_ms": 1921,
+      "started_at": "2026-12-11T23:30:16Z",
+      "finished_at": "2026-12-11T23:30:18Z",
+      "source": "ranking"
+    },
     {
       "id": 174,
       "platform": "github",
@@ -4346,66 +4339,6 @@
       "duration_ms": 2080,
       "started_at": "2026-12-11T05:52:21Z",
       "finished_at": "2026-12-11T05:52:23Z",
-      "source": "ranking"
-    },
-    {
-      "id": 168,
-      "platform": "github",
-      "status": "success",
-      "item_count": 12,
-      "duration_ms": 1243,
-      "started_at": "2026-12-10T09:37:23Z",
-      "finished_at": "2026-12-10T09:37:24Z",
-      "source": "trending-daily"
-    },
-    {
-      "id": 167,
-      "platform": "reddit",
-      "status": "failed",
-      "item_count": 0,
-      "duration_ms": 158,
-      "started_at": "2026-12-10T09:37:23Z",
-      "finished_at": "2026-12-10T09:37:23Z",
-      "source": null
-    },
-    {
-      "id": 166,
-      "platform": "tieba",
-      "status": "success",
-      "item_count": 20,
-      "duration_ms": 1342,
-      "started_at": "2026-12-10T09:37:22Z",
-      "finished_at": "2026-12-10T09:37:23Z",
-      "source": "topicList"
-    },
-    {
-      "id": 165,
-      "platform": "douyin",
-      "status": "success",
-      "item_count": 20,
-      "duration_ms": 1038,
-      "started_at": "2026-12-10T09:37:22Z",
-      "finished_at": "2026-12-10T09:37:23Z",
-      "source": "hot-search"
-    },
-    {
-      "id": 164,
-      "platform": "zhihu",
-      "status": "success",
-      "item_count": 20,
-      "duration_ms": 1130,
-      "started_at": "2026-12-10T09:37:22Z",
-      "finished_at": "2026-12-10T09:37:23Z",
-      "source": "hot-list"
-    },
-    {
-      "id": 163,
-      "platform": "bilibili",
-      "status": "success",
-      "item_count": 20,
-      "duration_ms": 2750,
-      "started_at": "2026-12-10T09:37:22Z",
-      "finished_at": "2026-12-10T09:37:24Z",
       "source": "ranking"
     }
   ],
