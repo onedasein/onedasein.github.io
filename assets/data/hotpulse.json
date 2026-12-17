@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T00:04:53Z",
-  "data_through": "2026-12-17T00:04:52Z",
+  "generated_at": "2026-12-17T05:51:46Z",
+  "data_through": "2026-12-17T05:51:45Z",
   "source": {
     "name": "HotPulse",
     "version": "0.1.0",
@@ -9,35 +9,35 @@
   },
   "stats": {
     "topics": 200,
-    "total_topics": 1712,
-    "snapshots": 3580,
-    "runs": 228,
+    "total_topics": 1744,
+    "snapshots": 3672,
+    "runs": 234,
     "platforms": 6,
     "active_platforms": 5,
-    "average_score": 94.35,
+    "average_score": 94.46,
     "max_score": 100.0
   },
   "trends": {
     "new": 170,
-    "rising": 13,
-    "steady": 12,
+    "rising": 15,
+    "steady": 10,
     "falling": 5
   },
   "categories": [
     {
       "key": "other",
       "label": "其他",
-      "count": 119
+      "count": 121
     },
     {
       "key": "tech",
       "label": "科技",
-      "count": 28
+      "count": 24
     },
     {
       "key": "society",
       "label": "社会",
-      "count": 14
+      "count": 13
     },
     {
       "key": "finance",
@@ -45,14 +45,14 @@
       "count": 10
     },
     {
+      "key": "politics",
+      "label": "时政",
+      "count": 8
+    },
+    {
       "key": "lifestyle",
       "label": "生活",
       "count": 7
-    },
-    {
-      "key": "politics",
-      "label": "时政",
-      "count": 6
     },
     {
       "key": "sports",
@@ -70,13 +70,13 @@
       "count": 4
     },
     {
-      "key": "education",
-      "label": "教育",
-      "count": 1
-    },
-    {
       "key": "health",
       "label": "健康",
+      "count": 2
+    },
+    {
+      "key": "education",
+      "label": "教育",
       "count": 1
     }
   ],
@@ -90,15 +90,15 @@
       "enabled": true,
       "weight": 1.0,
       "count": 3,
-      "last_seen": "2026-12-17T00:04:52Z",
+      "last_seen": "2026-12-17T05:51:46Z",
       "last_run": {
-        "id": 223,
+        "id": 229,
         "platform": "bilibili",
         "status": "success",
         "item_count": 20,
-        "duration_ms": 2376,
-        "started_at": "2026-12-17T00:04:50Z",
-        "finished_at": "2026-12-17T00:04:52Z",
+        "duration_ms": 2312,
+        "started_at": "2026-12-17T05:51:43Z",
+        "finished_at": "2026-12-17T05:51:46Z",
         "source": "ranking"
       },
       "top": [
@@ -163,16 +163,16 @@
       "icon": "question",
       "enabled": true,
       "weight": 1.0,
-      "count": 53,
-      "last_seen": "2026-12-17T00:04:51Z",
+      "count": 52,
+      "last_seen": "2026-12-17T05:51:45Z",
       "last_run": {
-        "id": 224,
+        "id": 230,
         "platform": "zhihu",
         "status": "success",
         "item_count": 20,
-        "duration_ms": 1157,
-        "started_at": "2026-12-17T00:04:50Z",
-        "finished_at": "2026-12-17T00:04:51Z",
+        "duration_ms": 1208,
+        "started_at": "2026-12-17T05:51:43Z",
+        "finished_at": "2026-12-17T05:51:45Z",
         "source": "hot-list"
       },
       "top": [
@@ -271,16 +271,16 @@
       "icon": "music",
       "enabled": true,
       "weight": 1.1,
-      "count": 140,
-      "last_seen": "2026-12-17T00:04:51Z",
+      "count": 141,
+      "last_seen": "2026-12-17T05:51:45Z",
       "last_run": {
-        "id": 225,
+        "id": 231,
         "platform": "douyin",
         "status": "success",
         "item_count": 20,
-        "duration_ms": 1018,
-        "started_at": "2026-12-17T00:04:50Z",
-        "finished_at": "2026-12-17T00:04:51Z",
+        "duration_ms": 1041,
+        "started_at": "2026-12-17T05:51:43Z",
+        "finished_at": "2026-12-17T05:51:45Z",
         "source": "hot-search"
       },
       "top": [
@@ -379,16 +379,16 @@
       "icon": "comments",
       "enabled": true,
       "weight": 0.9,
-      "count": 1,
-      "last_seen": "2026-12-17T00:04:52Z",
+      "count": 2,
+      "last_seen": "2026-12-17T05:51:45Z",
       "last_run": {
-        "id": 226,
+        "id": 232,
         "platform": "tieba",
         "status": "success",
         "item_count": 20,
-        "duration_ms": 2459,
-        "started_at": "2026-12-17T00:04:50Z",
-        "finished_at": "2026-12-17T00:04:52Z",
+        "duration_ms": 1663,
+        "started_at": "2026-12-17T05:51:43Z",
+        "finished_at": "2026-12-17T05:51:45Z",
         "source": "topicList"
       },
       "top": [
@@ -408,6 +408,23 @@
           "category": "tech",
           "category_label": "科技",
           "observed_at": "2026-12-10T09:37:23Z"
+        },
+        {
+          "platform": "tieba",
+          "platform_label": "贴吧",
+          "platform_short": "贴吧",
+          "platform_color": "#4e6ef2",
+          "external_id": "28374942",
+          "title": "复联5豆瓣评分跌到6.1",
+          "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28374942&topic_name=%E5%A4%8D%E8%81%945%E8%B1%86%E7%93%A3%E8%AF%84%E5%88%86%E8%B7%8C%E5%88%B06.1",
+          "rank": 1,
+          "hot_value": 1874516.0,
+          "score": 88.34,
+          "trend": "new",
+          "trend_label": "新上榜",
+          "category": "other",
+          "category_label": "其他",
+          "observed_at": "2026-12-17T05:51:45Z"
         }
       ]
     },
@@ -422,13 +439,13 @@
       "count": 0,
       "last_seen": null,
       "last_run": {
-        "id": 227,
+        "id": 233,
         "platform": "reddit",
         "status": "failed",
         "item_count": 0,
-        "duration_ms": 271,
-        "started_at": "2026-12-17T00:04:51Z",
-        "finished_at": "2026-12-17T00:04:51Z",
+        "duration_ms": 183,
+        "started_at": "2026-12-17T05:51:45Z",
+        "finished_at": "2026-12-17T05:51:45Z",
         "source": null
       },
       "top": []
@@ -441,16 +458,16 @@
       "icon": "code-branch",
       "enabled": true,
       "weight": 1.0,
-      "count": 3,
-      "last_seen": "2026-12-17T00:04:52Z",
+      "count": 2,
+      "last_seen": "2026-12-17T05:51:46Z",
       "last_run": {
-        "id": 228,
+        "id": 234,
         "platform": "github",
         "status": "success",
         "item_count": 12,
-        "duration_ms": 1041,
-        "started_at": "2026-12-17T00:04:51Z",
-        "finished_at": "2026-12-17T00:04:52Z",
+        "duration_ms": 1100,
+        "started_at": "2026-12-17T05:51:45Z",
+        "finished_at": "2026-12-17T05:51:46Z",
         "source": "trending-daily"
       },
       "top": [
@@ -487,23 +504,6 @@
           "category": "tech",
           "category_label": "科技",
           "observed_at": "2026-12-08T04:23:59Z"
-        },
-        {
-          "platform": "github",
-          "platform_label": "GitHub",
-          "platform_short": "GitHub",
-          "platform_color": "#8b5cf6",
-          "external_id": "openai/plugins",
-          "title": "openai/plugins",
-          "url": "https://github.com/openai/plugins",
-          "rank": 1,
-          "hot_value": 620.0,
-          "score": 87.02,
-          "trend": "steady",
-          "trend_label": "持平",
-          "category": "tech",
-          "category_label": "科技",
-          "observed_at": "2026-12-17T00:04:52Z"
         }
       ]
     }
@@ -905,17 +905,17 @@
       "platform_label": "抖音",
       "platform_short": "抖音",
       "platform_color": "#fe2c55",
-      "external_id": "2810888",
-      "title": "特朗普：愿向中国出口更多芯片",
-      "url": "https://www.douyin.com/search/%E7%89%B9%E6%9C%97%E6%99%AE%EF%BC%9A%E6%84%BF%E5%90%91%E4%B8%AD%E5%9B%BD%E5%87%BA%E5%8F%A3%E6%9B%B4%E5%A4%9A%E8%8A%AF%E7%89%87",
+      "external_id": "2812518",
+      "title": "羊年春晚主题主标识发布",
+      "url": "https://www.douyin.com/search/%E7%BE%8A%E5%B9%B4%E6%98%A5%E6%99%9A%E4%B8%BB%E9%A2%98%E4%B8%BB%E6%A0%87%E8%AF%86%E5%8F%91%E5%B8%83",
       "rank": 2,
-      "hot_value": 11498137.0,
+      "hot_value": 11391840.0,
       "score": 100.0,
       "trend": "new",
       "trend_label": "新上榜",
-      "category": "tech",
-      "category_label": "科技",
-      "observed_at": "2026-12-17T00:04:51Z"
+      "category": "other",
+      "category_label": "其他",
+      "observed_at": "2026-12-17T05:51:45Z"
     },
     {
       "platform": "douyin",
@@ -1653,6 +1653,23 @@
       "platform_label": "抖音",
       "platform_short": "抖音",
       "platform_color": "#fe2c55",
+      "external_id": "2811727",
+      "title": "特朗普点名台湾地区领导人",
+      "url": "https://www.douyin.com/search/%E7%89%B9%E6%9C%97%E6%99%AE%E7%82%B9%E5%90%8D%E5%8F%B0%E6%B9%BE%E5%9C%B0%E5%8C%BA%E9%A2%86%E5%AF%BC%E4%BA%BA",
+      "rank": 3,
+      "hot_value": 11329844.0,
+      "score": 97.41,
+      "trend": "new",
+      "trend_label": "新上榜",
+      "category": "politics",
+      "category_label": "时政",
+      "observed_at": "2026-12-17T05:51:45Z"
+    },
+    {
+      "platform": "douyin",
+      "platform_label": "抖音",
+      "platform_short": "抖音",
+      "platform_color": "#fe2c55",
       "external_id": "2776211",
       "title": "中国首次迈入极高人类发展水平",
       "url": "https://www.douyin.com/search/%E4%B8%AD%E5%9B%BD%E9%A6%96%E6%AC%A1%E8%BF%88%E5%85%A5%E6%9E%81%E9%AB%98%E4%BA%BA%E7%B1%BB%E5%8F%91%E5%B1%95%E6%B0%B4%E5%B9%B3",
@@ -2176,6 +2193,23 @@
       "observed_at": "2026-12-16T05:56:56Z"
     },
     {
+      "platform": "douyin",
+      "platform_label": "抖音",
+      "platform_short": "抖音",
+      "platform_color": "#fe2c55",
+      "external_id": "2811797",
+      "title": "基层卫生健康发展十五五规划发布",
+      "url": "https://www.douyin.com/search/%E5%9F%BA%E5%B1%82%E5%8D%AB%E7%94%9F%E5%81%A5%E5%BA%B7%E5%8F%91%E5%B1%95%E5%8D%81%E4%BA%94%E4%BA%94%E8%A7%84%E5%88%92%E5%8F%91%E5%B8%83",
+      "rank": 4,
+      "hot_value": 11219439.0,
+      "score": 94.55,
+      "trend": "new",
+      "trend_label": "新上榜",
+      "category": "health",
+      "category_label": "健康",
+      "observed_at": "2026-12-17T05:51:45Z"
+    },
+    {
       "platform": "zhihu",
       "platform_label": "知乎",
       "platform_short": "知乎",
@@ -2384,6 +2418,23 @@
       "platform_label": "知乎",
       "platform_short": "知乎",
       "platform_color": "#056de8",
+      "external_id": "2116561077471286361",
+      "title": "特朗普表示美国愿向中国出口更多芯片，双方同意在芯片领域开展合作，释放了哪些信号？",
+      "url": "https://www.zhihu.com/question/2116561077471286361",
+      "rank": 1,
+      "hot_value": 19990000.0,
+      "score": 92.94,
+      "trend": "rising",
+      "trend_label": "升温",
+      "category": "tech",
+      "category_label": "科技",
+      "observed_at": "2026-12-17T05:51:45Z"
+    },
+    {
+      "platform": "zhihu",
+      "platform_label": "知乎",
+      "platform_short": "知乎",
+      "platform_color": "#056de8",
       "external_id": "2115590852017927909",
       "title": "西安一小学家长群接龙驱逐 9 岁转校生，校方被判存在过错，为何会演变至此？哪些环节本可避免矛盾升级？",
       "url": "https://www.zhihu.com/question/2115590852017927909",
@@ -2395,23 +2446,6 @@
       "category": "sports",
       "category_label": "体育",
       "observed_at": "2026-12-14T14:04:24Z"
-    },
-    {
-      "platform": "douyin",
-      "platform_label": "抖音",
-      "platform_short": "抖音",
-      "platform_color": "#fe2c55",
-      "external_id": "2811637",
-      "title": "火爆AI圈的JEPA到底是什么",
-      "url": "https://www.douyin.com/search/%E7%81%AB%E7%88%86AI%E5%9C%88%E7%9A%84JEPA%E5%88%B0%E5%BA%95%E6%98%AF%E4%BB%80%E4%B9%88",
-      "rank": 5,
-      "hot_value": 11078220.0,
-      "score": 92.8,
-      "trend": "new",
-      "trend_label": "新上榜",
-      "category": "tech",
-      "category_label": "科技",
-      "observed_at": "2026-12-17T00:04:51Z"
     },
     {
       "platform": "douyin",
@@ -2758,6 +2792,23 @@
       "platform_label": "抖音",
       "platform_short": "抖音",
       "platform_color": "#fe2c55",
+      "external_id": "2811761",
+      "title": "谷歌发布新版Gemini智能体",
+      "url": "https://www.douyin.com/search/%E8%B0%B7%E6%AD%8C%E5%8F%91%E5%B8%83%E6%96%B0%E7%89%88Gemini%E6%99%BA%E8%83%BD%E4%BD%93",
+      "rank": 5,
+      "hot_value": 11104509.0,
+      "score": 91.43,
+      "trend": "rising",
+      "trend_label": "升温",
+      "category": "other",
+      "category_label": "其他",
+      "observed_at": "2026-12-17T05:51:45Z"
+    },
+    {
+      "platform": "douyin",
+      "platform_label": "抖音",
+      "platform_short": "抖音",
+      "platform_color": "#fe2c55",
       "external_id": "2769319",
       "title": "巴方官员同巴基斯坦航天员通话",
       "url": "https://www.douyin.com/search/%E5%B7%B4%E6%96%B9%E5%AE%98%E5%91%98%E5%90%8C%E5%B7%B4%E5%9F%BA%E6%96%AF%E5%9D%A6%E8%88%AA%E5%A4%A9%E5%91%98%E9%80%9A%E8%AF%9D",
@@ -2890,6 +2941,23 @@
       "observed_at": "2026-11-27T06:17:06Z"
     },
     {
+      "platform": "zhihu",
+      "platform_label": "知乎",
+      "platform_short": "知乎",
+      "platform_color": "#056de8",
+      "external_id": "2116652239800629161",
+      "title": "华春莹再度出任外交部新闻发言人，哪些信息值得关注？",
+      "url": "https://www.zhihu.com/question/2116652239800629161",
+      "rank": 2,
+      "hot_value": 14450000.0,
+      "score": 90.98,
+      "trend": "new",
+      "trend_label": "新上榜",
+      "category": "politics",
+      "category_label": "时政",
+      "observed_at": "2026-12-17T05:51:45Z"
+    },
+    {
       "platform": "douyin",
       "platform_label": "抖音",
       "platform_short": "抖音",
@@ -2905,23 +2973,6 @@
       "category": "other",
       "category_label": "其他",
       "observed_at": "2026-11-30T22:34:48Z"
-    },
-    {
-      "platform": "zhihu",
-      "platform_label": "知乎",
-      "platform_short": "知乎",
-      "platform_color": "#056de8",
-      "external_id": "2116561077471286361",
-      "title": "特朗普表示美国愿向中国出口更多芯片，双方同意在芯片领域开展合作，释放了哪些信号？",
-      "url": "https://www.zhihu.com/question/2116561077471286361",
-      "rank": 2,
-      "hot_value": 12540000.0,
-      "score": 90.85,
-      "trend": "new",
-      "trend_label": "新上榜",
-      "category": "tech",
-      "category_label": "科技",
-      "observed_at": "2026-12-17T00:04:51Z"
     },
     {
       "platform": "douyin",
@@ -3502,6 +3553,23 @@
       "observed_at": "2026-12-09T05:45:13Z"
     },
     {
+      "platform": "tieba",
+      "platform_label": "贴吧",
+      "platform_short": "贴吧",
+      "platform_color": "#4e6ef2",
+      "external_id": "28374942",
+      "title": "复联5豆瓣评分跌到6.1",
+      "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28374942&topic_name=%E5%A4%8D%E8%81%945%E8%B1%86%E7%93%A3%E8%AF%84%E5%88%86%E8%B7%8C%E5%88%B06.1",
+      "rank": 1,
+      "hot_value": 1874516.0,
+      "score": 88.34,
+      "trend": "new",
+      "trend_label": "新上榜",
+      "category": "other",
+      "category_label": "其他",
+      "observed_at": "2026-12-17T05:51:45Z"
+    },
+    {
       "platform": "douyin",
       "platform_label": "抖音",
       "platform_short": "抖音",
@@ -3808,23 +3876,6 @@
       "observed_at": "2026-12-07T13:25:06Z"
     },
     {
-      "platform": "zhihu",
-      "platform_label": "知乎",
-      "platform_short": "知乎",
-      "platform_color": "#056de8",
-      "external_id": "2116576005494137742",
-      "title": "网红白虎「宫百万」在乌克兰遭举报带走，主人称后续可能把老虎带回中国，具体情况如何？带回中国可行吗？",
-      "url": "https://www.zhihu.com/question/2116576005494137742",
-      "rank": 3,
-      "hot_value": 7640000.0,
-      "score": 87.34,
-      "trend": "steady",
-      "trend_label": "持平",
-      "category": "society",
-      "category_label": "社会",
-      "observed_at": "2026-12-17T00:04:51Z"
-    },
-    {
       "platform": "douyin",
       "platform_label": "抖音",
       "platform_short": "抖音",
@@ -3857,67 +3908,25 @@
       "category": "finance",
       "category_label": "财经",
       "observed_at": "2026-12-10T09:37:23Z"
-    },
-    {
-      "platform": "douyin",
-      "platform_label": "抖音",
-      "platform_short": "抖音",
-      "platform_color": "#fe2c55",
-      "external_id": "2806754",
-      "title": "新年将至手势舞",
-      "url": "https://www.douyin.com/search/%E6%96%B0%E5%B9%B4%E5%B0%86%E8%87%B3%E6%89%8B%E5%8A%BF%E8%88%9E",
-      "rank": 7,
-      "hot_value": 10547834.0,
-      "score": 87.21,
-      "trend": "new",
-      "trend_label": "新上榜",
-      "category": "other",
-      "category_label": "其他",
-      "observed_at": "2026-12-15T12:00:11Z"
-    },
-    {
-      "platform": "zhihu",
-      "platform_label": "知乎",
-      "platform_short": "知乎",
-      "platform_color": "#056de8",
-      "external_id": "2114726022436463303",
-      "title": "男子离职时，手机突然被公司远程格式化，数据资料全部丢失，公司称员工应自行承担后果，这个说法站得住脚吗？",
-      "url": "https://www.zhihu.com/question/2114726022436463303",
-      "rank": 3,
-      "hot_value": 1690000.0,
-      "score": 87.03,
-      "trend": "new",
-      "trend_label": "新上榜",
-      "category": "tech",
-      "category_label": "科技",
-      "observed_at": "2026-12-11T23:30:18Z"
-    },
-    {
-      "platform": "github",
-      "platform_label": "GitHub",
-      "platform_short": "GitHub",
-      "platform_color": "#8b5cf6",
-      "external_id": "openai/plugins",
-      "title": "openai/plugins",
-      "url": "https://github.com/openai/plugins",
-      "rank": 1,
-      "hot_value": 620.0,
-      "score": 87.02,
-      "trend": "steady",
-      "trend_label": "持平",
-      "category": "tech",
-      "category_label": "科技",
-      "observed_at": "2026-12-17T00:04:52Z"
     }
   ],
   "keywords": [
     {
       "term": "哪些",
-      "count": 14,
+      "count": 15,
       "platforms": [
         "zhihu"
       ],
-      "score": 15.4
+      "score": 16.5
+    },
+    {
+      "term": "发展",
+      "count": 8,
+      "platforms": [
+        "douyin",
+        "zhihu"
+      ],
+      "score": 11.88
     },
     {
       "term": "如何看待",
@@ -3928,7 +3937,7 @@
       "score": 10.8
     },
     {
-      "term": "发展",
+      "term": "信息",
       "count": 7,
       "platforms": [
         "douyin",
@@ -3945,13 +3954,12 @@
       "score": 9.6
     },
     {
-      "term": "信息",
-      "count": 6,
+      "term": "哪些信",
+      "count": 7,
       "platforms": [
-        "douyin",
         "zhihu"
       ],
-      "score": 8.91
+      "score": 8.05
     },
     {
       "term": "g20",
@@ -3972,12 +3980,12 @@
       "score": 7.425
     },
     {
-      "term": "哪些信",
+      "term": "值得关注",
       "count": 6,
       "platforms": [
         "zhihu"
       ],
-      "score": 6.9
+      "score": 7.2
     },
     {
       "term": "迈阿密",
@@ -3989,7 +3997,31 @@
       "score": 6.21
     },
     {
-      "term": "值得关注",
+      "term": "些信息值",
+      "count": 5,
+      "platforms": [
+        "zhihu"
+      ],
+      "score": 6.0
+    },
+    {
+      "term": "信息值得",
+      "count": 5,
+      "platforms": [
+        "zhihu"
+      ],
+      "score": 6.0
+    },
+    {
+      "term": "哪些信息",
+      "count": 5,
+      "platforms": [
+        "zhihu"
+      ],
+      "score": 6.0
+    },
+    {
+      "term": "息值得关",
       "count": 5,
       "platforms": [
         "zhihu"
@@ -4040,52 +4072,76 @@
       "score": 5.5
     },
     {
-      "term": "openai",
-      "count": 3,
-      "platforms": [
-        "github",
-        "zhihu"
-      ],
-      "score": 5.265
-    },
-    {
       "term": "deepseek",
       "count": 4,
       "platforms": [
         "zhihu"
       ],
       "score": 5.2
-    },
-    {
-      "term": "中国男篮",
-      "count": 3,
-      "platforms": [
-        "douyin",
-        "zhihu"
-      ],
-      "score": 4.86
-    },
-    {
-      "term": "中国航展",
-      "count": 3,
-      "platforms": [
-        "douyin",
-        "zhihu"
-      ],
-      "score": 4.86
-    },
-    {
-      "term": "塞尔维亚",
-      "count": 3,
-      "platforms": [
-        "douyin",
-        "zhihu"
-      ],
-      "score": 4.86
     }
   ],
   "clusters": [],
   "recent_runs": [
+    {
+      "id": 234,
+      "platform": "github",
+      "status": "success",
+      "item_count": 12,
+      "duration_ms": 1100,
+      "started_at": "2026-12-17T05:51:45Z",
+      "finished_at": "2026-12-17T05:51:46Z",
+      "source": "trending-daily"
+    },
+    {
+      "id": 233,
+      "platform": "reddit",
+      "status": "failed",
+      "item_count": 0,
+      "duration_ms": 183,
+      "started_at": "2026-12-17T05:51:45Z",
+      "finished_at": "2026-12-17T05:51:45Z",
+      "source": null
+    },
+    {
+      "id": 232,
+      "platform": "tieba",
+      "status": "success",
+      "item_count": 20,
+      "duration_ms": 1663,
+      "started_at": "2026-12-17T05:51:43Z",
+      "finished_at": "2026-12-17T05:51:45Z",
+      "source": "topicList"
+    },
+    {
+      "id": 231,
+      "platform": "douyin",
+      "status": "success",
+      "item_count": 20,
+      "duration_ms": 1041,
+      "started_at": "2026-12-17T05:51:43Z",
+      "finished_at": "2026-12-17T05:51:45Z",
+      "source": "hot-search"
+    },
+    {
+      "id": 230,
+      "platform": "zhihu",
+      "status": "success",
+      "item_count": 20,
+      "duration_ms": 1208,
+      "started_at": "2026-12-17T05:51:43Z",
+      "finished_at": "2026-12-17T05:51:45Z",
+      "source": "hot-list"
+    },
+    {
+      "id": 229,
+      "platform": "bilibili",
+      "status": "success",
+      "item_count": 20,
+      "duration_ms": 2312,
+      "started_at": "2026-12-17T05:51:43Z",
+      "finished_at": "2026-12-17T05:51:46Z",
+      "source": "ranking"
+    },
     {
       "id": 228,
       "platform": "github",
@@ -4144,66 +4200,6 @@
       "duration_ms": 2376,
       "started_at": "2026-12-17T00:04:50Z",
       "finished_at": "2026-12-17T00:04:52Z",
-      "source": "ranking"
-    },
-    {
-      "id": 222,
-      "platform": "github",
-      "status": "success",
-      "item_count": 12,
-      "duration_ms": 84,
-      "started_at": "2026-12-16T17:13:53Z",
-      "finished_at": "2026-12-16T17:13:53Z",
-      "source": "trending-daily"
-    },
-    {
-      "id": 221,
-      "platform": "reddit",
-      "status": "failed",
-      "item_count": 0,
-      "duration_ms": 154,
-      "started_at": "2026-12-16T17:13:53Z",
-      "finished_at": "2026-12-16T17:13:53Z",
-      "source": null
-    },
-    {
-      "id": 220,
-      "platform": "tieba",
-      "status": "success",
-      "item_count": 20,
-      "duration_ms": 1922,
-      "started_at": "2026-12-16T17:13:52Z",
-      "finished_at": "2026-12-16T17:13:54Z",
-      "source": "topicList"
-    },
-    {
-      "id": 219,
-      "platform": "douyin",
-      "status": "success",
-      "item_count": 20,
-      "duration_ms": 1695,
-      "started_at": "2026-12-16T17:13:52Z",
-      "finished_at": "2026-12-16T17:13:54Z",
-      "source": "hot-search"
-    },
-    {
-      "id": 218,
-      "platform": "zhihu",
-      "status": "success",
-      "item_count": 20,
-      "duration_ms": 1281,
-      "started_at": "2026-12-16T17:13:52Z",
-      "finished_at": "2026-12-16T17:13:53Z",
-      "source": "hot-list"
-    },
-    {
-      "id": 217,
-      "platform": "bilibili",
-      "status": "success",
-      "item_count": 20,
-      "duration_ms": 2279,
-      "started_at": "2026-12-16T17:13:52Z",
-      "finished_at": "2026-12-16T17:13:54Z",
       "source": "ranking"
     }
   ],
