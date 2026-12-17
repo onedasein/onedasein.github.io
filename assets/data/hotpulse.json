@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T13:03:30Z",
-  "data_through": "2026-12-17T13:03:29Z",
+  "generated_at": "2026-12-17T19:45:01Z",
+  "data_through": "2026-12-17T19:45:01Z",
   "source": {
     "name": "HotPulse",
     "version": "0.1.0",
@@ -9,19 +9,19 @@
   },
   "stats": {
     "topics": 200,
-    "total_topics": 1777,
-    "snapshots": 3763,
-    "runs": 240,
+    "total_topics": 1807,
+    "snapshots": 3854,
+    "runs": 246,
     "platforms": 6,
     "active_platforms": 5,
-    "average_score": 94.7,
+    "average_score": 94.78,
     "max_score": 100.0
   },
   "trends": {
-    "new": 170,
-    "rising": 15,
-    "steady": 11,
-    "falling": 4
+    "new": 169,
+    "rising": 14,
+    "steady": 12,
+    "falling": 5
   },
   "categories": [
     {
@@ -32,26 +32,26 @@
     {
       "key": "tech",
       "label": "科技",
-      "count": 23
+      "count": 25
     },
     {
       "key": "society",
       "label": "社会",
-      "count": 13
+      "count": 14
     },
     {
       "key": "finance",
       "label": "财经",
-      "count": 9
-    },
-    {
-      "key": "politics",
-      "label": "时政",
       "count": 8
     },
     {
       "key": "lifestyle",
       "label": "生活",
+      "count": 7
+    },
+    {
+      "key": "politics",
+      "label": "时政",
       "count": 7
     },
     {
@@ -62,7 +62,7 @@
     {
       "key": "entertainment",
       "label": "娱乐",
-      "count": 5
+      "count": 4
     },
     {
       "key": "gaming",
@@ -90,15 +90,15 @@
       "enabled": true,
       "weight": 1.0,
       "count": 3,
-      "last_seen": "2026-12-17T13:03:29Z",
+      "last_seen": "2026-12-17T19:45:00Z",
       "last_run": {
-        "id": 235,
+        "id": 241,
         "platform": "bilibili",
         "status": "success",
         "item_count": 20,
-        "duration_ms": 2242,
-        "started_at": "2026-12-17T13:03:26Z",
-        "finished_at": "2026-12-17T13:03:29Z",
+        "duration_ms": 2351,
+        "started_at": "2026-12-17T19:44:58Z",
+        "finished_at": "2026-12-17T19:45:00Z",
         "source": "ranking"
       },
       "top": [
@@ -164,15 +164,15 @@
       "enabled": true,
       "weight": 1.0,
       "count": 50,
-      "last_seen": "2026-12-17T13:03:28Z",
+      "last_seen": "2026-12-17T19:44:59Z",
       "last_run": {
-        "id": 236,
+        "id": 242,
         "platform": "zhihu",
         "status": "success",
         "item_count": 20,
-        "duration_ms": 1371,
-        "started_at": "2026-12-17T13:03:26Z",
-        "finished_at": "2026-12-17T13:03:28Z",
+        "duration_ms": 1440,
+        "started_at": "2026-12-17T19:44:58Z",
+        "finished_at": "2026-12-17T19:44:59Z",
         "source": "hot-list"
       },
       "top": [
@@ -192,6 +192,23 @@
           "category": "tech",
           "category_label": "科技",
           "observed_at": "2026-12-05T20:29:17Z"
+        },
+        {
+          "platform": "zhihu",
+          "platform_label": "知乎",
+          "platform_short": "知乎",
+          "platform_color": "#056de8",
+          "external_id": "2116973431816189895",
+          "title": "欧盟因「成瘾性」对TikTok开出19.1亿欧元罚单，TikTok称将上诉，如何看待这一处罚？",
+          "url": "https://www.zhihu.com/question/2116973431816189895",
+          "rank": 1,
+          "hot_value": 6040000.0,
+          "score": 96.71,
+          "trend": "new",
+          "trend_label": "新上榜",
+          "category": "tech",
+          "category_label": "科技",
+          "observed_at": "2026-12-17T19:44:59Z"
         },
         {
           "platform": "zhihu",
@@ -243,23 +260,6 @@
           "category": "politics",
           "category_label": "时政",
           "observed_at": "2026-12-07T13:25:06Z"
-        },
-        {
-          "platform": "zhihu",
-          "platform_label": "知乎",
-          "platform_short": "知乎",
-          "platform_color": "#056de8",
-          "external_id": "2111419011351237014",
-          "title": "广电总局部署微短剧专项治理，大幅降低「霸总」「重生」「逆袭」「甜宠」等内容占比，释放了什么信号？",
-          "url": "https://www.zhihu.com/question/2111419011351237014",
-          "rank": 1,
-          "hot_value": 4740000.0,
-          "score": 95.66,
-          "trend": "new",
-          "trend_label": "新上榜",
-          "category": "tech",
-          "category_label": "科技",
-          "observed_at": "2026-12-02T15:08:18Z"
         }
       ]
     },
@@ -271,16 +271,16 @@
       "icon": "music",
       "enabled": true,
       "weight": 1.1,
-      "count": 142,
-      "last_seen": "2026-12-17T13:03:27Z",
+      "count": 143,
+      "last_seen": "2026-12-17T19:44:59Z",
       "last_run": {
-        "id": 237,
+        "id": 243,
         "platform": "douyin",
         "status": "success",
         "item_count": 20,
-        "duration_ms": 1003,
-        "started_at": "2026-12-17T13:03:26Z",
-        "finished_at": "2026-12-17T13:03:27Z",
+        "duration_ms": 1625,
+        "started_at": "2026-12-17T19:44:58Z",
+        "finished_at": "2026-12-17T19:44:59Z",
         "source": "hot-search"
       },
       "top": [
@@ -379,16 +379,16 @@
       "icon": "comments",
       "enabled": true,
       "weight": 0.9,
-      "count": 2,
-      "last_seen": "2026-12-17T13:03:29Z",
+      "count": 1,
+      "last_seen": "2026-12-17T19:45:00Z",
       "last_run": {
-        "id": 238,
+        "id": 244,
         "platform": "tieba",
         "status": "success",
         "item_count": 20,
-        "duration_ms": 3041,
-        "started_at": "2026-12-17T13:03:26Z",
-        "finished_at": "2026-12-17T13:03:29Z",
+        "duration_ms": 2807,
+        "started_at": "2026-12-17T19:44:58Z",
+        "finished_at": "2026-12-17T19:45:00Z",
         "source": "topicList"
       },
       "top": [
@@ -408,23 +408,6 @@
           "category": "tech",
           "category_label": "科技",
           "observed_at": "2026-12-10T09:37:23Z"
-        },
-        {
-          "platform": "tieba",
-          "platform_label": "贴吧",
-          "platform_short": "贴吧",
-          "platform_color": "#4e6ef2",
-          "external_id": "28375001",
-          "title": "复联5票房预期已崩盘",
-          "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28375001&topic_name=%E5%A4%8D%E8%81%945%E7%A5%A8%E6%88%BF%E9%A2%84%E6%9C%9F%E5%B7%B2%E5%B4%A9%E7%9B%98",
-          "rank": 1,
-          "hot_value": 2905710.0,
-          "score": 89.02,
-          "trend": "new",
-          "trend_label": "新上榜",
-          "category": "entertainment",
-          "category_label": "娱乐",
-          "observed_at": "2026-12-17T13:03:29Z"
         }
       ]
     },
@@ -439,13 +422,13 @@
       "count": 0,
       "last_seen": null,
       "last_run": {
-        "id": 239,
+        "id": 245,
         "platform": "reddit",
         "status": "failed",
         "item_count": 0,
-        "duration_ms": 247,
-        "started_at": "2026-12-17T13:03:27Z",
-        "finished_at": "2026-12-17T13:03:28Z",
+        "duration_ms": 242,
+        "started_at": "2026-12-17T19:44:59Z",
+        "finished_at": "2026-12-17T19:44:59Z",
         "source": null
       },
       "top": []
@@ -459,15 +442,15 @@
       "enabled": true,
       "weight": 1.0,
       "count": 3,
-      "last_seen": "2026-12-17T13:03:28Z",
+      "last_seen": "2026-12-17T19:45:01Z",
       "last_run": {
-        "id": 240,
+        "id": 246,
         "platform": "github",
         "status": "success",
         "item_count": 11,
-        "duration_ms": 177,
-        "started_at": "2026-12-17T13:03:28Z",
-        "finished_at": "2026-12-17T13:03:28Z",
+        "duration_ms": 1590,
+        "started_at": "2026-12-17T19:44:59Z",
+        "finished_at": "2026-12-17T19:45:01Z",
         "source": "trending-daily"
       },
       "top": [
@@ -503,7 +486,7 @@
           "trend_label": "持平",
           "category": "tech",
           "category_label": "科技",
-          "observed_at": "2026-12-17T13:03:28Z"
+          "observed_at": "2026-12-17T19:45:01Z"
         },
         {
           "platform": "github",
@@ -956,6 +939,23 @@
       "platform_label": "抖音",
       "platform_short": "抖音",
       "platform_color": "#fe2c55",
+      "external_id": "2814490",
+      "title": "卢拉回应拒绝签署G20宣言",
+      "url": "https://www.douyin.com/search/%E5%8D%A2%E6%8B%89%E5%9B%9E%E5%BA%94%E6%8B%92%E7%BB%9D%E7%AD%BE%E7%BD%B2G20%E5%AE%A3%E8%A8%80",
+      "rank": 2,
+      "hot_value": 11105508.0,
+      "score": 100.0,
+      "trend": "new",
+      "trend_label": "新上榜",
+      "category": "society",
+      "category_label": "社会",
+      "observed_at": "2026-12-17T19:44:59Z"
+    },
+    {
+      "platform": "douyin",
+      "platform_label": "抖音",
+      "platform_short": "抖音",
+      "platform_color": "#fe2c55",
       "external_id": "2770537",
       "title": "2026成都混团世界杯今日开赛",
       "url": "https://www.douyin.com/search/2026%E6%88%90%E9%83%BD%E6%B7%B7%E5%9B%A2%E4%B8%96%E7%95%8C%E6%9D%AF%E4%BB%8A%E6%97%A5%E5%BC%80%E8%B5%9B",
@@ -1126,17 +1126,17 @@
       "platform_label": "抖音",
       "platform_short": "抖音",
       "platform_color": "#fe2c55",
-      "external_id": "2813101",
-      "title": "抖音热点记忆2026",
-      "url": "https://www.douyin.com/search/%E6%8A%96%E9%9F%B3%E7%83%AD%E7%82%B9%E8%AE%B0%E5%BF%862026",
+      "external_id": "2814276",
+      "title": "东北冰浮堪称抗冻挑战",
+      "url": "https://www.douyin.com/search/%E4%B8%9C%E5%8C%97%E5%86%B0%E6%B5%AE%E5%A0%AA%E7%A7%B0%E6%8A%97%E5%86%BB%E6%8C%91%E6%88%98",
       "rank": 3,
-      "hot_value": 11071478.0,
+      "hot_value": 10743454.0,
       "score": 100.0,
       "trend": "new",
       "trend_label": "新上榜",
       "category": "other",
       "category_label": "其他",
-      "observed_at": "2026-12-17T13:03:27Z"
+      "observed_at": "2026-12-17T19:44:59Z"
     },
     {
       "platform": "douyin",
@@ -1239,23 +1239,6 @@
       "category": "other",
       "category_label": "其他",
       "observed_at": "2026-12-07T02:33:16Z"
-    },
-    {
-      "platform": "douyin",
-      "platform_label": "抖音",
-      "platform_short": "抖音",
-      "platform_color": "#fe2c55",
-      "external_id": "2814372",
-      "title": "数看2026三农成绩单",
-      "url": "https://www.douyin.com/search/%E6%95%B0%E7%9C%8B2026%E4%B8%89%E5%86%9C%E6%88%90%E7%BB%A9%E5%8D%95",
-      "rank": 4,
-      "hot_value": 10770559.0,
-      "score": 100.0,
-      "trend": "new",
-      "trend_label": "新上榜",
-      "category": "other",
-      "category_label": "其他",
-      "observed_at": "2026-12-17T13:03:27Z"
     },
     {
       "platform": "douyin",
@@ -1721,6 +1704,23 @@
       "platform_label": "抖音",
       "platform_short": "抖音",
       "platform_color": "#fe2c55",
+      "external_id": "2814372",
+      "title": "数看2026三农成绩单",
+      "url": "https://www.douyin.com/search/%E6%95%B0%E7%9C%8B2026%E4%B8%89%E5%86%9C%E6%88%90%E7%BB%A9%E5%8D%95",
+      "rank": 4,
+      "hot_value": 10711331.0,
+      "score": 97.54,
+      "trend": "steady",
+      "trend_label": "持平",
+      "category": "other",
+      "category_label": "其他",
+      "observed_at": "2026-12-17T19:44:59Z"
+    },
+    {
+      "platform": "douyin",
+      "platform_label": "抖音",
+      "platform_short": "抖音",
+      "platform_color": "#fe2c55",
       "external_id": "2811727",
       "title": "特朗普点名台湾地区领导人",
       "url": "https://www.douyin.com/search/%E7%89%B9%E6%9C%97%E6%99%AE%E7%82%B9%E5%90%8D%E5%8F%B0%E6%B9%BE%E5%9C%B0%E5%8C%BA%E9%A2%86%E5%AF%BC%E4%BA%BA",
@@ -1800,6 +1800,23 @@
       "category": "other",
       "category_label": "其他",
       "observed_at": "2026-12-09T20:57:50Z"
+    },
+    {
+      "platform": "zhihu",
+      "platform_label": "知乎",
+      "platform_short": "知乎",
+      "platform_color": "#056de8",
+      "external_id": "2116973431816189895",
+      "title": "欧盟因「成瘾性」对TikTok开出19.1亿欧元罚单，TikTok称将上诉，如何看待这一处罚？",
+      "url": "https://www.zhihu.com/question/2116973431816189895",
+      "rank": 1,
+      "hot_value": 6040000.0,
+      "score": 96.71,
+      "trend": "new",
+      "trend_label": "新上榜",
+      "category": "tech",
+      "category_label": "科技",
+      "observed_at": "2026-12-17T19:44:59Z"
     },
     {
       "platform": "douyin",
@@ -2180,23 +2197,6 @@
       "platform_label": "抖音",
       "platform_short": "抖音",
       "platform_color": "#fe2c55",
-      "external_id": "2813625",
-      "title": "2026旅行收官特别鸣谢",
-      "url": "https://www.douyin.com/search/2026%E6%97%85%E8%A1%8C%E6%94%B6%E5%AE%98%E7%89%B9%E5%88%AB%E9%B8%A3%E8%B0%A2",
-      "rank": 5,
-      "hot_value": 10571661.0,
-      "score": 95.2,
-      "trend": "new",
-      "trend_label": "新上榜",
-      "category": "other",
-      "category_label": "其他",
-      "observed_at": "2026-12-17T13:03:27Z"
-    },
-    {
-      "platform": "douyin",
-      "platform_label": "抖音",
-      "platform_short": "抖音",
-      "platform_color": "#fe2c55",
       "external_id": "2769547",
       "title": "神23和神24航天员完成在轨交接",
       "url": "https://www.douyin.com/search/%E7%A5%9E23%E5%92%8C%E7%A5%9E24%E8%88%AA%E5%A4%A9%E5%91%98%E5%AE%8C%E6%88%90%E5%9C%A8%E8%BD%A8%E4%BA%A4%E6%8E%A5",
@@ -2567,23 +2567,6 @@
       "observed_at": "2026-12-05T02:54:34Z"
     },
     {
-      "platform": "zhihu",
-      "platform_label": "知乎",
-      "platform_short": "知乎",
-      "platform_color": "#056de8",
-      "external_id": "2116652239800629161",
-      "title": "华春莹再度出任外交部新闻发言人，哪些信息值得关注？",
-      "url": "https://www.zhihu.com/question/2116652239800629161",
-      "rank": 1,
-      "hot_value": 5340000.0,
-      "score": 92.68,
-      "trend": "rising",
-      "trend_label": "升温",
-      "category": "politics",
-      "category_label": "时政",
-      "observed_at": "2026-12-17T13:03:28Z"
-    },
-    {
       "platform": "douyin",
       "platform_label": "抖音",
       "platform_short": "抖音",
@@ -2737,6 +2720,23 @@
       "observed_at": "2026-12-15T12:00:11Z"
     },
     {
+      "platform": "douyin",
+      "platform_label": "抖音",
+      "platform_short": "抖音",
+      "platform_color": "#fe2c55",
+      "external_id": "2813101",
+      "title": "抖音热点记忆2026",
+      "url": "https://www.douyin.com/search/%E6%8A%96%E9%9F%B3%E7%83%AD%E7%82%B9%E8%AE%B0%E5%BF%862026",
+      "rank": 5,
+      "hot_value": 10625616.0,
+      "score": 92.08,
+      "trend": "falling",
+      "trend_label": "降温",
+      "category": "other",
+      "category_label": "其他",
+      "observed_at": "2026-12-17T19:44:59Z"
+    },
+    {
       "platform": "zhihu",
       "platform_label": "知乎",
       "platform_short": "知乎",
@@ -2768,7 +2768,7 @@
       "trend_label": "持平",
       "category": "tech",
       "category_label": "科技",
-      "observed_at": "2026-12-17T13:03:28Z"
+      "observed_at": "2026-12-17T19:45:01Z"
     },
     {
       "platform": "douyin",
@@ -2973,6 +2973,23 @@
       "category": "other",
       "category_label": "其他",
       "observed_at": "2026-11-27T06:17:06Z"
+    },
+    {
+      "platform": "zhihu",
+      "platform_label": "知乎",
+      "platform_short": "知乎",
+      "platform_color": "#056de8",
+      "external_id": "2116860774421369286",
+      "title": "如何看待湖北劲牌宣布2027年起全员每周工作4.5天、年涨薪6000元且不裁员，称这是AI带来的红利？",
+      "url": "https://www.zhihu.com/question/2116860774421369286",
+      "rank": 2,
+      "hot_value": 4910000.0,
+      "score": 91.14,
+      "trend": "new",
+      "trend_label": "新上榜",
+      "category": "tech",
+      "category_label": "科技",
+      "observed_at": "2026-12-17T19:44:59Z"
     },
     {
       "platform": "douyin",
@@ -3264,6 +3281,23 @@
       "observed_at": "2026-12-11T05:52:22Z"
     },
     {
+      "platform": "douyin",
+      "platform_label": "抖音",
+      "platform_short": "抖音",
+      "platform_color": "#fe2c55",
+      "external_id": "2813841",
+      "title": "就好像你曾在我隔壁的班级",
+      "url": "https://www.douyin.com/search/%E5%B0%B1%E5%A5%BD%E5%83%8F%E4%BD%A0%E6%9B%BE%E5%9C%A8%E6%88%91%E9%9A%94%E5%A3%81%E7%9A%84%E7%8F%AD%E7%BA%A7",
+      "rank": 6,
+      "hot_value": 10053129.0,
+      "score": 90.13,
+      "trend": "rising",
+      "trend_label": "升温",
+      "category": "other",
+      "category_label": "其他",
+      "observed_at": "2026-12-17T19:44:59Z"
+    },
+    {
       "platform": "zhihu",
       "platform_label": "知乎",
       "platform_short": "知乎",
@@ -3500,23 +3534,6 @@
       "category": "tech",
       "category_label": "科技",
       "observed_at": "2026-12-02T15:08:18Z"
-    },
-    {
-      "platform": "tieba",
-      "platform_label": "贴吧",
-      "platform_short": "贴吧",
-      "platform_color": "#4e6ef2",
-      "external_id": "28375001",
-      "title": "复联5票房预期已崩盘",
-      "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28375001&topic_name=%E5%A4%8D%E8%81%945%E7%A5%A8%E6%88%BF%E9%A2%84%E6%9C%9F%E5%B7%B2%E5%B4%A9%E7%9B%98",
-      "rank": 1,
-      "hot_value": 2905710.0,
-      "score": 89.02,
-      "trend": "new",
-      "trend_label": "新上榜",
-      "category": "entertainment",
-      "category_label": "娱乐",
-      "observed_at": "2026-12-17T13:03:29Z"
     },
     {
       "platform": "zhihu",
@@ -3891,50 +3908,24 @@
       "category": "entertainment",
       "category_label": "娱乐",
       "observed_at": "2026-12-04T20:50:27Z"
-    },
-    {
-      "platform": "douyin",
-      "platform_label": "抖音",
-      "platform_short": "抖音",
-      "platform_color": "#fe2c55",
-      "external_id": "2767863",
-      "title": "第十六届中国航展",
-      "url": "https://www.douyin.com/search/%E7%AC%AC%E5%8D%81%E5%85%AD%E5%B1%8A%E4%B8%AD%E5%9B%BD%E8%88%AA%E5%B1%95",
-      "rank": 3,
-      "hot_value": 11817738.0,
-      "score": 87.45,
-      "trend": "rising",
-      "trend_label": "升温",
-      "category": "other",
-      "category_label": "其他",
-      "observed_at": "2026-12-11T23:30:17Z"
-    },
-    {
-      "platform": "zhihu",
-      "platform_label": "知乎",
-      "platform_short": "知乎",
-      "platform_color": "#056de8",
-      "external_id": "2111844258558890741",
-      "title": "如何看待美国众议院下周预计将就永久禁止中国汽车进入美国进行投票？这对中国汽车行业会有什么影响？",
-      "url": "https://www.zhihu.com/question/2111844258558890741",
-      "rank": 2,
-      "hot_value": 15160000.0,
-      "score": 87.44,
-      "trend": "new",
-      "trend_label": "新上榜",
-      "category": "finance",
-      "category_label": "财经",
-      "observed_at": "2026-12-04T09:41:33Z"
     }
   ],
   "keywords": [
     {
       "term": "哪些",
-      "count": 13,
+      "count": 12,
       "platforms": [
         "zhihu"
       ],
-      "score": 14.3
+      "score": 13.2
+    },
+    {
+      "term": "如何看待",
+      "count": 10,
+      "platforms": [
+        "zhihu"
+      ],
+      "score": 12.0
     },
     {
       "term": "发展",
@@ -3946,23 +3937,6 @@
       "score": 11.88
     },
     {
-      "term": "如何看待",
-      "count": 9,
-      "platforms": [
-        "zhihu"
-      ],
-      "score": 10.8
-    },
-    {
-      "term": "信息",
-      "count": 7,
-      "platforms": [
-        "douyin",
-        "zhihu"
-      ],
-      "score": 10.395
-    },
-    {
       "term": "如何评价",
       "count": 8,
       "platforms": [
@@ -3972,37 +3946,21 @@
     },
     {
       "term": "g20",
-      "count": 5,
+      "count": 6,
       "platforms": [
         "douyin",
         "zhihu"
       ],
-      "score": 7.762
+      "score": 9.315
     },
     {
-      "term": "航展",
-      "count": 5,
+      "term": "信息",
+      "count": 6,
       "platforms": [
         "douyin",
         "zhihu"
       ],
-      "score": 7.425
-    },
-    {
-      "term": "值得关注",
-      "count": 6,
-      "platforms": [
-        "zhihu"
-      ],
-      "score": 7.2
-    },
-    {
-      "term": "哪些信",
-      "count": 6,
-      "platforms": [
-        "zhihu"
-      ],
-      "score": 6.9
+      "score": 8.91
     },
     {
       "term": "迈阿密",
@@ -4014,31 +3972,7 @@
       "score": 6.21
     },
     {
-      "term": "些信息值",
-      "count": 5,
-      "platforms": [
-        "zhihu"
-      ],
-      "score": 6.0
-    },
-    {
-      "term": "信息值得",
-      "count": 5,
-      "platforms": [
-        "zhihu"
-      ],
-      "score": 6.0
-    },
-    {
-      "term": "哪些信息",
-      "count": 5,
-      "platforms": [
-        "zhihu"
-      ],
-      "score": 6.0
-    },
-    {
-      "term": "息值得关",
+      "term": "值得关注",
       "count": 5,
       "platforms": [
         "zhihu"
@@ -4073,6 +4007,23 @@
       "score": 5.94
     },
     {
+      "term": "航展",
+      "count": 4,
+      "platforms": [
+        "douyin",
+        "zhihu"
+      ],
+      "score": 5.94
+    },
+    {
+      "term": "哪些信",
+      "count": 5,
+      "platforms": [
+        "zhihu"
+      ],
+      "score": 5.75
+    },
+    {
       "term": "有哪些",
       "count": 5,
       "platforms": [
@@ -4096,10 +4047,105 @@
         "zhihu"
       ],
       "score": 5.265
+    },
+    {
+      "term": "deepseek",
+      "count": 4,
+      "platforms": [
+        "zhihu"
+      ],
+      "score": 5.2
+    },
+    {
+      "term": "中国男篮",
+      "count": 3,
+      "platforms": [
+        "douyin",
+        "zhihu"
+      ],
+      "score": 4.86
+    },
+    {
+      "term": "塞尔维亚",
+      "count": 3,
+      "platforms": [
+        "douyin",
+        "zhihu"
+      ],
+      "score": 4.86
+    },
+    {
+      "term": "巴基斯坦",
+      "count": 3,
+      "platforms": [
+        "douyin",
+        "zhihu"
+      ],
+      "score": 4.86
     }
   ],
   "clusters": [],
   "recent_runs": [
+    {
+      "id": 246,
+      "platform": "github",
+      "status": "success",
+      "item_count": 11,
+      "duration_ms": 1590,
+      "started_at": "2026-12-17T19:44:59Z",
+      "finished_at": "2026-12-17T19:45:01Z",
+      "source": "trending-daily"
+    },
+    {
+      "id": 245,
+      "platform": "reddit",
+      "status": "failed",
+      "item_count": 0,
+      "duration_ms": 242,
+      "started_at": "2026-12-17T19:44:59Z",
+      "finished_at": "2026-12-17T19:44:59Z",
+      "source": null
+    },
+    {
+      "id": 244,
+      "platform": "tieba",
+      "status": "success",
+      "item_count": 20,
+      "duration_ms": 2807,
+      "started_at": "2026-12-17T19:44:58Z",
+      "finished_at": "2026-12-17T19:45:00Z",
+      "source": "topicList"
+    },
+    {
+      "id": 243,
+      "platform": "douyin",
+      "status": "success",
+      "item_count": 20,
+      "duration_ms": 1625,
+      "started_at": "2026-12-17T19:44:58Z",
+      "finished_at": "2026-12-17T19:44:59Z",
+      "source": "hot-search"
+    },
+    {
+      "id": 242,
+      "platform": "zhihu",
+      "status": "success",
+      "item_count": 20,
+      "duration_ms": 1440,
+      "started_at": "2026-12-17T19:44:58Z",
+      "finished_at": "2026-12-17T19:44:59Z",
+      "source": "hot-list"
+    },
+    {
+      "id": 241,
+      "platform": "bilibili",
+      "status": "success",
+      "item_count": 20,
+      "duration_ms": 2351,
+      "started_at": "2026-12-17T19:44:58Z",
+      "finished_at": "2026-12-17T19:45:00Z",
+      "source": "ranking"
+    },
     {
       "id": 240,
       "platform": "github",
@@ -4158,66 +4204,6 @@
       "duration_ms": 2242,
       "started_at": "2026-12-17T13:03:26Z",
       "finished_at": "2026-12-17T13:03:29Z",
-      "source": "ranking"
-    },
-    {
-      "id": 234,
-      "platform": "github",
-      "status": "success",
-      "item_count": 12,
-      "duration_ms": 1100,
-      "started_at": "2026-12-17T05:51:45Z",
-      "finished_at": "2026-12-17T05:51:46Z",
-      "source": "trending-daily"
-    },
-    {
-      "id": 233,
-      "platform": "reddit",
-      "status": "failed",
-      "item_count": 0,
-      "duration_ms": 183,
-      "started_at": "2026-12-17T05:51:45Z",
-      "finished_at": "2026-12-17T05:51:45Z",
-      "source": null
-    },
-    {
-      "id": 232,
-      "platform": "tieba",
-      "status": "success",
-      "item_count": 20,
-      "duration_ms": 1663,
-      "started_at": "2026-12-17T05:51:43Z",
-      "finished_at": "2026-12-17T05:51:45Z",
-      "source": "topicList"
-    },
-    {
-      "id": 231,
-      "platform": "douyin",
-      "status": "success",
-      "item_count": 20,
-      "duration_ms": 1041,
-      "started_at": "2026-12-17T05:51:43Z",
-      "finished_at": "2026-12-17T05:51:45Z",
-      "source": "hot-search"
-    },
-    {
-      "id": 230,
-      "platform": "zhihu",
-      "status": "success",
-      "item_count": 20,
-      "duration_ms": 1208,
-      "started_at": "2026-12-17T05:51:43Z",
-      "finished_at": "2026-12-17T05:51:45Z",
-      "source": "hot-list"
-    },
-    {
-      "id": 229,
-      "platform": "bilibili",
-      "status": "success",
-      "item_count": 20,
-      "duration_ms": 2312,
-      "started_at": "2026-12-17T05:51:43Z",
-      "finished_at": "2026-12-17T05:51:46Z",
       "source": "ranking"
     }
   ],
