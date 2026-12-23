@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T19:19:41Z",
-  "data_through": "2026-12-22T19:19:40Z",
+  "generated_at": "2026-12-23T01:24:22Z",
+  "data_through": "2026-12-23T01:24:20Z",
   "source": {
     "name": "HotPulse",
     "version": "0.1.0",
@@ -9,30 +9,30 @@
   },
   "stats": {
     "topics": 200,
-    "total_topics": 2384,
-    "snapshots": 5453,
-    "runs": 348,
+    "total_topics": 2407,
+    "snapshots": 5553,
+    "runs": 354,
     "platforms": 6,
     "active_platforms": 3,
-    "average_score": 96.23,
+    "average_score": 96.21,
     "max_score": 100.0
   },
   "trends": {
-    "new": 156,
-    "rising": 18,
-    "steady": 20,
+    "new": 154,
+    "rising": 19,
+    "steady": 21,
     "falling": 6
   },
   "categories": [
     {
       "key": "other",
       "label": "其他",
-      "count": 125
+      "count": 127
     },
     {
       "key": "tech",
       "label": "科技",
-      "count": 23
+      "count": 22
     },
     {
       "key": "society",
@@ -60,14 +60,14 @@
       "count": 6
     },
     {
-      "key": "entertainment",
-      "label": "娱乐",
-      "count": 3
-    },
-    {
       "key": "gaming",
       "label": "游戏",
       "count": 3
+    },
+    {
+      "key": "entertainment",
+      "label": "娱乐",
+      "count": 2
     },
     {
       "key": "health",
@@ -90,15 +90,15 @@
       "enabled": true,
       "weight": 1.0,
       "count": 0,
-      "last_seen": "2026-12-22T19:19:41Z",
+      "last_seen": "2026-12-23T01:24:21Z",
       "last_run": {
-        "id": 343,
+        "id": 349,
         "platform": "bilibili",
         "status": "success",
         "item_count": 20,
-        "duration_ms": 2109,
-        "started_at": "2026-12-22T19:19:39Z",
-        "finished_at": "2026-12-22T19:19:41Z",
+        "duration_ms": 2165,
+        "started_at": "2026-12-23T01:24:19Z",
+        "finished_at": "2026-12-23T01:24:21Z",
         "source": "ranking"
       },
       "top": []
@@ -111,16 +111,16 @@
       "icon": "question",
       "enabled": true,
       "weight": 1.0,
-      "count": 42,
-      "last_seen": "2026-12-22T19:19:40Z",
+      "count": 40,
+      "last_seen": "2026-12-23T01:24:21Z",
       "last_run": {
-        "id": 344,
+        "id": 350,
         "platform": "zhihu",
         "status": "success",
         "item_count": 20,
-        "duration_ms": 1353,
-        "started_at": "2026-12-22T19:19:39Z",
-        "finished_at": "2026-12-22T19:19:40Z",
+        "duration_ms": 1323,
+        "started_at": "2026-12-23T01:24:19Z",
+        "finished_at": "2026-12-23T01:24:21Z",
         "source": "hot-list"
       },
       "top": [
@@ -219,16 +219,16 @@
       "icon": "music",
       "enabled": true,
       "weight": 1.1,
-      "count": 156,
-      "last_seen": "2026-12-22T19:19:40Z",
+      "count": 158,
+      "last_seen": "2026-12-23T01:24:20Z",
       "last_run": {
-        "id": 345,
+        "id": 351,
         "platform": "douyin",
         "status": "success",
         "item_count": 20,
-        "duration_ms": 1071,
-        "started_at": "2026-12-22T19:19:39Z",
-        "finished_at": "2026-12-22T19:19:40Z",
+        "duration_ms": 953,
+        "started_at": "2026-12-23T01:24:19Z",
+        "finished_at": "2026-12-23T01:24:20Z",
         "source": "hot-search"
       },
       "top": [
@@ -328,15 +328,15 @@
       "enabled": true,
       "weight": 0.9,
       "count": 0,
-      "last_seen": "2026-12-22T19:19:41Z",
+      "last_seen": "2026-12-23T01:24:21Z",
       "last_run": {
-        "id": 346,
+        "id": 352,
         "platform": "tieba",
         "status": "success",
         "item_count": 20,
-        "duration_ms": 2350,
-        "started_at": "2026-12-22T19:19:39Z",
-        "finished_at": "2026-12-22T19:19:41Z",
+        "duration_ms": 1694,
+        "started_at": "2026-12-23T01:24:19Z",
+        "finished_at": "2026-12-23T01:24:21Z",
         "source": "topicList"
       },
       "top": []
@@ -352,13 +352,13 @@
       "count": 0,
       "last_seen": null,
       "last_run": {
-        "id": 347,
+        "id": 353,
         "platform": "reddit",
         "status": "failed",
         "item_count": 0,
-        "duration_ms": 148,
-        "started_at": "2026-12-22T19:19:40Z",
-        "finished_at": "2026-12-22T19:19:40Z",
+        "duration_ms": 125,
+        "started_at": "2026-12-23T01:24:20Z",
+        "finished_at": "2026-12-23T01:24:20Z",
         "source": null
       },
       "top": []
@@ -372,15 +372,15 @@
       "enabled": true,
       "weight": 1.0,
       "count": 2,
-      "last_seen": "2026-12-22T19:19:40Z",
+      "last_seen": "2026-12-23T01:24:20Z",
       "last_run": {
-        "id": 348,
+        "id": 354,
         "platform": "github",
         "status": "success",
         "item_count": 20,
-        "duration_ms": 74,
-        "started_at": "2026-12-22T19:19:40Z",
-        "finished_at": "2026-12-22T19:19:40Z",
+        "duration_ms": 81,
+        "started_at": "2026-12-23T01:24:20Z",
+        "finished_at": "2026-12-23T01:24:20Z",
         "source": "trending-daily"
       },
       "top": [
@@ -393,13 +393,13 @@
           "title": "NVIDIA/NOCA",
           "url": "https://github.com/NVIDIA/NOCA",
           "rank": 1,
-          "hot_value": 2494.0,
+          "hot_value": 2518.0,
           "score": 92.5,
-          "trend": "new",
-          "trend_label": "新上榜",
+          "trend": "steady",
+          "trend_label": "持平",
           "category": "tech",
           "category_label": "科技",
-          "observed_at": "2026-12-22T19:19:40Z"
+          "observed_at": "2026-12-23T01:24:20Z"
         },
         {
           "platform": "github",
@@ -937,17 +937,17 @@
       "platform_label": "抖音",
       "platform_short": "抖音",
       "platform_color": "#fe2c55",
-      "external_id": "2827334",
-      "title": "浏阳烟花厂爆炸事故更多细节披露",
-      "url": "https://www.douyin.com/search/%E6%B5%8F%E9%98%B3%E7%83%9F%E8%8A%B1%E5%8E%82%E7%88%86%E7%82%B8%E4%BA%8B%E6%95%85%E6%9B%B4%E5%A4%9A%E7%BB%86%E8%8A%82%E6%8A%AB%E9%9C%B2",
+      "external_id": "2827638",
+      "title": "星舰第16次试飞实现双级回收",
+      "url": "https://www.douyin.com/search/%E6%98%9F%E8%88%B0%E7%AC%AC16%E6%AC%A1%E8%AF%95%E9%A3%9E%E5%AE%9E%E7%8E%B0%E5%8F%8C%E7%BA%A7%E5%9B%9E%E6%94%B6",
       "rank": 2,
-      "hot_value": 11400744.0,
+      "hot_value": 11830843.0,
       "score": 100.0,
       "trend": "new",
       "trend_label": "新上榜",
-      "category": "society",
-      "category_label": "社会",
-      "observed_at": "2026-12-22T19:19:40Z"
+      "category": "other",
+      "category_label": "其他",
+      "observed_at": "2026-12-23T01:24:20Z"
     },
     {
       "platform": "douyin",
@@ -1855,17 +1855,17 @@
       "platform_label": "抖音",
       "platform_short": "抖音",
       "platform_color": "#fe2c55",
-      "external_id": "2827159",
-      "title": "雪假带热北方多地冬季旅游",
-      "url": "https://www.douyin.com/search/%E9%9B%AA%E5%81%87%E5%B8%A6%E7%83%AD%E5%8C%97%E6%96%B9%E5%A4%9A%E5%9C%B0%E5%86%AC%E5%AD%A3%E6%97%85%E6%B8%B8",
-      "rank": 4,
-      "hot_value": 11194345.0,
-      "score": 97.73,
-      "trend": "new",
-      "trend_label": "新上榜",
-      "category": "lifestyle",
-      "category_label": "生活",
-      "observed_at": "2026-12-22T19:19:40Z"
+      "external_id": "2826765",
+      "title": "京东决定向追觅科技注资",
+      "url": "https://www.douyin.com/search/%E4%BA%AC%E4%B8%9C%E5%86%B3%E5%AE%9A%E5%90%91%E8%BF%BD%E8%A7%85%E7%A7%91%E6%8A%80%E6%B3%A8%E8%B5%84",
+      "rank": 3,
+      "hot_value": 11559925.0,
+      "score": 97.77,
+      "trend": "rising",
+      "trend_label": "升温",
+      "category": "tech",
+      "category_label": "科技",
+      "observed_at": "2026-12-23T01:24:20Z"
     },
     {
       "platform": "douyin",
@@ -2416,23 +2416,6 @@
       "platform_label": "知乎",
       "platform_short": "知乎",
       "platform_color": "#056de8",
-      "external_id": "2118725537506124944",
-      "title": "沈阳一影院飘出史诗级脚臭味，电影一度中场暂停全场寻大臭脚，脚臭真能这么严重吗？有没有可能是其他异味？",
-      "url": "https://www.zhihu.com/question/2118725537506124944",
-      "rank": 1,
-      "hot_value": 9960000.0,
-      "score": 95.57,
-      "trend": "new",
-      "trend_label": "新上榜",
-      "category": "entertainment",
-      "category_label": "娱乐",
-      "observed_at": "2026-12-22T19:19:40Z"
-    },
-    {
-      "platform": "zhihu",
-      "platform_label": "知乎",
-      "platform_short": "知乎",
-      "platform_color": "#056de8",
       "external_id": "2111808670300364928",
       "title": "怎么看亚马逊、Anthropic、苹果、谷歌、微软、OpenAI 呼吁迁移到NIST后量子密码标准？",
       "url": "https://www.zhihu.com/question/2111808670300364928",
@@ -2444,6 +2427,23 @@
       "category": "tech",
       "category_label": "科技",
       "observed_at": "2026-12-03T17:18:50Z"
+    },
+    {
+      "platform": "douyin",
+      "platform_label": "抖音",
+      "platform_short": "抖音",
+      "platform_color": "#fe2c55",
+      "external_id": "2827159",
+      "title": "雪假带热北方多地冬季旅游",
+      "url": "https://www.douyin.com/search/%E9%9B%AA%E5%81%87%E5%B8%A6%E7%83%AD%E5%8C%97%E6%96%B9%E5%A4%9A%E5%9C%B0%E5%86%AC%E5%AD%A3%E6%97%85%E6%B8%B8",
+      "rank": 4,
+      "hot_value": 11348063.0,
+      "score": 95.53,
+      "trend": "steady",
+      "trend_label": "持平",
+      "category": "lifestyle",
+      "category_label": "生活",
+      "observed_at": "2026-12-23T01:24:20Z"
     },
     {
       "platform": "zhihu",
@@ -2841,23 +2841,6 @@
       "platform_label": "抖音",
       "platform_short": "抖音",
       "platform_color": "#fe2c55",
-      "external_id": "2826765",
-      "title": "京东决定向追觅科技注资",
-      "url": "https://www.douyin.com/search/%E4%BA%AC%E4%B8%9C%E5%86%B3%E5%AE%9A%E5%90%91%E8%BF%BD%E8%A7%85%E7%A7%91%E6%8A%80%E6%B3%A8%E8%B5%84",
-      "rank": 5,
-      "hot_value": 11092052.0,
-      "score": 93.69,
-      "trend": "rising",
-      "trend_label": "升温",
-      "category": "tech",
-      "category_label": "科技",
-      "observed_at": "2026-12-22T19:19:40Z"
-    },
-    {
-      "platform": "douyin",
-      "platform_label": "抖音",
-      "platform_short": "抖音",
-      "platform_color": "#fe2c55",
       "external_id": "2792883",
       "title": "皇马4:2阿森纳",
       "url": "https://www.douyin.com/search/%E7%9A%87%E9%A9%AC4%3A2%E9%98%BF%E6%A3%AE%E7%BA%B3",
@@ -3100,13 +3083,13 @@
       "title": "NVIDIA/NOCA",
       "url": "https://github.com/NVIDIA/NOCA",
       "rank": 1,
-      "hot_value": 2494.0,
+      "hot_value": 2518.0,
       "score": 92.5,
-      "trend": "new",
-      "trend_label": "新上榜",
+      "trend": "steady",
+      "trend_label": "持平",
       "category": "tech",
       "category_label": "科技",
-      "observed_at": "2026-12-22T19:19:40Z"
+      "observed_at": "2026-12-23T01:24:20Z"
     },
     {
       "platform": "github",
@@ -3385,6 +3368,23 @@
       "platform_label": "抖音",
       "platform_short": "抖音",
       "platform_color": "#fe2c55",
+      "external_id": "2826723",
+      "title": "浏阳烟花厂爆炸事故调查报告发布",
+      "url": "https://www.douyin.com/search/%E6%B5%8F%E9%98%B3%E7%83%9F%E8%8A%B1%E5%8E%82%E7%88%86%E7%82%B8%E4%BA%8B%E6%95%85%E8%B0%83%E6%9F%A5%E6%8A%A5%E5%91%8A%E5%8F%91%E5%B8%83",
+      "rank": 5,
+      "hot_value": 11120316.0,
+      "score": 91.57,
+      "trend": "rising",
+      "trend_label": "升温",
+      "category": "society",
+      "category_label": "社会",
+      "observed_at": "2026-12-23T01:24:20Z"
+    },
+    {
+      "platform": "douyin",
+      "platform_label": "抖音",
+      "platform_short": "抖音",
+      "platform_color": "#fe2c55",
       "external_id": "2778787",
       "title": "阿什拉夫当选非洲最佳球员",
       "url": "https://www.douyin.com/search/%E9%98%BF%E4%BB%80%E6%8B%89%E5%A4%AB%E5%BD%93%E9%80%89%E9%9D%9E%E6%B4%B2%E6%9C%80%E4%BD%B3%E7%90%83%E5%91%98",
@@ -3515,23 +3515,6 @@
       "category": "other",
       "category_label": "其他",
       "observed_at": "2026-11-27T06:17:06Z"
-    },
-    {
-      "platform": "zhihu",
-      "platform_label": "知乎",
-      "platform_short": "知乎",
-      "platform_color": "#056de8",
-      "external_id": "2118650321845219351",
-      "title": "中国「大睡理论」走红海外科技圈，从投资自己的角度看，这个理论靠谱吗？",
-      "url": "https://www.zhihu.com/question/2118650321845219351",
-      "rank": 2,
-      "hot_value": 9480000.0,
-      "score": 91.17,
-      "trend": "steady",
-      "trend_label": "持平",
-      "category": "tech",
-      "category_label": "科技",
-      "observed_at": "2026-12-22T19:19:40Z"
     },
     {
       "platform": "douyin",
@@ -3821,6 +3804,23 @@
       "category": "lifestyle",
       "category_label": "生活",
       "observed_at": "2026-12-14T14:04:24Z"
+    },
+    {
+      "platform": "douyin",
+      "platform_label": "抖音",
+      "platform_short": "抖音",
+      "platform_color": "#fe2c55",
+      "external_id": "2796680",
+      "title": "新疆三文鱼这回鲜到眼前了",
+      "url": "https://www.douyin.com/search/%E6%96%B0%E7%96%86%E4%B8%89%E6%96%87%E9%B1%BC%E8%BF%99%E5%9B%9E%E9%B2%9C%E5%88%B0%E7%9C%BC%E5%89%8D%E4%BA%86",
+      "rank": 7,
+      "hot_value": 10552243.0,
+      "score": 90.21,
+      "trend": "new",
+      "trend_label": "新上榜",
+      "category": "other",
+      "category_label": "其他",
+      "observed_at": "2026-12-11T05:52:22Z"
     }
   ],
   "keywords": [
@@ -3878,6 +3878,15 @@
     },
     {
       "term": "持续",
+      "count": 5,
+      "platforms": [
+        "douyin",
+        "zhihu"
+      ],
+      "score": 7.425
+    },
+    {
+      "term": "调查",
       "count": 5,
       "platforms": [
         "douyin",
@@ -3971,15 +3980,6 @@
       "score": 5.94
     },
     {
-      "term": "调查",
-      "count": 4,
-      "platforms": [
-        "douyin",
-        "zhihu"
-      ],
-      "score": 5.94
-    },
-    {
       "term": "释放",
       "count": 4,
       "platforms": [
@@ -3999,6 +3999,66 @@
   ],
   "clusters": [],
   "recent_runs": [
+    {
+      "id": 354,
+      "platform": "github",
+      "status": "success",
+      "item_count": 20,
+      "duration_ms": 81,
+      "started_at": "2026-12-23T01:24:20Z",
+      "finished_at": "2026-12-23T01:24:20Z",
+      "source": "trending-daily"
+    },
+    {
+      "id": 353,
+      "platform": "reddit",
+      "status": "failed",
+      "item_count": 0,
+      "duration_ms": 125,
+      "started_at": "2026-12-23T01:24:20Z",
+      "finished_at": "2026-12-23T01:24:20Z",
+      "source": null
+    },
+    {
+      "id": 352,
+      "platform": "tieba",
+      "status": "success",
+      "item_count": 20,
+      "duration_ms": 1694,
+      "started_at": "2026-12-23T01:24:19Z",
+      "finished_at": "2026-12-23T01:24:21Z",
+      "source": "topicList"
+    },
+    {
+      "id": 351,
+      "platform": "douyin",
+      "status": "success",
+      "item_count": 20,
+      "duration_ms": 953,
+      "started_at": "2026-12-23T01:24:19Z",
+      "finished_at": "2026-12-23T01:24:20Z",
+      "source": "hot-search"
+    },
+    {
+      "id": 350,
+      "platform": "zhihu",
+      "status": "success",
+      "item_count": 20,
+      "duration_ms": 1323,
+      "started_at": "2026-12-23T01:24:19Z",
+      "finished_at": "2026-12-23T01:24:21Z",
+      "source": "hot-list"
+    },
+    {
+      "id": 349,
+      "platform": "bilibili",
+      "status": "success",
+      "item_count": 20,
+      "duration_ms": 2165,
+      "started_at": "2026-12-23T01:24:19Z",
+      "finished_at": "2026-12-23T01:24:21Z",
+      "source": "ranking"
+    },
     {
       "id": 348,
       "platform": "github",
@@ -4057,66 +4117,6 @@
       "duration_ms": 2109,
       "started_at": "2026-12-22T19:19:39Z",
       "finished_at": "2026-12-22T19:19:41Z",
-      "source": "ranking"
-    },
-    {
-      "id": 342,
-      "platform": "github",
-      "status": "success",
-      "item_count": 17,
-      "duration_ms": 1878,
-      "started_at": "2026-12-22T10:12:42Z",
-      "finished_at": "2026-12-22T10:12:43Z",
-      "source": "trending-daily"
-    },
-    {
-      "id": 341,
-      "platform": "reddit",
-      "status": "failed",
-      "item_count": 0,
-      "duration_ms": 215,
-      "started_at": "2026-12-22T10:12:41Z",
-      "finished_at": "2026-12-22T10:12:42Z",
-      "source": null
-    },
-    {
-      "id": 340,
-      "platform": "tieba",
-      "status": "success",
-      "item_count": 20,
-      "duration_ms": 1698,
-      "started_at": "2026-12-22T10:12:40Z",
-      "finished_at": "2026-12-22T10:12:42Z",
-      "source": "topicList"
-    },
-    {
-      "id": 339,
-      "platform": "douyin",
-      "status": "success",
-      "item_count": 20,
-      "duration_ms": 998,
-      "started_at": "2026-12-22T10:12:40Z",
-      "finished_at": "2026-12-22T10:12:41Z",
-      "source": "hot-search"
-    },
-    {
-      "id": 338,
-      "platform": "zhihu",
-      "status": "success",
-      "item_count": 20,
-      "duration_ms": 1333,
-      "started_at": "2026-12-22T10:12:40Z",
-      "finished_at": "2026-12-22T10:12:42Z",
-      "source": "hot-list"
-    },
-    {
-      "id": 337,
-      "platform": "bilibili",
-      "status": "success",
-      "item_count": 20,
-      "duration_ms": 2651,
-      "started_at": "2026-12-22T10:12:40Z",
-      "finished_at": "2026-12-22T10:12:43Z",
       "source": "ranking"
     }
   ],
