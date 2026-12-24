@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T18:59:16Z",
-  "data_through": "2026-12-23T18:59:14Z",
+  "generated_at": "2026-12-24T01:28:44Z",
+  "data_through": "2026-12-24T01:28:42Z",
   "source": {
     "name": "HotPulse",
     "version": "0.1.0",
@@ -9,30 +9,30 @@
   },
   "stats": {
     "topics": 200,
-    "total_topics": 2483,
-    "snapshots": 5752,
-    "runs": 366,
+    "total_topics": 2519,
+    "snapshots": 5852,
+    "runs": 372,
     "platforms": 6,
     "active_platforms": 3,
-    "average_score": 96.42,
+    "average_score": 96.39,
     "max_score": 100.0
   },
   "trends": {
-    "new": 155,
+    "new": 153,
     "rising": 20,
     "steady": 21,
-    "falling": 4
+    "falling": 6
   },
   "categories": [
     {
       "key": "other",
       "label": "其他",
-      "count": 127
+      "count": 125
     },
     {
       "key": "tech",
       "label": "科技",
-      "count": 23
+      "count": 22
     },
     {
       "key": "society",
@@ -42,21 +42,21 @@
     {
       "key": "finance",
       "label": "财经",
-      "count": 11
+      "count": 12
     },
     {
       "key": "sports",
       "label": "体育",
+      "count": 7
+    },
+    {
+      "key": "politics",
+      "label": "时政",
       "count": 6
     },
     {
       "key": "lifestyle",
       "label": "生活",
-      "count": 5
-    },
-    {
-      "key": "politics",
-      "label": "时政",
       "count": 5
     },
     {
@@ -90,15 +90,15 @@
       "enabled": true,
       "weight": 1.0,
       "count": 0,
-      "last_seen": "2026-12-23T18:59:15Z",
+      "last_seen": "2026-12-24T01:28:43Z",
       "last_run": {
-        "id": 361,
+        "id": 367,
         "platform": "bilibili",
         "status": "success",
         "item_count": 20,
-        "duration_ms": 2290,
-        "started_at": "2026-12-23T18:59:13Z",
-        "finished_at": "2026-12-23T18:59:15Z",
+        "duration_ms": 1888,
+        "started_at": "2026-12-24T01:28:41Z",
+        "finished_at": "2026-12-24T01:28:43Z",
         "source": "ranking"
       },
       "top": []
@@ -112,15 +112,15 @@
       "enabled": true,
       "weight": 1.0,
       "count": 41,
-      "last_seen": "2026-12-23T18:59:14Z",
+      "last_seen": "2026-12-24T01:28:42Z",
       "last_run": {
-        "id": 362,
+        "id": 368,
         "platform": "zhihu",
         "status": "success",
         "item_count": 20,
-        "duration_ms": 1107,
-        "started_at": "2026-12-23T18:59:13Z",
-        "finished_at": "2026-12-23T18:59:14Z",
+        "duration_ms": 989,
+        "started_at": "2026-12-24T01:28:41Z",
+        "finished_at": "2026-12-24T01:28:42Z",
         "source": "hot-list"
       },
       "top": [
@@ -197,17 +197,17 @@
           "platform_label": "知乎",
           "platform_short": "知乎",
           "platform_color": "#056de8",
-          "external_id": "2110493581592848260",
-          "title": "男篮世预赛，中国男篮加时 100-101 黎巴嫩男篮，李弘权30分，周琦21+15，如何评价本场比赛？",
-          "url": "https://www.zhihu.com/question/2110493581592848260",
+          "external_id": "2119213703216227419",
+          "title": "山西运城新绛县一厂区发生爆炸，造成 5 人失联、1 人轻伤，目前情况怎么样？爆炸原因可能是什么？",
+          "url": "https://www.zhihu.com/question/2119213703216227419",
           "rank": 1,
-          "hot_value": 4330000.0,
-          "score": 96.16,
-          "trend": "new",
-          "trend_label": "新上榜",
-          "category": "sports",
-          "category_label": "体育",
-          "observed_at": "2026-11-30T00:15:08Z"
+          "hot_value": 15920000.0,
+          "score": 96.25,
+          "trend": "rising",
+          "trend_label": "升温",
+          "category": "finance",
+          "category_label": "财经",
+          "observed_at": "2026-12-24T01:28:42Z"
         }
       ]
     },
@@ -219,16 +219,16 @@
       "icon": "music",
       "enabled": true,
       "weight": 1.1,
-      "count": 157,
-      "last_seen": "2026-12-23T18:59:14Z",
+      "count": 158,
+      "last_seen": "2026-12-24T01:28:42Z",
       "last_run": {
-        "id": 363,
+        "id": 369,
         "platform": "douyin",
         "status": "success",
         "item_count": 20,
-        "duration_ms": 1522,
-        "started_at": "2026-12-23T18:59:13Z",
-        "finished_at": "2026-12-23T18:59:14Z",
+        "duration_ms": 1504,
+        "started_at": "2026-12-24T01:28:41Z",
+        "finished_at": "2026-12-24T01:28:42Z",
         "source": "hot-search"
       },
       "top": [
@@ -328,15 +328,15 @@
       "enabled": true,
       "weight": 0.9,
       "count": 0,
-      "last_seen": "2026-12-23T18:59:16Z",
+      "last_seen": "2026-12-24T01:28:42Z",
       "last_run": {
-        "id": 364,
+        "id": 370,
         "platform": "tieba",
         "status": "success",
         "item_count": 20,
-        "duration_ms": 3447,
-        "started_at": "2026-12-23T18:59:13Z",
-        "finished_at": "2026-12-23T18:59:16Z",
+        "duration_ms": 1632,
+        "started_at": "2026-12-24T01:28:41Z",
+        "finished_at": "2026-12-24T01:28:42Z",
         "source": "topicList"
       },
       "top": []
@@ -352,13 +352,13 @@
       "count": 0,
       "last_seen": null,
       "last_run": {
-        "id": 365,
+        "id": 371,
         "platform": "reddit",
         "status": "failed",
         "item_count": 0,
-        "duration_ms": 139,
-        "started_at": "2026-12-23T18:59:14Z",
-        "finished_at": "2026-12-23T18:59:14Z",
+        "duration_ms": 262,
+        "started_at": "2026-12-24T01:28:42Z",
+        "finished_at": "2026-12-24T01:28:42Z",
         "source": null
       },
       "top": []
@@ -371,36 +371,19 @@
       "icon": "code-branch",
       "enabled": true,
       "weight": 1.0,
-      "count": 2,
-      "last_seen": "2026-12-23T18:59:14Z",
+      "count": 1,
+      "last_seen": "2026-12-24T01:28:42Z",
       "last_run": {
-        "id": 366,
+        "id": 372,
         "platform": "github",
         "status": "success",
-        "item_count": 19,
-        "duration_ms": 90,
-        "started_at": "2026-12-23T18:59:14Z",
-        "finished_at": "2026-12-23T18:59:14Z",
+        "item_count": 20,
+        "duration_ms": 189,
+        "started_at": "2026-12-24T01:28:42Z",
+        "finished_at": "2026-12-24T01:28:42Z",
         "source": "trending-daily"
       },
       "top": [
-        {
-          "platform": "github",
-          "platform_label": "GitHub",
-          "platform_short": "GitHub",
-          "platform_color": "#8b5cf6",
-          "external_id": "NVIDIA/NOCA",
-          "title": "NVIDIA/NOCA",
-          "url": "https://github.com/NVIDIA/NOCA",
-          "rank": 1,
-          "hot_value": 2976.0,
-          "score": 92.5,
-          "trend": "steady",
-          "trend_label": "持平",
-          "category": "tech",
-          "category_label": "科技",
-          "observed_at": "2026-12-23T18:59:14Z"
-        },
         {
           "platform": "github",
           "platform_label": "GitHub",
@@ -954,17 +937,17 @@
       "platform_label": "抖音",
       "platform_short": "抖音",
       "platform_color": "#fe2c55",
-      "external_id": "2829306",
-      "title": "沙超杯决赛吉达国民vs利雅得胜利",
-      "url": "https://www.douyin.com/search/%E6%B2%99%E8%B6%85%E6%9D%AF%E5%86%B3%E8%B5%9B%E5%90%89%E8%BE%BE%E5%9B%BD%E6%B0%91vs%E5%88%A9%E9%9B%85%E5%BE%97%E8%83%9C%E5%88%A9",
+      "external_id": "2830282",
+      "title": "山西新绛一化工厂爆炸5人失联",
+      "url": "https://www.douyin.com/search/%E5%B1%B1%E8%A5%BF%E6%96%B0%E7%BB%9B%E4%B8%80%E5%8C%96%E5%B7%A5%E5%8E%82%E7%88%86%E7%82%B85%E4%BA%BA%E5%A4%B1%E8%81%94",
       "rank": 2,
-      "hot_value": 11624431.0,
+      "hot_value": 11174465.0,
       "score": 100.0,
       "trend": "new",
       "trend_label": "新上榜",
-      "category": "other",
-      "category_label": "其他",
-      "observed_at": "2026-12-23T18:59:14Z"
+      "category": "society",
+      "category_label": "社会",
+      "observed_at": "2026-12-24T01:28:42Z"
     },
     {
       "platform": "douyin",
@@ -1135,23 +1118,6 @@
       "category": "society",
       "category_label": "社会",
       "observed_at": "2026-12-14T14:04:24Z"
-    },
-    {
-      "platform": "douyin",
-      "platform_label": "抖音",
-      "platform_short": "抖音",
-      "platform_color": "#fe2c55",
-      "external_id": "2830243",
-      "title": "山西新绛爆炸至少造成2人死亡",
-      "url": "https://www.douyin.com/search/%E5%B1%B1%E8%A5%BF%E6%96%B0%E7%BB%9B%E7%88%86%E7%82%B8%E8%87%B3%E5%B0%91%E9%80%A0%E6%88%902%E4%BA%BA%E6%AD%BB%E4%BA%A1",
-      "rank": 3,
-      "hot_value": 11622518.0,
-      "score": 100.0,
-      "trend": "new",
-      "trend_label": "新上榜",
-      "category": "other",
-      "category_label": "其他",
-      "observed_at": "2026-12-23T18:59:14Z"
     },
     {
       "platform": "douyin",
@@ -1872,23 +1838,6 @@
       "platform_label": "抖音",
       "platform_short": "抖音",
       "platform_color": "#fe2c55",
-      "external_id": "2829991",
-      "title": "人工智能从会答题走向能办事",
-      "url": "https://www.douyin.com/search/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E4%BB%8E%E4%BC%9A%E7%AD%94%E9%A2%98%E8%B5%B0%E5%90%91%E8%83%BD%E5%8A%9E%E4%BA%8B",
-      "rank": 4,
-      "hot_value": 11072987.0,
-      "score": 98.1,
-      "trend": "new",
-      "trend_label": "新上榜",
-      "category": "tech",
-      "category_label": "科技",
-      "observed_at": "2026-12-23T18:59:14Z"
-    },
-    {
-      "platform": "douyin",
-      "platform_label": "抖音",
-      "platform_short": "抖音",
-      "platform_color": "#fe2c55",
       "external_id": "2768413",
       "title": "养老托育两头难有了国家级解法",
       "url": "https://www.douyin.com/search/%E5%85%BB%E8%80%81%E6%89%98%E8%82%B2%E4%B8%A4%E5%A4%B4%E9%9A%BE%E6%9C%89%E4%BA%86%E5%9B%BD%E5%AE%B6%E7%BA%A7%E8%A7%A3%E6%B3%95",
@@ -1968,6 +1917,23 @@
       "category": "politics",
       "category_label": "时政",
       "observed_at": "2026-12-17T05:51:45Z"
+    },
+    {
+      "platform": "douyin",
+      "platform_label": "抖音",
+      "platform_short": "抖音",
+      "platform_color": "#fe2c55",
+      "external_id": "2829306",
+      "title": "利雅得胜利夺得沙超杯冠军",
+      "url": "https://www.douyin.com/search/%E5%88%A9%E9%9B%85%E5%BE%97%E8%83%9C%E5%88%A9%E5%A4%BA%E5%BE%97%E6%B2%99%E8%B6%85%E6%9D%AF%E5%86%A0%E5%86%9B",
+      "rank": 3,
+      "hot_value": 10991618.0,
+      "score": 97.41,
+      "trend": "falling",
+      "trend_label": "降温",
+      "category": "sports",
+      "category_label": "体育",
+      "observed_at": "2026-12-24T01:28:42Z"
     },
     {
       "platform": "douyin",
@@ -2225,6 +2191,23 @@
       "observed_at": "2026-12-02T15:08:18Z"
     },
     {
+      "platform": "zhihu",
+      "platform_label": "知乎",
+      "platform_short": "知乎",
+      "platform_color": "#056de8",
+      "external_id": "2119213703216227419",
+      "title": "山西运城新绛县一厂区发生爆炸，造成 5 人失联、1 人轻伤，目前情况怎么样？爆炸原因可能是什么？",
+      "url": "https://www.zhihu.com/question/2119213703216227419",
+      "rank": 1,
+      "hot_value": 15920000.0,
+      "score": 96.25,
+      "trend": "rising",
+      "trend_label": "升温",
+      "category": "finance",
+      "category_label": "财经",
+      "observed_at": "2026-12-24T01:28:42Z"
+    },
+    {
       "platform": "douyin",
       "platform_label": "抖音",
       "platform_short": "抖音",
@@ -2416,6 +2399,23 @@
       "platform_label": "抖音",
       "platform_short": "抖音",
       "platform_color": "#fe2c55",
+      "external_id": "2829991",
+      "title": "人工智能从会答题走向能办事",
+      "url": "https://www.douyin.com/search/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E4%BB%8E%E4%BC%9A%E7%AD%94%E9%A2%98%E8%B5%B0%E5%90%91%E8%83%BD%E5%8A%9E%E4%BA%8B",
+      "rank": 4,
+      "hot_value": 10821688.0,
+      "score": 95.78,
+      "trend": "steady",
+      "trend_label": "持平",
+      "category": "tech",
+      "category_label": "科技",
+      "observed_at": "2026-12-24T01:28:42Z"
+    },
+    {
+      "platform": "douyin",
+      "platform_label": "抖音",
+      "platform_short": "抖音",
+      "platform_color": "#fe2c55",
       "external_id": "2801092",
       "title": "六级作文",
       "url": "https://www.douyin.com/search/%E5%85%AD%E7%BA%A7%E4%BD%9C%E6%96%87",
@@ -2580,23 +2580,6 @@
       "category": "society",
       "category_label": "社会",
       "observed_at": "2026-12-19T12:06:16Z"
-    },
-    {
-      "platform": "zhihu",
-      "platform_label": "知乎",
-      "platform_short": "知乎",
-      "platform_color": "#056de8",
-      "external_id": "2119213703216227419",
-      "title": "山西运城新绛县一厂区发生爆炸，周围多个建筑窗户被震碎，目前情况怎么样？爆炸原因可能是什么？",
-      "url": "https://www.zhihu.com/question/2119213703216227419",
-      "rank": 2,
-      "hot_value": 3030000.0,
-      "score": 95.28,
-      "trend": "new",
-      "trend_label": "新上榜",
-      "category": "society",
-      "category_label": "社会",
-      "observed_at": "2026-12-23T18:59:14Z"
     },
     {
       "platform": "zhihu",
@@ -3164,23 +3147,6 @@
       "platform_label": "GitHub",
       "platform_short": "GitHub",
       "platform_color": "#8b5cf6",
-      "external_id": "NVIDIA/NOCA",
-      "title": "NVIDIA/NOCA",
-      "url": "https://github.com/NVIDIA/NOCA",
-      "rank": 1,
-      "hot_value": 2976.0,
-      "score": 92.5,
-      "trend": "steady",
-      "trend_label": "持平",
-      "category": "tech",
-      "category_label": "科技",
-      "observed_at": "2026-12-23T18:59:14Z"
-    },
-    {
-      "platform": "github",
-      "platform_label": "GitHub",
-      "platform_short": "GitHub",
-      "platform_color": "#8b5cf6",
       "external_id": "elementalsouls/Claude-BugHunter",
       "title": "elementalsouls/Claude-BugHunter",
       "url": "https://github.com/elementalsouls/Claude-BugHunter",
@@ -3260,23 +3226,6 @@
       "category": "other",
       "category_label": "其他",
       "observed_at": "2026-11-28T15:31:49Z"
-    },
-    {
-      "platform": "douyin",
-      "platform_label": "抖音",
-      "platform_short": "抖音",
-      "platform_color": "#fe2c55",
-      "external_id": "2828684",
-      "title": "武切维奇被捕如何影响局势",
-      "url": "https://www.douyin.com/search/%E6%AD%A6%E5%88%87%E7%BB%B4%E5%A5%87%E8%A2%AB%E6%8D%95%E5%A6%82%E4%BD%95%E5%BD%B1%E5%93%8D%E5%B1%80%E5%8A%BF",
-      "rank": 5,
-      "hot_value": 10854358.0,
-      "score": 92.18,
-      "trend": "rising",
-      "trend_label": "升温",
-      "category": "other",
-      "category_label": "其他",
-      "observed_at": "2026-12-23T18:59:14Z"
     },
     {
       "platform": "zhihu",
@@ -3821,6 +3770,40 @@
       "category": "other",
       "category_label": "其他",
       "observed_at": "2026-12-02T15:08:18Z"
+    },
+    {
+      "platform": "douyin",
+      "platform_label": "抖音",
+      "platform_short": "抖音",
+      "platform_color": "#fe2c55",
+      "external_id": "2786666",
+      "title": "外交部强烈谴责巴基斯坦恐袭事件",
+      "url": "https://www.douyin.com/search/%E5%A4%96%E4%BA%A4%E9%83%A8%E5%BC%BA%E7%83%88%E8%B0%B4%E8%B4%A3%E5%B7%B4%E5%9F%BA%E6%96%AF%E5%9D%A6%E6%81%90%E8%A2%AD%E4%BA%8B%E4%BB%B6",
+      "rank": 5,
+      "hot_value": 11263402.0,
+      "score": 90.62,
+      "trend": "new",
+      "trend_label": "新上榜",
+      "category": "politics",
+      "category_label": "时政",
+      "observed_at": "2026-12-08T04:23:59Z"
+    },
+    {
+      "platform": "douyin",
+      "platform_label": "抖音",
+      "platform_short": "抖音",
+      "platform_color": "#fe2c55",
+      "external_id": "2780566",
+      "title": "俄罗斯一核中心突发“严重意外”",
+      "url": "https://www.douyin.com/search/%E4%BF%84%E7%BD%97%E6%96%AF%E4%B8%80%E6%A0%B8%E4%B8%AD%E5%BF%83%E7%AA%81%E5%8F%91%E2%80%9C%E4%B8%A5%E9%87%8D%E6%84%8F%E5%A4%96%E2%80%9D",
+      "rank": 5,
+      "hot_value": 9692014.0,
+      "score": 90.52,
+      "trend": "falling",
+      "trend_label": "降温",
+      "category": "other",
+      "category_label": "其他",
+      "observed_at": "2026-12-05T02:54:33Z"
     }
   ],
   "keywords": [
@@ -3953,6 +3936,15 @@
       "score": 6.0
     },
     {
+      "term": "中心",
+      "count": 4,
+      "platforms": [
+        "douyin",
+        "zhihu"
+      ],
+      "score": 5.94
+    },
+    {
       "term": "信号",
       "count": 4,
       "platforms": [
@@ -3986,46 +3978,70 @@
         "zhihu"
       ],
       "score": 5.75
+    }
+  ],
+  "clusters": [],
+  "recent_runs": [
+    {
+      "id": 372,
+      "platform": "github",
+      "status": "success",
+      "item_count": 20,
+      "duration_ms": 189,
+      "started_at": "2026-12-24T01:28:42Z",
+      "finished_at": "2026-12-24T01:28:42Z",
+      "source": "trending-daily"
     },
     {
-      "term": "有哪些",
-      "count": 5,
-      "platforms": [
-        "zhihu"
-      ],
-      "score": 5.75
-    }
-  ],
-  "clusters": [
+      "id": 371,
+      "platform": "reddit",
+      "status": "failed",
+      "item_count": 0,
+      "duration_ms": 262,
+      "started_at": "2026-12-24T01:28:42Z",
+      "finished_at": "2026-12-24T01:28:42Z",
+      "source": null
+    },
     {
-      "cluster_id": "ac1d2585014c68e8",
-      "title": "山西运城一厂区发生爆炸",
-      "score": 82.88,
-      "item_count": 2,
-      "updated_at": "2026-12-23T18:59:16Z",
-      "members": [
-        {
-          "platform": "douyin",
-          "platform_label": "抖音",
-          "platform_color": "#fe2c55",
-          "external_id": "2830213",
-          "title": "山西运城一厂区发生爆炸",
-          "url": "https://www.douyin.com/search/%E5%B1%B1%E8%A5%BF%E8%BF%90%E5%9F%8E%E4%B8%80%E5%8E%82%E5%8C%BA%E5%8F%91%E7%94%9F%E7%88%86%E7%82%B8",
-          "score": 65.1
-        },
-        {
-          "platform": "tieba",
-          "platform_label": "贴吧",
-          "platform_color": "#4e6ef2",
-          "external_id": "28377001",
-          "title": "山西运城一厂区发生爆炸",
-          "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28377001&topic_name=%E5%B1%B1%E8%A5%BF%E8%BF%90%E5%9F%8E%E4%B8%80%E5%8E%82%E5%8C%BA%E5%8F%91%E7%94%9F%E7%88%86%E7%82%B8",
-          "score": 88.67
-        }
-      ]
-    }
-  ],
-  "recent_runs": [
+      "id": 370,
+      "platform": "tieba",
+      "status": "success",
+      "item_count": 20,
+      "duration_ms": 1632,
+      "started_at": "2026-12-24T01:28:41Z",
+      "finished_at": "2026-12-24T01:28:42Z",
+      "source": "topicList"
+    },
+    {
+      "id": 369,
+      "platform": "douyin",
+      "status": "success",
+      "item_count": 20,
+      "duration_ms": 1504,
+      "started_at": "2026-12-24T01:28:41Z",
+      "finished_at": "2026-12-24T01:28:42Z",
+      "source": "hot-search"
+    },
+    {
+      "id": 368,
+      "platform": "zhihu",
+      "status": "success",
+      "item_count": 20,
+      "duration_ms": 989,
+      "started_at": "2026-12-24T01:28:41Z",
+      "finished_at": "2026-12-24T01:28:42Z",
+      "source": "hot-list"
+    },
+    {
+      "id": 367,
+      "platform": "bilibili",
+      "status": "success",
+      "item_count": 20,
+      "duration_ms": 1888,
+      "started_at": "2026-12-24T01:28:41Z",
+      "finished_at": "2026-12-24T01:28:43Z",
+      "source": "ranking"
+    },
     {
       "id": 366,
       "platform": "github",
@@ -4084,66 +4100,6 @@
       "duration_ms": 2290,
       "started_at": "2026-12-23T18:59:13Z",
       "finished_at": "2026-12-23T18:59:15Z",
-      "source": "ranking"
-    },
-    {
-      "id": 360,
-      "platform": "github",
-      "status": "success",
-      "item_count": 20,
-      "duration_ms": 69,
-      "started_at": "2026-12-23T09:58:38Z",
-      "finished_at": "2026-12-23T09:58:38Z",
-      "source": "trending-daily"
-    },
-    {
-      "id": 359,
-      "platform": "reddit",
-      "status": "failed",
-      "item_count": 0,
-      "duration_ms": 95,
-      "started_at": "2026-12-23T09:58:38Z",
-      "finished_at": "2026-12-23T09:58:38Z",
-      "source": null
-    },
-    {
-      "id": 358,
-      "platform": "tieba",
-      "status": "success",
-      "item_count": 20,
-      "duration_ms": 1620,
-      "started_at": "2026-12-23T09:58:36Z",
-      "finished_at": "2026-12-23T09:58:38Z",
-      "source": "topicList"
-    },
-    {
-      "id": 357,
-      "platform": "douyin",
-      "status": "success",
-      "item_count": 20,
-      "duration_ms": 1057,
-      "started_at": "2026-12-23T09:58:36Z",
-      "finished_at": "2026-12-23T09:58:38Z",
-      "source": "hot-search"
-    },
-    {
-      "id": 356,
-      "platform": "zhihu",
-      "status": "success",
-      "item_count": 20,
-      "duration_ms": 1133,
-      "started_at": "2026-12-23T09:58:36Z",
-      "finished_at": "2026-12-23T09:58:38Z",
-      "source": "hot-list"
-    },
-    {
-      "id": 355,
-      "platform": "bilibili",
-      "status": "success",
-      "item_count": 20,
-      "duration_ms": 2247,
-      "started_at": "2026-12-23T09:58:36Z",
-      "finished_at": "2026-12-23T09:58:39Z",
       "source": "ranking"
     }
   ],
