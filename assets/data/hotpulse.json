@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T11:29:21Z",
-  "data_through": "2026-12-28T11:29:20Z",
+  "generated_at": "2026-12-28T22:27:45Z",
+  "data_through": "2026-12-28T22:27:43Z",
   "source": {
     "name": "HotPulse",
     "version": "0.1.0",
@@ -9,18 +9,18 @@
   },
   "stats": {
     "topics": 200,
-    "total_topics": 3015,
-    "snapshots": 7179,
-    "runs": 456,
+    "total_topics": 3060,
+    "snapshots": 7270,
+    "runs": 462,
     "platforms": 6,
     "active_platforms": 3,
-    "average_score": 97.44,
+    "average_score": 97.42,
     "max_score": 100.0
   },
   "trends": {
-    "new": 146,
+    "new": 144,
     "rising": 21,
-    "steady": 29,
+    "steady": 31,
     "falling": 4
   },
   "categories": [
@@ -90,16 +90,16 @@
       "enabled": true,
       "weight": 1.0,
       "count": 0,
-      "last_seen": "2026-12-28T11:29:20Z",
+      "last_seen": "2026-12-28T22:27:45Z",
       "last_run": {
-        "id": 451,
+        "id": 457,
         "platform": "bilibili",
         "status": "success",
         "item_count": 20,
-        "duration_ms": 1904,
-        "started_at": "2026-12-28T11:29:18Z",
-        "finished_at": "2026-12-28T11:29:20Z",
-        "source": "ranking"
+        "duration_ms": 3211,
+        "started_at": "2026-12-28T22:27:41Z",
+        "finished_at": "2026-12-28T22:27:45Z",
+        "source": "popular"
       },
       "top": []
     },
@@ -112,15 +112,15 @@
       "enabled": true,
       "weight": 1.0,
       "count": 31,
-      "last_seen": "2026-12-28T11:29:19Z",
+      "last_seen": "2026-12-28T22:27:43Z",
       "last_run": {
-        "id": 452,
+        "id": 458,
         "platform": "zhihu",
         "status": "success",
         "item_count": 20,
-        "duration_ms": 1380,
-        "started_at": "2026-12-28T11:29:18Z",
-        "finished_at": "2026-12-28T11:29:19Z",
+        "duration_ms": 1744,
+        "started_at": "2026-12-28T22:27:41Z",
+        "finished_at": "2026-12-28T22:27:43Z",
         "source": "hot-list"
       },
       "top": [
@@ -163,23 +163,6 @@
           "platform_label": "知乎",
           "platform_short": "知乎",
           "platform_color": "#056de8",
-          "external_id": "2120901671320666347",
-          "title": "美国总统特朗普称对古巴的打击完全成功，所有进攻性武器均已被摧毁，有哪些信息值得关注？",
-          "url": "https://www.zhihu.com/question/2120901671320666347",
-          "rank": 1,
-          "hot_value": 60550000.0,
-          "score": 98.3,
-          "trend": "new",
-          "trend_label": "新上榜",
-          "category": "politics",
-          "category_label": "时政",
-          "observed_at": "2026-12-28T11:29:19Z"
-        },
-        {
-          "platform": "zhihu",
-          "platform_label": "知乎",
-          "platform_short": "知乎",
-          "platform_color": "#056de8",
           "external_id": "2119907334008992310",
           "title": "警方通报 22 岁女子许某某高坠死亡，排除刑案可能，哪些信息值得关注？",
           "url": "https://www.zhihu.com/question/2119907334008992310",
@@ -208,6 +191,23 @@
           "category": "tech",
           "category_label": "科技",
           "observed_at": "2026-12-05T20:29:17Z"
+        },
+        {
+          "platform": "zhihu",
+          "platform_label": "知乎",
+          "platform_short": "知乎",
+          "platform_color": "#056de8",
+          "external_id": "2115084253331583247",
+          "title": "如何看待电影《狂徒末路》伪造公章、违规调用警力，公安部新闻传媒中心严正声明？",
+          "url": "https://www.zhihu.com/question/2115084253331583247",
+          "rank": 1,
+          "hot_value": 12240000.0,
+          "score": 96.65,
+          "trend": "new",
+          "trend_label": "新上榜",
+          "category": "entertainment",
+          "category_label": "娱乐",
+          "observed_at": "2026-12-12T14:48:03Z"
         }
       ]
     },
@@ -220,15 +220,15 @@
       "enabled": true,
       "weight": 1.1,
       "count": 167,
-      "last_seen": "2026-12-28T11:29:20Z",
+      "last_seen": "2026-12-28T22:27:43Z",
       "last_run": {
-        "id": 453,
+        "id": 459,
         "platform": "douyin",
         "status": "success",
         "item_count": 20,
-        "duration_ms": 1561,
-        "started_at": "2026-12-28T11:29:18Z",
-        "finished_at": "2026-12-28T11:29:20Z",
+        "duration_ms": 1150,
+        "started_at": "2026-12-28T22:27:41Z",
+        "finished_at": "2026-12-28T22:27:43Z",
         "source": "hot-search"
       },
       "top": [
@@ -328,15 +328,15 @@
       "enabled": true,
       "weight": 0.9,
       "count": 0,
-      "last_seen": "2026-12-28T11:29:21Z",
+      "last_seen": "2026-12-28T22:27:43Z",
       "last_run": {
-        "id": 454,
+        "id": 460,
         "platform": "tieba",
         "status": "success",
         "item_count": 20,
-        "duration_ms": 2681,
-        "started_at": "2026-12-28T11:29:18Z",
-        "finished_at": "2026-12-28T11:29:21Z",
+        "duration_ms": 1464,
+        "started_at": "2026-12-28T22:27:41Z",
+        "finished_at": "2026-12-28T22:27:43Z",
         "source": "topicList"
       },
       "top": []
@@ -352,13 +352,13 @@
       "count": 0,
       "last_seen": null,
       "last_run": {
-        "id": 455,
+        "id": 461,
         "platform": "reddit",
         "status": "failed",
         "item_count": 0,
-        "duration_ms": 250,
-        "started_at": "2026-12-28T11:29:19Z",
-        "finished_at": "2026-12-28T11:29:20Z",
+        "duration_ms": 123,
+        "started_at": "2026-12-28T22:27:43Z",
+        "finished_at": "2026-12-28T22:27:43Z",
         "source": null
       },
       "top": []
@@ -372,15 +372,15 @@
       "enabled": true,
       "weight": 1.0,
       "count": 2,
-      "last_seen": "2026-12-28T11:29:20Z",
+      "last_seen": "2026-12-28T22:27:44Z",
       "last_run": {
-        "id": 456,
+        "id": 462,
         "platform": "github",
         "status": "success",
-        "item_count": 10,
-        "duration_ms": 166,
-        "started_at": "2026-12-28T11:29:20Z",
-        "finished_at": "2026-12-28T11:29:20Z",
+        "item_count": 11,
+        "duration_ms": 966,
+        "started_at": "2026-12-28T22:27:43Z",
+        "finished_at": "2026-12-28T22:27:44Z",
         "source": "trending-daily"
       },
       "top": [
@@ -1043,13 +1043,13 @@
       "title": "美国打击古巴",
       "url": "https://www.douyin.com/search/%E7%BE%8E%E5%9B%BD%E6%89%93%E5%87%BB%E5%8F%A4%E5%B7%B4",
       "rank": 2,
-      "hot_value": 11783077.0,
+      "hot_value": 11699850.0,
       "score": 100.0,
-      "trend": "new",
-      "trend_label": "新上榜",
+      "trend": "steady",
+      "trend_label": "持平",
       "category": "other",
       "category_label": "其他",
-      "observed_at": "2026-12-28T11:29:20Z"
+      "observed_at": "2026-12-28T22:27:43Z"
     },
     {
       "platform": "douyin",
@@ -1277,17 +1277,17 @@
       "platform_label": "抖音",
       "platform_short": "抖音",
       "platform_color": "#fe2c55",
-      "external_id": "2840982",
-      "title": "晒晒我的年度妆容盘点",
-      "url": "https://www.douyin.com/search/%E6%99%92%E6%99%92%E6%88%91%E7%9A%84%E5%B9%B4%E5%BA%A6%E5%A6%86%E5%AE%B9%E7%9B%98%E7%82%B9",
+      "external_id": "2841646",
+      "title": "详解美国对古巴动手的背后",
+      "url": "https://www.douyin.com/search/%E8%AF%A6%E8%A7%A3%E7%BE%8E%E5%9B%BD%E5%AF%B9%E5%8F%A4%E5%B7%B4%E5%8A%A8%E6%89%8B%E7%9A%84%E8%83%8C%E5%90%8E",
       "rank": 3,
-      "hot_value": 11394834.0,
+      "hot_value": 11390274.0,
       "score": 100.0,
       "trend": "new",
       "trend_label": "新上榜",
       "category": "other",
       "category_label": "其他",
-      "observed_at": "2026-12-28T11:29:20Z"
+      "observed_at": "2026-12-28T22:27:43Z"
     },
     {
       "platform": "douyin",
@@ -2055,23 +2055,6 @@
       "observed_at": "2026-12-19T05:11:47Z"
     },
     {
-      "platform": "zhihu",
-      "platform_label": "知乎",
-      "platform_short": "知乎",
-      "platform_color": "#056de8",
-      "external_id": "2120901671320666347",
-      "title": "美国总统特朗普称对古巴的打击完全成功，所有进攻性武器均已被摧毁，有哪些信息值得关注？",
-      "url": "https://www.zhihu.com/question/2120901671320666347",
-      "rank": 1,
-      "hot_value": 60550000.0,
-      "score": 98.3,
-      "trend": "new",
-      "trend_label": "新上榜",
-      "category": "politics",
-      "category_label": "时政",
-      "observed_at": "2026-12-28T11:29:19Z"
-    },
-    {
       "platform": "douyin",
       "platform_label": "抖音",
       "platform_short": "抖音",
@@ -2240,23 +2223,6 @@
       "category": "other",
       "category_label": "其他",
       "observed_at": "2026-11-27T18:59:02Z"
-    },
-    {
-      "platform": "douyin",
-      "platform_label": "抖音",
-      "platform_short": "抖音",
-      "platform_color": "#fe2c55",
-      "external_id": "2841335",
-      "title": "中方：强烈谴责美国打击古巴",
-      "url": "https://www.douyin.com/search/%E4%B8%AD%E6%96%B9%EF%BC%9A%E5%BC%BA%E7%83%88%E8%B0%B4%E8%B4%A3%E7%BE%8E%E5%9B%BD%E6%89%93%E5%87%BB%E5%8F%A4%E5%B7%B4",
-      "rank": 5,
-      "hot_value": 10823638.0,
-      "score": 97.53,
-      "trend": "new",
-      "trend_label": "新上榜",
-      "category": "other",
-      "category_label": "其他",
-      "observed_at": "2026-12-28T11:29:20Z"
     },
     {
       "platform": "douyin",
@@ -2546,6 +2512,23 @@
       "category": "other",
       "category_label": "其他",
       "observed_at": "2026-12-11T23:30:17Z"
+    },
+    {
+      "platform": "douyin",
+      "platform_label": "抖音",
+      "platform_short": "抖音",
+      "platform_color": "#fe2c55",
+      "external_id": "2841422",
+      "title": "中国制造进阶记",
+      "url": "https://www.douyin.com/search/%E4%B8%AD%E5%9B%BD%E5%88%B6%E9%80%A0%E8%BF%9B%E9%98%B6%E8%AE%B0",
+      "rank": 4,
+      "hot_value": 11039423.0,
+      "score": 96.38,
+      "trend": "new",
+      "trend_label": "新上榜",
+      "category": "other",
+      "category_label": "其他",
+      "observed_at": "2026-12-28T22:27:43Z"
     },
     {
       "platform": "douyin",
@@ -3198,6 +3181,23 @@
       "platform_label": "知乎",
       "platform_short": "知乎",
       "platform_color": "#056de8",
+      "external_id": "2120901671320666347",
+      "title": "美国总统特朗普称对古巴的打击完全成功，所有进攻性武器均已被摧毁，有哪些信息值得关注？",
+      "url": "https://www.zhihu.com/question/2120901671320666347",
+      "rank": 1,
+      "hot_value": 3970000.0,
+      "score": 94.69,
+      "trend": "steady",
+      "trend_label": "持平",
+      "category": "politics",
+      "category_label": "时政",
+      "observed_at": "2026-12-28T22:27:43Z"
+    },
+    {
+      "platform": "zhihu",
+      "platform_label": "知乎",
+      "platform_short": "知乎",
+      "platform_color": "#056de8",
       "external_id": "2116298525655033367",
       "title": "宇树科技公告拟用 35 亿闲置资金理财，怎样解读这一操作？",
       "url": "https://www.zhihu.com/question/2116298525655033367",
@@ -3328,6 +3328,23 @@
       "category": "other",
       "category_label": "其他",
       "observed_at": "2026-12-25T01:20:04Z"
+    },
+    {
+      "platform": "douyin",
+      "platform_label": "抖音",
+      "platform_short": "抖音",
+      "platform_color": "#fe2c55",
+      "external_id": "2841641",
+      "title": "古巴宣布与美国断交",
+      "url": "https://www.douyin.com/search/%E5%8F%A4%E5%B7%B4%E5%AE%A3%E5%B8%83%E4%B8%8E%E7%BE%8E%E5%9B%BD%E6%96%AD%E4%BA%A4",
+      "rank": 5,
+      "hot_value": 10864193.0,
+      "score": 94.19,
+      "trend": "new",
+      "trend_label": "新上榜",
+      "category": "other",
+      "category_label": "其他",
+      "observed_at": "2026-12-28T22:27:43Z"
     },
     {
       "platform": "douyin",
@@ -3804,23 +3821,6 @@
       "category": "other",
       "category_label": "其他",
       "observed_at": "2026-12-20T21:36:31Z"
-    },
-    {
-      "platform": "douyin",
-      "platform_label": "抖音",
-      "platform_short": "抖音",
-      "platform_color": "#fe2c55",
-      "external_id": "2782567",
-      "title": "林树扶贫陈赫豪取七连撤",
-      "url": "https://www.douyin.com/search/%E6%9E%97%E6%A0%91%E6%89%B6%E8%B4%AB%E9%99%88%E8%B5%AB%E8%B1%AA%E5%8F%96%E4%B8%83%E8%BF%9E%E6%92%A4",
-      "rank": 6,
-      "hot_value": 10325783.0,
-      "score": 92.42,
-      "trend": "new",
-      "trend_label": "新上榜",
-      "category": "other",
-      "category_label": "其他",
-      "observed_at": "2026-12-05T11:56:49Z"
     }
   ],
   "keywords": [
@@ -3942,6 +3942,15 @@
       "score": 5.94
     },
     {
+      "term": "古巴",
+      "count": 4,
+      "platforms": [
+        "douyin",
+        "zhihu"
+      ],
+      "score": 5.94
+    },
+    {
       "term": "国家",
       "count": 4,
       "platforms": [
@@ -3984,23 +3993,15 @@
         "zhihu"
       ],
       "score": 5.2
-    },
-    {
-      "term": "如何评价",
-      "count": 4,
-      "platforms": [
-        "zhihu"
-      ],
-      "score": 4.8
     }
   ],
   "clusters": [
     {
-      "cluster_id": "ca34187c4edda6c8",
+      "cluster_id": "4ff85177b0ad9216",
       "title": "美国打击古巴",
-      "score": 92.71,
-      "item_count": 2,
-      "updated_at": "2026-12-28T11:29:21Z",
+      "score": 86.86,
+      "item_count": 3,
+      "updated_at": "2026-12-28T22:27:45Z",
       "members": [
         {
           "platform": "douyin",
@@ -4018,12 +4019,81 @@
           "external_id": "2120352109874919204",
           "title": "美国为何要打击古巴？",
           "url": "https://www.zhihu.com/question/2120352109874919204",
-          "score": 73.42
+          "score": 59.12
+        },
+        {
+          "platform": "zhihu",
+          "platform_label": "知乎",
+          "platform_color": "#056de8",
+          "external_id": "2120904374054675917",
+          "title": "美国打击古巴，古巴宣布将予以军事回应，特朗普称或发动更多军事打击，以古巴的军事力量能撑多久？",
+          "url": "https://www.zhihu.com/question/2120904374054675917",
+          "score": 83.45
         }
       ]
     }
   ],
   "recent_runs": [
+    {
+      "id": 462,
+      "platform": "github",
+      "status": "success",
+      "item_count": 11,
+      "duration_ms": 966,
+      "started_at": "2026-12-28T22:27:43Z",
+      "finished_at": "2026-12-28T22:27:44Z",
+      "source": "trending-daily"
+    },
+    {
+      "id": 461,
+      "platform": "reddit",
+      "status": "failed",
+      "item_count": 0,
+      "duration_ms": 123,
+      "started_at": "2026-12-28T22:27:43Z",
+      "finished_at": "2026-12-28T22:27:43Z",
+      "source": null
+    },
+    {
+      "id": 460,
+      "platform": "tieba",
+      "status": "success",
+      "item_count": 20,
+      "duration_ms": 1464,
+      "started_at": "2026-12-28T22:27:41Z",
+      "finished_at": "2026-12-28T22:27:43Z",
+      "source": "topicList"
+    },
+    {
+      "id": 459,
+      "platform": "douyin",
+      "status": "success",
+      "item_count": 20,
+      "duration_ms": 1150,
+      "started_at": "2026-12-28T22:27:41Z",
+      "finished_at": "2026-12-28T22:27:43Z",
+      "source": "hot-search"
+    },
+    {
+      "id": 458,
+      "platform": "zhihu",
+      "status": "success",
+      "item_count": 20,
+      "duration_ms": 1744,
+      "started_at": "2026-12-28T22:27:41Z",
+      "finished_at": "2026-12-28T22:27:43Z",
+      "source": "hot-list"
+    },
+    {
+      "id": 457,
+      "platform": "bilibili",
+      "status": "success",
+      "item_count": 20,
+      "duration_ms": 3211,
+      "started_at": "2026-12-28T22:27:41Z",
+      "finished_at": "2026-12-28T22:27:45Z",
+      "source": "popular"
+    },
     {
       "id": 456,
       "platform": "github",
@@ -4082,66 +4152,6 @@
       "duration_ms": 1904,
       "started_at": "2026-12-28T11:29:18Z",
       "finished_at": "2026-12-28T11:29:20Z",
-      "source": "ranking"
-    },
-    {
-      "id": 450,
-      "platform": "github",
-      "status": "success",
-      "item_count": 13,
-      "duration_ms": 229,
-      "started_at": "2026-12-28T01:05:06Z",
-      "finished_at": "2026-12-28T01:05:06Z",
-      "source": "trending-daily"
-    },
-    {
-      "id": 449,
-      "platform": "reddit",
-      "status": "failed",
-      "item_count": 0,
-      "duration_ms": 268,
-      "started_at": "2026-12-28T01:05:06Z",
-      "finished_at": "2026-12-28T01:05:06Z",
-      "source": null
-    },
-    {
-      "id": 448,
-      "platform": "tieba",
-      "status": "success",
-      "item_count": 20,
-      "duration_ms": 1533,
-      "started_at": "2026-12-28T01:05:05Z",
-      "finished_at": "2026-12-28T01:05:07Z",
-      "source": "topicList"
-    },
-    {
-      "id": 447,
-      "platform": "douyin",
-      "status": "success",
-      "item_count": 20,
-      "duration_ms": 949,
-      "started_at": "2026-12-28T01:05:05Z",
-      "finished_at": "2026-12-28T01:05:06Z",
-      "source": "hot-search"
-    },
-    {
-      "id": 446,
-      "platform": "zhihu",
-      "status": "success",
-      "item_count": 20,
-      "duration_ms": 1932,
-      "started_at": "2026-12-28T01:05:05Z",
-      "finished_at": "2026-12-28T01:05:07Z",
-      "source": "hot-list"
-    },
-    {
-      "id": 445,
-      "platform": "bilibili",
-      "status": "success",
-      "item_count": 20,
-      "duration_ms": 2092,
-      "started_at": "2026-12-28T01:05:05Z",
-      "finished_at": "2026-12-28T01:05:07Z",
       "source": "ranking"
     }
   ],
